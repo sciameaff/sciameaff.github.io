@@ -1,48 +1,148 @@
-import json, html
-SITE="Bussola Acquisti"; URL="https://sciameaff.github.io"; DATE="17 dicembre 2026"
-SECTIONS=[("cucina","Cucina","Robot da cucina, frullatori e piccoli elettrodomestici: cosa conta davvero prima di comprare.","#c4572f"),
-("pulizia","Pulizia di casa","Pulitori a vapore, lavatappeti e robot aspirapolvere: come scegliere senza farsi confondere dalle sigle.","#2f6fa8"),
-("casa-smart","Casa smart","Videocamere, prese intelligenti e assistenti vocali: comodità e privacy, spiegate semplici.","#3c8a5a")]
-NAV="".join(f'<a href="{s}.html">{n}</a>' for s,n,_,_ in SECTIONS)
-DISC='<p class="disc">Bussola Acquisti partecipa a programmi di affiliazione: se acquisti tramite alcuni link potremmo ricevere una commissione, senza costi in più per te. <a href="affiliazione.html">Scopri di più</a>.</p>'
-def page(fn,title,desc,body,canon=None):
-    open(fn,"w").write(f'''<!DOCTYPE html>
-<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}">
-<link rel="canonical" href="{URL}/{'' if fn=='index.html' else fn}"><link rel="stylesheet" href="style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23163a5f'/%3E%3Cpath d='M16 5l4 11-4 11-4-11z' fill='%23f2b134'/%3E%3C/svg%3E">
+# -*- coding: utf-8 -*-
+"""Generatore del sito Bussola Acquisti (v2). Uso: python3 _build.py
+Legge _articoli.json (+ _extra.json opzionale) e scrive tutte le pagine HTML, sitemap.xml, robots.txt e cerca.json."""
+import json, html, re, os, datetime
+SITE = "Bussola Acquisti"; URL = "https://sciameaff.github.io"; TG = "https://t.me/bussolaacquisti"; PIN = "https://it.pinterest.com/bussolaacquisti/"
+OGGI = datetime.date.today()
+MESI = ["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"]
+DATE = f"{OGGI.day} {MESI[OGGI.month-1]} {OGGI.year}"
+SEZ = {
+ "cucina": ("Cucina", "Robot, impastatrici, macchine da caffè e piccoli elettrodomestici: cosa conta davvero prima di comprare.", "#d9603b", "#fff1ea"),
+ "pulizia": ("Pulizia di casa", "Robot aspirapolvere, vapore, lavapavimenti e purificatori: come scegliere senza farsi confondere dalle sigle.", "#2f7bc4", "#eaf3fc"),
+ "casa-smart": ("Casa smart", "Videocamere, prese, termostati e serrature intelligenti: comodità, sicurezza e privacy spiegate semplici.", "#2e9e6a", "#e8f6ef"),
+}
+E = lambda s: html.escape(str(s or ""), quote=True)
+def words(h): return len(re.sub(r"<[^>]+>", " ", h).split())
+
+# ---------- illustrazioni SVG ----------
+def illu(sez, size=220):
+    c = SEZ.get(sez, SEZ["cucina"])[2]
+    if sez == "cucina":
+        body = f'''<ellipse cx="110" cy="182" rx="70" ry="10" fill="#0003"/><rect x="58" y="58" width="104" height="22" rx="11" fill="#163a5f"/><path d="M70 80h80l-10 52H80z" fill="#fff"/><path d="M80 132h60v18a12 12 0 0 1-12 12H92a12 12 0 0 1-12-12z" fill="#163a5f"/><rect x="66" y="160" width="88" height="22" rx="8" fill="{c}"/><circle cx="110" cy="171" r="5" fill="#fff"/><path d="M110 80v40M100 104q10 14 20 0" stroke="{c}" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="160" cy="44" r="12" fill="#f2b134"/><circle cx="54" cy="40" r="6" fill="{c}" opacity=".6"/>'''
+    elif sez == "pulizia":
+        body = f'''<ellipse cx="110" cy="184" rx="78" ry="10" fill="#0003"/><circle cx="110" cy="140" r="58" fill="#fff"/><circle cx="110" cy="140" r="58" fill="none" stroke="#163a5f" stroke-width="8"/><circle cx="110" cy="140" r="22" fill="{c}"/><circle cx="110" cy="140" r="8" fill="#fff"/><rect x="88" y="88" width="44" height="10" rx="5" fill="#163a5f"/><path d="M40 70q10-18 22 0t22 0" stroke="{c}" stroke-width="6" fill="none" stroke-linecap="round" opacity=".7"/><path d="M140 52q10-18 22 0t22 0" stroke="#f2b134" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="62" cy="40" r="7" fill="#f2b134"/>'''
+    else:
+        body = f'''<ellipse cx="110" cy="186" rx="70" ry="9" fill="#0003"/><path d="M40 112 110 54l70 58v68H40z" fill="#fff" stroke="#163a5f" stroke-width="8" stroke-linejoin="round"/><rect x="92" y="130" width="36" height="50" rx="6" fill="{c}"/><circle cx="110" cy="100" r="16" fill="#163a5f"/><circle cx="110" cy="100" r="7" fill="#f2b134"/><path d="M150 40a34 34 0 0 1 0 40M162 30a50 50 0 0 1 0 60" stroke="{c}" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="52" cy="52" r="8" fill="#f2b134"/>'''
+    return f'<svg viewBox="0 0 220 200" width="{size}" height="{int(size*200/220)}" aria-hidden="true">{body}</svg>'
+
+def cover(a):
+    """Copertina: immagine se presente, altrimenti illustrazione generata."""
+    sez = a.get("sez", "cucina"); col, bg = SEZ.get(sez, SEZ["cucina"])[2:4]
+    if a.get("img"): return f'<img src="{E(a["img"])}" alt="{E(a.get("img_alt") or a["titolo"])}" loading="lazy">'
+    return f'<div class="cov" style="--c:{col};--b:{bg}">{illu(sez, 150)}</div>'
+
+LOGO = '<svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#163a5f"/><circle cx="16" cy="16" r="11" fill="none" stroke="#f2b134" stroke-width="1.6"/><path class="ago" d="M16 6l3.4 10L16 26l-3.4-10z" fill="#f2b134"/><circle cx="16" cy="16" r="1.8" fill="#fff"/></svg>'
+ICON = {"tg": '<svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M21.9 4.6 18.7 19c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.6 3.4c.8-.3 1.6.2 1.3 1.2z"/></svg>',
+        "pin": '<svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.3-5.4s-.3-.7-.3-1.6c0-1.5.9-2.6 1.9-2.6.9 0 1.4.7 1.4 1.5 0 .9-.6 2.3-.9 3.6-.3 1.1.6 2 1.7 2 2 0 3.5-2.1 3.5-5.2 0-2.7-2-4.6-4.8-4.6-3.3 0-5.2 2.5-5.2 5 0 1 .4 2.1.9 2.7l.1.4-.3 1.3c-.1.2-.2.3-.4.2-1.5-.7-2.4-2.8-2.4-4.6 0-3.7 2.7-7.2 7.8-7.2 4.1 0 7.3 2.9 7.3 6.9 0 4.1-2.6 7.4-6.2 7.4-1.2 0-2.3-.6-2.7-1.4l-.7 2.8c-.3 1-1 2.3-1.5 3.1A10 10 0 1 0 12 2z"/></svg>',
+        "wa": '<svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.1c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1 0-1.4.8-2.2 1-2.5.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2.1 1.3 2.4 1.4.3.2.5.1.6 0l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.5.4.1.1.1.7-.1 1.4z"/></svg>',
+        "link": '<svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>'}
+
+NAV = "".join(f'<a href="{k}.html" data-s="{k}">{v[0]}</a>' for k, v in SEZ.items())
+DISC = '<p class="disc">Bussola Acquisti partecipa a programmi di affiliazione: se acquisti tramite alcuni link potremmo ricevere una commissione, senza costi in più per te. <a href="affiliazione.html">Come funziona</a></p>'
+
+def page(fn, title, desc, body, sez="", jsonld=None, og_img=None):
+    ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
+    canon = f"{URL}/{'' if fn == 'index.html' else fn}"
+    with open(fn, "w", encoding="utf-8") as f: f.write(f'''<!DOCTYPE html>
+<html lang="it" data-sez="{sez}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{canon}">
+<meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{canon}"><meta property="og:locale" content="it_IT">
+<meta name="theme-color" content="#163a5f"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23163a5f'/%3E%3Cpath d='M16 6l3.4 10L16 26l-3.4-10z' fill='%23f2b134'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stile.css?v={OGGI:%Y%m%d}">{ld}
+<script>try{{if(localStorage.tema==="scuro")document.documentElement.classList.add("scuro")}}catch(e){{}}</script>
 </head><body>
-<header><div class="wrap hd"><a class="logo" href="index.html"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#163a5f"/><path d="M16 5l4 11-4 11-4-11z" fill="#f2b134"/><circle cx="16" cy="16" r="2" fill="#fff"/></svg>{SITE}</a><nav>{NAV}</nav></div></header>
-<main class="wrap">{body}</main>
-<footer><div class="wrap"><p><b>{SITE}</b> · guide all'acquisto indipendenti</p><p><a href="chi-siamo.html">Chi siamo</a> · <a href="affiliazione.html">Affiliazione</a> · <a href="privacy.html">Privacy</a> · <a href="cookie.html">Cookie</a></p></div></footer>
+<div id="prog" aria-hidden="true"></div>
+<header class="top"><div class="wrap hd"><a class="logo" href="index.html">{LOGO}<span>Bussola<b>Acquisti</b></span></a>
+<nav class="nav">{NAV}</nav>
+<div class="act"><button class="ib" id="bCerca" aria-label="Cerca una guida"><svg viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Cerca</span><kbd>/</kbd></button>
+<button class="ib" id="bTema" aria-label="Cambia tema chiaro o scuro"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg></button></div></div></header>
+<main>{body}</main>
+<section class="cta wrap"><div><h2>Una guida nuova ogni giorno</h2><p>Seguici dove preferisci: ti avvisiamo quando esce una guida utile per la tua casa.</p></div><div class="row"><a class="btn tg" href="{TG}" rel="noopener">{ICON["tg"]} Canale Telegram</a><a class="btn pin" href="{PIN}" rel="noopener">{ICON["pin"]} Pinterest</a></div></section>
+<footer><div class="wrap ft"><div><a class="logo" href="index.html">{LOGO}<span>Bussola<b>Acquisti</b></span></a><p>Guide all'acquisto chiare e indipendenti per casa, cucina e tecnologia.</p></div>
+<div><h4>Sezioni</h4>{NAV}</div><div><h4>Il progetto</h4><a href="chi-siamo.html">Chi siamo e come lavoriamo</a><a href="affiliazione.html">Affiliazione</a><a href="privacy.html">Privacy</a><a href="cookie.html">Cookie</a></div></div>
+<p class="wrap cp">© {OGGI.year} {SITE} · Nessun cookie di tracciamento</p></footer>
+<div id="cerca" class="modal" hidden><div class="mbox" role="dialog" aria-label="Cerca"><input id="q" type="search" placeholder="Cosa vuoi comprare? es. robot aspirapolvere" autocomplete="off"><ul id="ris"></ul><p class="hint">Invio per aprire · Esc per chiudere</p></div></div>
+<script src="app.js?v={OGGI:%Y%m%d}" defer></script>
 </body></html>''')
-ARTS=json.load(open("_articoli.json"))
-# section pages
-for s,n,d,c in SECTIONS:
-    arts=[a for a in ARTS if a["sez"]==s]
-    lis="".join(f'<li><a href="{a["slug"]}.html"><b>{a["titolo"]}</b></a><br><span>{a["desc"]}</span></li>' for a in arts)
-    page(f"{s}.html",f"{n}: guide all'acquisto | {SITE}",d,f'<section class="hero" style="--c:{c}"><h1>{n}</h1><p>{d}</p></section><h2>Le guide</h2><ul class="list">{lis}</ul><p class="muted">Nuove guide in arrivo ogni settimana.</p>')
-# articles
-for a in ARTS:
-    sec=[x for x in SECTIONS if x[0]==a["sez"]][0]
-    body=f'<p class="crumb"><a href="index.html">Home</a> › <a href="{sec[0]}.html">{sec[1]}</a></p><article><h1>{a["titolo"]}</h1><p class="muted">Aggiornato il {DATE}</p>{DISC}{a["html"]}<p class="muted">Questa guida si basa sulle schede tecniche dei produttori e sulle esperienze pubblicate dagli utenti. Non riportiamo prezzi perché cambiano spesso: controlla sempre quello attuale.</p></article>'
-    page(f'{a["slug"]}.html',f'{a["titolo"]} | {SITE}',a["desc"],body)
-# home
-cards="".join(f'<a class="card" href="{s}.html" style="--c:{c}"><h3>{n}</h3><p>{d}</p></a>' for s,n,d,c in SECTIONS)
-latest="".join(f'<li><a href="{a["slug"]}.html"><b>{a["titolo"]}</b></a><br><span>{a["desc"]}</span></li>' for a in ARTS)
-page("index.html",f"{SITE}: guide all'acquisto chiare e indipendenti","Guide all'acquisto per casa, cucina e tecnologia: come scegliere il prodotto giusto, cosa guardare nelle schede tecniche e quali errori evitare.",
-f'<section class="hero home"><h1>Compra meglio, con meno dubbi.</h1><p>Guide pratiche per scegliere il prodotto giusto: cosa guardare, cosa ignorare e quali errori evitare. Niente classifiche gonfiate, solo criteri chiari.</p></section><h2>Sezioni</h2><div class="cards">{cards}</div><h2>Ultime guide</h2><ul class="list">{latest}</ul>')
-# static pages
-page("chi-siamo.html",f"Chi siamo | {SITE}","Chi c'è dietro Bussola Acquisti e come scriviamo le guide.",
-'<article><h1>Chi siamo</h1><p>Bussola Acquisti è un progetto indipendente nato in Italia per aiutare chi deve comprare un prodotto per la casa o la tecnologia a capire cosa conta davvero.</p><h2>Come scriviamo le guide</h2><ul><li>Partiamo dalle schede tecniche ufficiali e dalle domande più frequenti di chi compra.</li><li>Confrontiamo le caratteristiche che fanno davvero la differenza nell\'uso quotidiano.</li><li>Usiamo strumenti di intelligenza artificiale come supporto alla ricerca e alla scrittura; ogni guida viene rivista prima della pubblicazione.</li><li>Non pubblichiamo recensioni inventate né prove che non abbiamo fatto.</li></ul><h2>Come ci sosteniamo</h2><p>Il sito partecipa a programmi di affiliazione: i dettagli sono nella pagina <a href="affiliazione.html">Affiliazione</a>.</p></article>')
-page("affiliazione.html",f"Dichiarazione di affiliazione | {SITE}","Come Bussola Acquisti usa i link di affiliazione.",
-'<article><h1>Dichiarazione di affiliazione</h1><p>Alcuni link presenti sul sito sono link di affiliazione: se acquisti dopo averli cliccati, Bussola Acquisti può ricevere una piccola commissione dal venditore. Il prezzo per te non cambia.</p><p>In qualità di Affiliato Amazon, Bussola Acquisti riceve un guadagno dagli acquisti idonei (dichiarazione attiva dall\'adesione al Programma Affiliazione Amazon). Il sito può partecipare anche ad altri programmi, ad esempio tramite network di affiliazione.</p><p>Le commissioni non influenzano i criteri delle nostre guide: indichiamo pregi e limiti di ogni tipologia di prodotto.</p></article>')
-page("privacy.html",f"Privacy | {SITE}","Informativa sulla privacy di Bussola Acquisti.",
-'<article><h1>Informativa sulla privacy</h1><p>Ultimo aggiornamento: '+DATE+'.</p><h2>Dati raccolti</h2><p>Bussola Acquisti non ha moduli, account o newsletter e non raccoglie dati personali dei lettori. Il sito non usa strumenti di statistica né pubblicità profilata.</p><h2>Hosting</h2><p>Il sito è ospitato da GitHub Pages (GitHub, Inc.), che per ragioni di sicurezza può registrare l\'indirizzo IP dei visitatori. Per i dettagli vedi la <a href="https://docs.github.com/it/site-policy/privacy-policies/github-general-privacy-statement" rel="nofollow">privacy di GitHub</a>.</p><h2>Link esterni</h2><p>Cliccando un link verso un negozio esterno (ad esempio Amazon) si applica l\'informativa di quel sito, che può usare cookie propri.</p><h2>Titolare e contatti</h2><p>I dati del titolare e un indirizzo di contatto saranno pubblicati qui a breve.</p><p>Questa informativa verrà aggiornata se il sito inizierà a raccogliere dati (ad esempio con una newsletter).</p></article>')
-page("cookie.html",f"Cookie | {SITE}","Cookie policy di Bussola Acquisti.",
-'<article><h1>Cookie policy</h1><p>Bussola Acquisti non installa cookie di profilazione né cookie di statistica. Non è quindi necessario alcun banner di consenso.</p><p>I siti esterni raggiungibili tramite i nostri link (ad esempio i negozi online) possono usare cookie propri, regolati dalle loro informative.</p></article>')
-# sitemap/robots
-files=["index.html"]+[f"{s}.html" for s,*_ in SECTIONS]+[f'{a["slug"]}.html' for a in ARTS]+["chi-siamo.html","affiliazione.html","privacy.html","cookie.html"]
-open("sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+"".join(f'<url><loc>{URL}/{"" if f=="index.html" else f}</loc><lastmod>2026-12-17</lastmod></url>' for f in files)+'</urlset>\n')
-open("robots.txt","w").write(f"User-agent: *\nAllow: /\nSitemap: {URL}/sitemap.xml\n")
-print(len(files),"pagine")
+
+def card(a, big=False):
+    sez = a.get("sez", "cucina"); n = SEZ.get(sez, SEZ["cucina"])
+    return f'''<a class="card{' big' if big else ''}" href="{a["slug"]}.html" style="--c:{n[2]};--b:{n[3]}">{cover(a)}<div class="cb"><span class="tag">{n[0]}</span><h3>{E(a["titolo"])}</h3><p>{E(a["desc"])}</p><span class="meta">{max(2, round(words(a["html"])/220))} min di lettura</span></div></a>'''
+
+def quiz_html(q):
+    if not q: return ""
+    dom = "".join(f'''<fieldset class="qd" data-i="{i}"><legend>{E(d["q"])}</legend>{"".join(f'<label><input type="radio" name="q{i}" value="{E(o[1])}"><span>{E(o[0])}</span></label>' for o in d["opzioni"])}</fieldset>''' for i, d in enumerate(q["domande"]))
+    ris = json.dumps(q["risultati"], ensure_ascii=False).replace("<", "\\u003c")
+    return f'''<section class="quiz" id="quiz"><div class="qh"><span class="tag">Test rapido</span><h2>Quale fa per te? Rispondi a {len(q["domande"])} domande</h2></div><form>{dom}<button type="button" class="btn" data-quiz>Scopri il risultato</button><div class="qr" hidden></div></form><script type="application/json" class="qdata">{ris}</script></section>'''
+
+def faq_html(f):
+    if not f: return ""
+    return '<section class="faq" id="faq"><h2>Domande frequenti</h2>' + "".join(f'<details><summary>{E(x["q"])}</summary><p>{E(x["a"])}</p></details>' for x in f) + "</section>"
+
+def main():
+    arts = json.load(open("_articoli.json", encoding="utf-8"))
+    extra = json.load(open("_extra.json", encoding="utf-8")) if os.path.exists("_extra.json") else {}
+    for a in arts:
+        for k, v in extra.get(a["slug"], {}).items(): a.setdefault(k, v)
+    # pagine articolo
+    for a in arts:
+        sez = a.get("sez", "cucina"); n = SEZ.get(sez, SEZ["cucina"]); h = a["html"]
+        h = re.sub(r"<h2>(.*?)</h2>", lambda m: f'<h2 id="{re.sub(r"[^a-z0-9]+","-",re.sub(r"<[^>]+>","",m.group(1)).lower()).strip("-")[:40] or "sezione"}">{m.group(1)}</h2>', h)
+        h = h.replace("<table>", '<div class="tw"><table>').replace("</table>", "</table></div>")
+        toc = "".join(f'<a href="#{i}">{re.sub(r"<[^>]+>","",t)}</a>' for i, t in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', h))
+        punti = a.get("punti") or []
+        pk = f'<aside class="key"><h2>In 30 secondi</h2><ul>{"".join(f"<li>{E(p)}</li>" for p in punti)}</ul></aside>' if punti else ""
+        rel = ([x for x in arts if x["slug"] != a["slug"] and x.get("sez") == sez] + [x for x in arts if x["slug"] != a["slug"] and x.get("sez") != sez])[:3]
+        mins = max(2, round(words(a["html"]) / 220))
+        url = f"{URL}/{a['slug']}.html"
+        share = f'''<div class="share"><span>Condividi</span><a href="https://wa.me/?text={E(a["titolo"])}%20{url}" rel="noopener" aria-label="WhatsApp">{ICON["wa"]}</a><a href="https://t.me/share/url?url={url}" rel="noopener" aria-label="Telegram">{ICON["tg"]}</a><a href="https://pinterest.com/pin/create/button/?url={url}" rel="noopener" aria-label="Pinterest">{ICON["pin"]}</a><button data-copia="{url}" aria-label="Copia link">{ICON["link"]}</button></div>'''
+        body = f'''<article class="art" style="--c:{n[2]};--b:{n[3]}">
+<header class="ah"><div class="wrap ahg"><div><p class="crumb"><a href="index.html">Home</a> / <a href="{sez}.html">{n[0]}</a></p><h1>{E(a["titolo"])}</h1><p class="lead">{E(a["desc"])}</p>
+<p class="meta"><span>Aggiornata il {DATE}</span><span>{mins} min di lettura</span>{'<a href="#quiz">Fai il test</a>' if a.get("quiz") else ''}</p></div><div class="ahi">{illu(sez, 260) if not a.get("img") else cover(a)}</div></div></header>
+<div class="wrap ag"><aside class="toc"><p>In questa guida</p>{toc}{'<a href="#quiz">Test: quale fa per te</a>' if a.get("quiz") else ''}{'<a href="#faq">Domande frequenti</a>' if a.get("faq") else ''}{share}</aside>
+<div class="ac">{DISC}{pk}<div class="prose">{h}</div>{quiz_html(a.get("quiz"))}{faq_html(a.get("faq"))}
+<p class="nota">Questa guida si basa sulle schede tecniche dei produttori e sulle esperienze pubblicate dagli utenti. Non riportiamo prezzi perché cambiano spesso: controlla sempre quello attuale.</p>{share}</div></div>
+<section class="wrap rel"><h2>Altre guide che potrebbero servirti</h2><div class="grid">{"".join(card(x) for x in rel)}</div></section></article>'''
+        ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["titolo"], "description": a["desc"], "dateModified": OGGI.isoformat(), "inLanguage": "it-IT", "author": {"@type": "Organization", "name": SITE}, "publisher": {"@type": "Organization", "name": SITE}, "mainEntityOfPage": url}]
+        if a.get("faq"): ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": x["q"], "acceptedAnswer": {"@type": "Answer", "text": x["a"]}} for x in a["faq"]]})
+        page(f'{a["slug"]}.html', f'{a["titolo"]} | {SITE}', a["desc"], body, sez, ld)
+    # sezioni
+    for k, (nome, d, c, b) in SEZ.items():
+        lst = [x for x in arts if x.get("sez") == k]
+        body = f'''<section class="sh" style="--c:{c};--b:{b}"><div class="wrap shg"><div><p class="crumb"><a href="index.html">Home</a> / {nome}</p><h1>{nome}</h1><p class="lead">{d}</p><p class="meta"><span>{len(lst)} guide</span><span>Aggiornata il {DATE}</span></p></div><div>{illu(k, 280)}</div></div></section>
+<section class="wrap"><div class="grid">{"".join(card(x) for x in lst) or "<p>Nuove guide in arrivo.</p>"}</div></section>'''
+        page(f"{k}.html", f"{nome}: guide all'acquisto | {SITE}", d, body, k)
+    # home
+    sez_cards = "".join(f'''<a class="sc" href="{k}.html" style="--c:{v[2]};--b:{v[3]}"><div class="sci">{illu(k, 140)}</div><div><h3>{v[0]}</h3><p>{v[1]}</p><span class="meta">{len([x for x in arts if x.get("sez") == k])} guide →</span></div></a>''' for k, v in SEZ.items())
+    wiz = "".join(f'<button class="chip" data-w="{k}" style="--c:{v[2]}">{v[0]}</button>' for k, v in SEZ.items())
+    body = f'''<section class="hero"><div class="wrap hg"><div><span class="pill">✦ {len(arts)} guide · aggiornate ogni giorno</span><h1>Compra meglio,<br><em>con meno dubbi.</em></h1>
+<p class="lead">Guide all'acquisto chiare e indipendenti: cosa guardare davvero, cosa ignorare e quali errori evitare. Niente classifiche gonfiate, solo criteri che servono.</p>
+<button class="sbar" id="bCerca2"><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Cosa vuoi comprare?<kbd>/</kbd></button>
+<div class="wiz"><p>Oppure parti da qui:</p>{wiz}</div><div id="wizr" class="grid mini"></div></div>
+<div class="hv"><svg viewBox="0 0 300 300" class="bussola" aria-hidden="true"><defs><radialGradient id="g" cx=".5" cy=".4"><stop offset="0" stop-color="#21507f"/><stop offset="1" stop-color="#0f2742"/></radialGradient></defs><circle cx="150" cy="150" r="140" fill="url(#g)"/><circle cx="150" cy="150" r="112" fill="none" stroke="#f2b134" stroke-width="3" stroke-dasharray="2 10"/><circle cx="150" cy="150" r="96" fill="none" stroke="#ffffff22" stroke-width="2"/>
+<text x="150" y="60" text-anchor="middle" fill="#f2b134" font-family="Outfit" font-weight="800" font-size="22">N</text><text x="150" y="254" text-anchor="middle" fill="#ffffff88" font-family="Outfit" font-size="18">S</text><text x="248" y="157" text-anchor="middle" fill="#ffffff88" font-family="Outfit" font-size="18">E</text><text x="52" y="157" text-anchor="middle" fill="#ffffff88" font-family="Outfit" font-size="18">O</text>
+<g class="ago"><path d="M150 70l18 80-18 80-18-80z" fill="#f2b134"/><path d="M150 70l18 80h-36z" fill="#ffd36b"/></g><circle cx="150" cy="150" r="9" fill="#fff"/></svg>
+<div class="fl f1">{illu("cucina", 90)}</div><div class="fl f2">{illu("pulizia", 90)}</div><div class="fl f3">{illu("casa-smart", 90)}</div></div></div></section>
+<section class="wrap"><div class="sec-h"><h2>Le sezioni</h2></div><div class="scs">{sez_cards}</div></section>
+<section class="wrap"><div class="sec-h"><h2>Ultime guide</h2></div><div class="grid">{card(arts[0], True) if arts else ""}{"".join(card(x) for x in arts[1:9])}</div></section>
+<section class="wrap come"><h2>Come scriviamo le guide</h2><div class="steps"><div><b>1</b><h3>Partiamo da cosa ti serve</h3><p>Dall'uso reale, non dai numeri scritti in grande sulla scatola.</p></div><div><b>2</b><h3>Verifichiamo i dati</h3><p>Schede tecniche, manuali e fonti affidabili, controllati prima di pubblicare.</p></div><div><b>3</b><h3>Nessuna prova inventata</h3><p>Non pubblichiamo recensioni o test che non abbiamo fatto.</p></div></div></section>
+<script type="application/json" id="wizdata">{json.dumps({k: [{"s": x["slug"], "t": x["titolo"]} for x in arts if x.get("sez") == k][:6] for k in SEZ}, ensure_ascii=False).replace("<", "\\u003c")}</script>'''
+    page("index.html", f"{SITE}: guide all'acquisto chiare e indipendenti", "Guide all'acquisto per casa, cucina e tecnologia: come scegliere il prodotto giusto, cosa guardare nelle schede tecniche e quali errori evitare.", body, "", {"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": URL + "/", "inLanguage": "it-IT"})
+    # pagine fisse
+    fisse = {
+     "chi-siamo.html": ("Chi siamo", "Chi c'è dietro Bussola Acquisti e come scriviamo le guide.", '<p>Bussola Acquisti è un progetto indipendente nato in Italia per aiutare chi deve comprare un prodotto per la casa o la tecnologia a capire cosa conta davvero.</p><h2>Come scriviamo le guide</h2><ul><li>Partiamo dalle schede tecniche ufficiali e dalle domande più frequenti di chi compra.</li><li>Confrontiamo le caratteristiche che fanno davvero la differenza nell\'uso quotidiano.</li><li>Usiamo strumenti di intelligenza artificiale come supporto alla ricerca e alla scrittura; ogni guida passa da una revisione di qualità prima della pubblicazione.</li><li>Non pubblichiamo recensioni inventate né prove che non abbiamo fatto.</li></ul><h2>Come ci sosteniamo</h2><p>Il sito partecipa a programmi di affiliazione: i dettagli sono nella pagina <a href="affiliazione.html">Affiliazione</a>.</p>'),
+     "affiliazione.html": ("Dichiarazione di affiliazione", "Come Bussola Acquisti usa i link di affiliazione.", '<p>Alcuni link presenti sul sito sono link di affiliazione: se acquisti dopo averli cliccati, Bussola Acquisti può ricevere una piccola commissione dal venditore. Il prezzo per te non cambia.</p><p>In qualità di Affiliato Amazon, Bussola Acquisti riceve un guadagno dagli acquisti idonei (dichiarazione attiva dall\'adesione al Programma Affiliazione Amazon). Il sito può partecipare anche ad altri programmi, ad esempio tramite network di affiliazione.</p><p>Le commissioni non influenzano i criteri delle nostre guide: indichiamo pregi e limiti di ogni tipologia di prodotto.</p>'),
+     "privacy.html": ("Informativa sulla privacy", "Informativa sulla privacy di Bussola Acquisti.", f'<p>Ultimo aggiornamento: {DATE}.</p><h2>Dati raccolti</h2><p>Bussola Acquisti non ha moduli, account o newsletter e non raccoglie dati personali dei lettori. Il sito non usa strumenti di statistica né pubblicità profilata. La preferenza per il tema chiaro o scuro resta salvata solo nel tuo browser.</p><h2>Hosting e caratteri</h2><p>Il sito è ospitato da GitHub Pages (GitHub, Inc.), che per ragioni di sicurezza può registrare l\'indirizzo IP dei visitatori. I caratteri tipografici sono forniti da Google Fonts. Vedi la <a href="https://docs.github.com/it/site-policy/privacy-policies/github-general-privacy-statement" rel="nofollow">privacy di GitHub</a>.</p><h2>Link esterni</h2><p>Cliccando un link verso un negozio esterno si applica l\'informativa di quel sito, che può usare cookie propri.</p><h2>Titolare e contatti</h2><p>I dati del titolare e un indirizzo di contatto saranno pubblicati qui a breve.</p>'),
+     "cookie.html": ("Cookie policy", "Cookie policy di Bussola Acquisti.", '<p>Bussola Acquisti non installa cookie di profilazione né cookie di statistica, quindi non è necessario alcun banner di consenso. La scelta del tema chiaro o scuro viene ricordata con una memoria locale del browser, che non viene trasmessa a nessuno.</p><p>I siti esterni raggiungibili tramite i nostri link possono usare cookie propri, regolati dalle loro informative.</p>'),
+    }
+    for fn, (t, d, c) in fisse.items():
+        page(fn, f"{t} | {SITE}", d, f'<section class="sh"><div class="wrap"><h1>{t}</h1></div></section><div class="wrap"><div class="prose solo">{c}</div></div>')
+    # indice ricerca, sitemap, robots
+    json.dump([{"s": a["slug"], "t": a["titolo"], "d": a["desc"], "z": SEZ.get(a.get("sez"), ("",))[0], "k": " ".join(a.get("punti") or [])} for a in arts], open("cerca.json", "w", encoding="utf-8"), ensure_ascii=False)
+    files = ["index.html"] + [f"{k}.html" for k in SEZ] + [f'{a["slug"]}.html' for a in arts] + list(fisse)
+    open("sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f'<url><loc>{URL}/{"" if f == "index.html" else f}</loc><lastmod>{OGGI.isoformat()}</lastmod></url>' for f in files) + "</urlset>\n")
+    open("robots.txt", "w").write(f"User-agent: *\nAllow: /\nSitemap: {URL}/sitemap.xml\n")
+    print(len(files), "pagine generate")
+
+if __name__ == "__main__": main()

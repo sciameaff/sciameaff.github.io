@@ -1,0 +1,70 @@
+{
+ "impastatrice-per-pizza-e-pane-come-sceglierla": {
+  "punti": ["Pizza e pane spesso e in dosi grandi: valuta un'impastatrice a spirale domestica.", "Dolci e pizza ogni tanto: basta una planetaria robusta, con ingranaggi in metallo.", "Confronta i chili di impasto dichiarati, non i litri della ciotola né i watt.", "Una buona prima velocità conta più di tante velocità alte."],
+  "quiz": {"domande": [
+    {"q": "Cosa impasti più spesso?", "opzioni": [["Quasi solo pizza e pane", "S"], ["Un po' di tutto, anche dolci", "P"], ["Impasto raramente", "R"]]},
+    {"q": "Quanto impasto fai di solito?", "opzioni": [["Tanto: 1 kg di farina o più", "S"], ["Dosi medie per la famiglia", "P"], ["Piccole dosi", "R"]]},
+    {"q": "Ti serve anche montare panna e albumi?", "opzioni": [["No, mi interessa solo impastare", "S"], ["Sì, spesso", "P"], ["Mi basta un apparecchio che faccia tante cose", "R"]]}],
+   "risultati": {"S": {"titolo": "Impastatrice a spirale domestica", "testo": "Fai impasti frequenti e abbondanti: la spirale lavora meglio gli impasti idratati e scalda meno l'impasto. Controlla la capacità in chili e la vasca in acciaio."},
+    "P": {"titolo": "Planetaria robusta", "testo": "Ti serve versatilità: scegli una planetaria pesante, con ingranaggi in metallo, gancio adatto agli impasti morbidi e una prima velocità davvero bassa."},
+    "R": {"titolo": "Robot da cucina con funzione impasto", "testo": "Impasti poco e vuoi un solo apparecchio: un robot multifunzione basta, a patto di rispettare le dosi massime indicate."}}},
+  "faq": [
+   {"q": "Una planetaria va bene per la pizza napoletana molto idratata?", "a": "Sì, se è robusta e ha un gancio adatto agli impasti morbidi; con impasti molto idratati e dosi grandi una spirale lavora in modo più uniforme."},
+   {"q": "Quanti watt servono per impastare il pane?", "a": "I watt da soli non bastano a giudicare: conta di più la quantità massima di impasto dichiarata, la trasmissione e la stabilità della macchina."},
+   {"q": "Perché l'impasto si scalda in macchina?", "a": "L'attrito del gancio e il calore del motore scaldano la massa. Usa acqua fredda, velocità basse e rispetta i tempi di lavoro indicati nel manuale."}]
+ },
+ "robot-aspirapolvere-per-peli-di-animali": {
+  "punti": ["Il rullo in gomma o anti-groviglio conta più dei Pascal dichiarati.", "Con un animale che perde molto pelo, la stazione di svuotamento cambia la vita.", "Per le allergie: filtro di tipo HEPA e sacchetti chiusi nella base.", "Riconoscimento ostacoli e zone vietate proteggono ciotole e lettiera."],
+  "quiz": {"domande": [
+    {"q": "Quanto pelo perde il tuo animale?", "opzioni": [["Tantissimo, soprattutto in muta", "B"], ["Il giusto", "A"], ["Poco, pelo corto", "A"]]},
+    {"q": "Nella tua casa ci sono...", "opzioni": [["Soprattutto pavimenti duri, impronte e ciotole", "L"], ["Molti tappeti", "B"], ["Un mix, casa piccola", "A"]]},
+    {"q": "Quanto tempo vuoi dedicare alla manutenzione?", "opzioni": [["Il meno possibile", "B"], ["Non mi pesa lavare panni e serbatoi", "L"], ["Svuoto volentieri il cestino ogni volta", "A"]]}],
+   "risultati": {"A": {"titolo": "Robot base con rullo in gomma", "testo": "Per una casa piccola e un animale a pelo corto basta un robot senza stazione, purché abbia un rullo anti-groviglio e un cestino facile da svuotare."},
+    "B": {"titolo": "Robot con stazione di svuotamento", "testo": "Con tanto pelo e tappeti, la base autosvuotante evita di svuotare il cestino ogni giorno. Cerca rilevamento tappeti con aumento di potenza e filtro adatto alle allergie."},
+    "L": {"titolo": "Robot aspira e lava con stazione", "testo": "Con pavimenti duri e impronte di zampe conviene un modello che lava, meglio se solleva il panno sui tappeti e ha un buon riconoscimento degli ostacoli."}}},
+  "faq": [
+   {"q": "I robot aspirapolvere spaventano cani e gatti?", "a": "Alcuni animali si spaventano all'inizio: falli abituare con il robot acceso alla potenza più bassa mentre sei presente."},
+   {"q": "Ogni quanto si pulisce il rullo?", "a": "Con animali in casa conviene controllarlo spesso, anche nei modelli anti-groviglio: segui le indicazioni del manuale e libera rullo, spazzola laterale e ruote dai peli."},
+   {"q": "Il robot evita gli escrementi degli animali?", "a": "Solo alcuni modelli con riconoscimento ostacoli lo dichiarano, e non sempre in modo affidabile: con cuccioli non educati meglio controllare prima di avviarlo."}]
+ },
+ "come-scegliere-robot-da-cucina": {
+  "punti": ["Scegli prima il tipo: con cottura, senza cottura, planetaria o frullatore.", "Guarda la capienza utile, che è più bassa di quella dichiarata.", "Meglio pochi accessori che userai davvero.", "Assistenza in Italia e ricambi facili da trovare."],
+  "quiz": {"domande": [
+    {"q": "Cosa vuoi che faccia il robot?", "opzioni": [["Cucinare piatti completi", "C"], ["Tritare, affettare, grattugiare", "M"], ["Impastare pane, pizza e dolci", "P"], ["Frullati, vellutate e salse", "F"]]},
+    {"q": "Quante persone in casa?", "opzioni": [["1-2", "F"], ["3-4", "M"], ["4 o più, cucino molto", "C"]]}],
+   "risultati": {"C": {"titolo": "Robot multifunzione con cottura", "testo": "Ti guida nelle ricette e cuoce: controlla la temperatura massima per rosolare, la capienza utile e il costo dei ricambi."},
+    "M": {"titolo": "Robot multifunzione senza cottura", "testo": "Per preparazioni veloci: scegli dischi e lame che userai davvero e verifica cosa va in lavastoviglie."},
+    "P": {"titolo": "Impastatrice planetaria", "testo": "Per impasti frequenti conta la robustezza: corpo pesante, ingranaggi in metallo e chili di impasto dichiarati."},
+    "F": {"titolo": "Frullatore o minipimer", "testo": "Ingombro minimo e uso quotidiano: guarda la qualità delle lame e un motore che non si surriscalda."}}},
+  "faq": [
+   {"q": "Un robot con cottura sostituisce i fornelli?", "a": "No: è un aiuto per molte preparazioni, ma la caraffa unica limita quantità e tipi di cottura."},
+   {"q": "Più watt significa più potenza utile?", "a": "Non necessariamente: lame, forma della ciotola e stabilità contano quanto il motore."},
+   {"q": "Cosa controllare per la pulizia?", "a": "Quali parti vanno in lavastoviglie, quanto è facile smontare le lame e quanto spazio occupa il robot sul piano."}]
+ },
+ "come-scegliere-pulitore-a-vapore": {
+  "punti": ["Scopa a vapore per i pavimenti, modello a caldaia per pulire a fondo tutta la casa.", "La ricarica continua evita di aspettare che si raffreddi.", "Con acqua dura servono acqua demineralizzata o filtri anticalcare.", "Mai su parquet non sigillato, laminati non adatti, marmo non trattato."],
+  "quiz": {"domande": [
+    {"q": "Cosa vuoi pulire soprattutto?", "opzioni": [["Pavimenti piastrellati", "S"], ["Bagno, cucina e fughe", "C"], ["Piccoli lavori e auto", "P"]]},
+    {"q": "Quanto spesso fai pulizie a fondo?", "opzioni": [["Ogni settimana, a lungo", "C"], ["Una passata veloce", "S"], ["Ogni tanto, piccoli punti", "P"]]}],
+   "risultati": {"S": {"titolo": "Scopa a vapore", "testo": "Leggera e veloce per i pavimenti duri: controlla il serbatoio, i panni lavabili e la compatibilità con il tuo pavimento."},
+    "C": {"titolo": "Pulitore a carrello con caldaia", "testo": "Più pressione e vapore continuo per fughe e sanitari: meglio se ha ricarica continua e accessori per i dettagli."},
+    "P": {"titolo": "Pulitore portatile", "testo": "Comodo per bagno, cucina e auto: autonomia breve, ma pratico per i piccoli lavori."}}},
+  "faq": [
+   {"q": "Il vapore igienizza davvero?", "a": "L'alta temperatura aiuta a sciogliere sporco e grasso; l'effetto dipende da temperatura, tempo di contatto e superficie."},
+   {"q": "Posso usarlo sul parquet?", "a": "Su legno non sigillato no; per altri pavimenti segui le indicazioni del produttore del pavimento."},
+   {"q": "Che acqua usare?", "a": "Dipende dal modello: con acqua dura molti produttori consigliano acqua demineralizzata o un filtro anticalcare."}]
+ },
+ "come-scegliere-videocamera-wifi-casa": {
+  "punti": ["Parti da dove la installi: interno orientabile o esterno con certificazione IP.", "Decidi dove finiscono i video: microSD, cloud o base locale.", "Rilevamento persone e zone di attività riducono i falsi allarmi.", "Inquadra solo la tua proprietà: strade e parti comuni no."],
+  "quiz": {"domande": [
+    {"q": "Dove vuoi installarla?", "opzioni": [["Dentro casa", "I"], ["All'esterno", "E"], ["Ne servono diverse", "N"]]},
+    {"q": "Vuoi pagare un abbonamento?", "opzioni": [["No, mai", "I"], ["Sì, se protegge meglio i video", "E"], ["Preferisco una base locale", "N"]]}],
+   "risultati": {"I": {"titolo": "Videocamera da interno con microSD", "testo": "Orientabile, con audio bidirezionale e registrazione locale: controlla quali funzioni restano disponibili senza abbonamento."},
+    "E": {"titolo": "Videocamera da esterno con cloud", "testo": "Certificazione IP65 o superiore, visione notturna a colori e archivio cloud per non perdere i video se viene rubata."},
+    "N": {"titolo": "Sistema con base o NVR locale", "testo": "Più videocamere gestite da una base: niente canone e video in casa, con installazione iniziale più impegnativa."}}},
+  "faq": [
+   {"q": "Posso inquadrare il pianerottolo?", "a": "Le parti comuni del condominio e gli spazi pubblici non vanno inquadrati: nel dubbio consulta le indicazioni del Garante privacy."},
+   {"q": "Serve per forza l'abbonamento?", "a": "No, molte videocamere registrano su microSD; alcune funzioni avanzate però possono richiedere il cloud a pagamento."},
+   {"q": "Come proteggo la videocamera dagli accessi esterni?", "a": "Cambia la password predefinita, attiva l'autenticazione a due fattori e aggiorna il firmware."}]
+ }
+}
