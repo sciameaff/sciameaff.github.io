@@ -110,3 +110,7 @@ footer{margin-top:50px;border-top:1px solid var(--line);padding:40px 0 20px;font
 #ris{list-style:none;margin:0;padding:8px;max-height:50vh;overflow:auto}#ris a{display:block;padding:12px 14px;border-radius:12px;text-decoration:none}#ris a.on,#ris a:hover{background:color-mix(in srgb,var(--gold) 16%,transparent)}
 #ris small{display:block;color:var(--mute)}.hint{font-size:12px;color:var(--mute);padding:8px 22px 14px;margin:0}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* fix 18/12: le tabelle larghe scorrono dentro il riquadro invece di allargare la pagina su telefono */
+.ac{min-width:0}
+@media(max-width:960px){.ag{grid-template-columns:minmax(0,1fr)}}
