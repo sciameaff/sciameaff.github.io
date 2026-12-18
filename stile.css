@@ -114,3 +114,9 @@ footer{margin-top:50px;border-top:1px solid var(--line);padding:40px 0 20px;font
 /* fix 18/12: le tabelle larghe scorrono dentro il riquadro invece di allargare la pagina su telefono */
 .ac{min-width:0}
 @media(max-width:960px){.ag{grid-template-columns:minmax(0,1fr)}}
+
+.prose a.btn-amz,a.btn-amz{display:inline-flex;align-items:center;gap:8px;margin:.6em 0 .2em;padding:12px 20px;min-height:46px;border-radius:99px;background:var(--navy);color:#fff;font:700 15px/1.3 Inter,system-ui,sans-serif;text-decoration:none;border:2px solid var(--gold);box-shadow:var(--sh);transition:transform .2s,background .2s;max-width:100%}
+.prose a.btn-amz::after,a.btn-amz::after{content:"→";color:var(--gold);font-weight:800}
+.prose a.btn-amz:hover,a.btn-amz:hover{background:var(--navy2);transform:translateY(-2px)}
+.scuro .prose a.btn-amz,.scuro a.btn-amz{background:var(--gold);color:#0f2742;border-color:var(--gold)}.scuro a.btn-amz::after{color:#0f2742}
+.nota-amz{font-size:13px;line-height:1.45;color:var(--mute);margin:.2em 0 1.2em}
