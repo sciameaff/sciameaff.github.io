@@ -1,5 +1,193 @@
 [
  {
+  "sez": "casa-smart",
+  "slug": "valvola-acqua-smart-antiallagamento-come-sceglierla",
+  "titolo": "Valvola dell'acqua smart antiallagamento: come sceglierla per il tuo impianto",
+  "desc": "Una perdita mentre sei fuori casa? Come scegliere valvola smart e sensori antiallagamento: attuatore o valvola motorizzata, tubi, protocolli e dove metterli.",
+  "html": "<p>Un tubo flessibile della lavatrice che cede mentre sei in ufficio, un raccordo sotto il lavello che gocciola per giorni dentro il mobile, lo scaldabagno che perde durante le vacanze. Le perdite d'acqua sono tra i danni domestici più fastidiosi: rovinano parquet e mobili, arrivano al piano di sotto e spesso si scoprono quando ormai è tardi. Un sistema antiallagamento smart fa una cosa semplice: un sensore si accorge dell'acqua dove non dovrebbe esserci e una valvola motorizzata chiude l'acqua di casa in pochi secondi, anche se non ci sei. Ecco come sceglierlo e, soprattutto, come capire se si adatta al tuo impianto.</p>\n\n<h2>Come funziona un sistema antiallagamento</h2>\n<p>I pezzi sono due. Il <b>sensore di perdita</b> sta appoggiato a terra dove l'acqua può uscire: quando i suoi contatti si bagnano, manda un allarme. La <b>valvola smart</b> sta sul tubo principale dell'acqua e riceve il comando di chiudere. In mezzo c'è quasi sempre un hub o un'app che collega i due: è lì che imposti la regola \"se un sensore rileva acqua, chiudi la valvola e mandami una notifica\". Molti sensori suonano anche da soli con un cicalino, utile se sei in casa.</p>\n\n<h2>Le soluzioni a confronto</h2>\n<table>\n<tr><th>Soluzione</th><th>Punto forte</th><th>Limite</th></tr>\n<tr><td>Attuatore su valvola</td><td>Niente idraulico</td><td>Serve valvola a leva</td></tr>\n<tr><td>Valvola motorizzata</td><td>Più robusta</td><td>Va installata</td></tr>\n<tr><td>Solo sensori</td><td>Spesa minima</td><td>Non chiude l'acqua</td></tr>\n</table>\n\n<h3>Attuatore da montare sulla valvola esistente</h3>\n<p>È un piccolo motore che si fissa sopra il rubinetto d'arresto che hai già e ne gira la leva al posto tuo. Non si tocca il tubo, quindi in genere non serve l'idraulico. Funziona però solo con le <b>valvole a sfera con leva</b> (quelle che si chiudono con un quarto di giro) e di diametro compatibile: i modelli diffusi indicano tubazioni DN15, DN20 e DN25, cioè 1/2\", 3/4\" e 1\". Con le vecchie saracinesche a volantino, che richiedono molti giri, non è adatto. I tempi di chiusura dichiarati vanno da pochi secondi a circa 20, a seconda del modello e della valvola.</p>\n\n<h3>Valvola motorizzata completa</h3>\n<p>Qui la valvola e il motore sono un pezzo unico, che sostituisce un tratto di tubo. È la soluzione più pulita e affidabile nel tempo, ma va installata da un idraulico, con l'acqua chiusa a monte. Conviene se devi comunque rifare l'impianto o se il rubinetto d'arresto esistente è vecchio, duro o non a sfera.</p>\n\n<h3>Solo sensori</h3>\n<p>Se oggi vuoi solo essere avvisato, puoi partire dai sensori: costano poco e ti mandano una notifica. Il limite è che, se sei lontano, qualcuno deve comunque andare a chiudere l'acqua.</p>\n<p><a class=\"btn-amz\" href=\"https://www.amazon.it/s?k=valvola+acqua+smart+zigbee&amp;tag=bussolaacquis-21\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Vedi le valvole e gli attuatori smart su Amazon</a></p>\n<p class=\"nota-amz\">Link affiliato: se acquisti, Bussola Acquisti riceve una piccola commissione senza costi per te.</p>\n\n<h2>Prima di comprare: controlla il tuo impianto</h2>\n<ol>\n<li><b>Trova il rubinetto generale del tuo appartamento.</b> Deve essere sulla tua linea, a valle del contatore. Il contatore appartiene al gestore e non va manomesso; in condominio non puoi intervenire sulle colonne comuni.</li>\n<li><b>Guarda che tipo di valvola è.</b> Leva che ruota di 90 gradi: valvola a sfera, adatta agli attuatori. Volantino rotondo con molti giri: saracinesca, serve una valvola nuova.</li>\n<li><b>Misura il tubo.</b> Il diametro (1/2\", 3/4\" o 1\") decide quale attuatore o valvola compri. Spesso è scritto sul corpo della valvola.</li>\n<li><b>Prova la leva a mano.</b> Se è durissima o bloccata dal calcare, nessun motore la girerà in modo affidabile: prima va sistemata o sostituita.</li>\n<li><b>Verifica lo spazio e la corrente.</b> L'attuatore deve starci attorno alla valvola. Se è alimentato a rete serve una presa vicina; se va a batterie, nessun cavo ma batterie da controllare.</li>\n</ol>\n\n<h2>Come scegliere valvola e sensori</h2>\n<ul>\n<li><b>Protocollo:</b> Zigbee e Thread consumano poco e permettono di collegare molti sensori a batteria tramite un hub; il Wi-Fi non chiede hub ma pesa di più sulle batterie. Se hai già un ecosistema (hub Zigbee, sistema d'allarme, Home Assistant), scegli dispositivi compatibili. Sui protocolli trovi più dettagli nella guida alle <a href=\"valvole-termostatiche-smart-come-sceglierle.html\">valvole termostatiche smart</a>.</li>\n<li><b>Automazione locale:</b> meglio se la regola \"acqua rilevata, chiudi\" gira sull'hub di casa e non solo nel cloud: funziona anche quando la connessione Internet cade.</li>\n<li><b>Alimentazione e blackout:</b> un attuatore a batterie chiude anche senza corrente, a patto che sensori e hub restino attivi. Se l'hub è alimentato a rete, valuta un piccolo gruppo di continuità per router e hub.</li>\n<li><b>Tipo di sensore:</b> quelli <b>puntuali</b> sono piccoli dischi da appoggiare a terra; quelli <b>a cavo sensibile</b> coprono una striscia lunga, utile dietro una fila di elettrodomestici. Alcuni hanno anche una sonda separata da infilare sotto il mobile.</li>\n<li><b>Funzione anti-blocco:</b> una valvola che resta aperta per anni può grippare. Alcuni modelli la muovono da soli periodicamente, oppure puoi programmare tu una chiusura e riapertura al mese.</li>\n<li><b>Comando manuale:</b> deve restare possibile aprire e chiudere a mano, con un pulsante o con la leva, se le batterie sono scariche o l'app non risponde.</li>\n</ul>\n\n<h2>Dove mettere i sensori</h2>\n<p>Pensa a dove l'acqua uscirebbe e dove andrebbe a finire: i pavimenti non sono mai perfettamente piani, quindi il sensore va nel punto più basso, non solo vicino all'elettrodomestico. I posti classici sono dietro o sotto la <b>lavatrice</b> e la <b>lavastoviglie</b>, sul fondo del mobile sotto il <b>lavello</b>, accanto allo <b>scaldabagno</b> o alla caldaia, vicino all'addolcitore se ce l'hai, e sotto il lavabo del bagno se ha tubi flessibili. In una casa di 70-80 metri quadrati con cucina e un bagno, di solito bastano tre o quattro sensori per coprire i punti a rischio.</p>\n<p><a class=\"btn-amz\" href=\"https://www.amazon.it/s?k=sensore+perdita+acqua+zigbee&amp;tag=bussolaacquis-21\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Vedi i sensori di perdita d'acqua su Amazon</a></p>\n\n<h2>Quando scatta l'allarme: cosa fare</h2>\n<p>Impostare bene la notifica conta quanto l'hardware. Fai arrivare l'avviso a più persone di casa e, se puoi, anche a un vicino di fiducia. Quando la valvola chiude, controlla nell'app quale sensore ha dato l'allarme, asciuga il pavimento e cerca l'origine: un flessibile, un raccordo, il troppo pieno della lavatrice. Riapri l'acqua solo dopo, osservando il punto per qualche minuto. Se l'allarme si ripete senza acqua visibile, sposta il sensore: la condensa di un tubo freddo può bastare a bagnarlo.</p>\n\n<h2>Errori da evitare</h2>\n<ul>\n<li><b>Comprare l'attuatore senza guardare la valvola:</b> con una saracinesca a volantino non si monta.</li>\n<li><b>Mettere il sensore nel posto sbagliato:</b> lontano dal punto basso, scatta solo quando la pozza è già grande.</li>\n<li><b>Dimenticare le batterie:</b> un sensore scarico non avvisa. Attiva le notifiche di batteria bassa.</li>\n<li><b>Non provare mai il sistema:</b> una volta ogni qualche mese bagna un sensore con un panno umido e controlla che la valvola chiuda davvero.</li>\n<li><b>Usarlo come scusa per non cambiare i flessibili:</b> i tubi della lavatrice e dei sanitari invecchiano. Il sistema limita il danno, non lo previene.</li>\n</ul>\n\n<h2>Sicurezza</h2>\n<p>Se in casa hai uno scaldabagno elettrico o una caldaia, informati nel manuale su cosa succede se l'acqua fredda viene chiusa a lungo mentre l'apparecchio è acceso: in caso di chiusura per una perdita, è prudente spegnerlo finché non hai capito cosa è successo. L'installazione di una valvola motorizzata sul tubo va fatta da un idraulico; i lavori su prese e alimentazione elettrica vicino all'acqua, da un elettricista. Prima di riaprire l'acqua dopo un allarme, trova e ripara la perdita.</p>\n\n<p class=\"tip\"><b>In breve:</b> se il rubinetto generale è una valvola a sfera con leva, un attuatore smart a batterie si monta senza idraulico; con una vecchia saracinesca serve una valvola motorizzata nuova. Abbina tre o quattro sensori nei punti bassi vicino a lavatrice, lavastoviglie, lavello e scaldabagno, scegli un protocollo compatibile con il tuo hub e prova il sistema ogni qualche mese.</p>",
+  "punti": [
+   "Sensore e valvola chiudono l'acqua in pochi secondi.",
+   "Con la valvola a leva basta un attuatore, senza idraulico.",
+   "Con la saracinesca a volantino serve una valvola nuova.",
+   "Sensori nei punti bassi, e un test ogni qualche mese."
+  ],
+  "faq": [
+   {
+    "q": "Serve l'idraulico per una valvola dell'acqua smart?",
+    "a": "Non per gli attuatori che si montano sopra una valvola a sfera con leva esistente. Serve invece per una valvola motorizzata completa, che sostituisce un tratto di tubo."
+   },
+   {
+    "q": "Funziona con la vecchia saracinesca a volantino?",
+    "a": "In genere no: gli attuatori smart sono fatti per le valvole a sfera che si chiudono con un quarto di giro. Con una saracinesca conviene far montare una valvola nuova."
+   },
+   {
+    "q": "Cosa succede se manca la corrente o Internet?",
+    "a": "Un attuatore a batterie può chiudere anche senza corrente, se sensori e hub restano attivi. Un'automazione che gira sull'hub di casa funziona anche senza Internet; una che dipende solo dal cloud no."
+   },
+   {
+    "q": "Quanti sensori di perdita servono?",
+    "a": "Uno per ogni punto a rischio: lavatrice, lavastoviglie, lavello, scaldabagno o caldaia ed eventuali sanitari con flessibili. In un appartamento medio sono spesso tre o quattro."
+   }
+  ],
+  "quiz": {
+   "domande": [
+    {
+     "q": "Com'è il rubinetto generale del tuo appartamento?",
+     "opzioni": [
+      [
+       "Ha una leva che gira di un quarto",
+       "ATTUATORE"
+      ],
+      [
+       "Ha un volantino rotondo con molti giri",
+       "VALVOLA"
+      ],
+      [
+       "Non lo so o non lo raggiungo",
+       "SENSORI"
+      ]
+     ]
+    },
+    {
+     "q": "Cosa ti serve di più?",
+     "opzioni": [
+      [
+       "Chiudere l'acqua da solo quando sono via",
+       "ATTUATORE"
+      ],
+      [
+       "Una soluzione definitiva e robusta",
+       "VALVOLA"
+      ],
+      [
+       "Per ora solo essere avvisato",
+       "SENSORI"
+      ]
+     ]
+    },
+    {
+     "q": "Lavori sull'impianto in vista?",
+     "opzioni": [
+      [
+       "No, voglio montarlo da solo",
+       "ATTUATORE"
+      ],
+      [
+       "Sì, chiamerò comunque l'idraulico",
+       "VALVOLA"
+      ],
+      [
+       "Non adesso, vedrò più avanti",
+       "SENSORI"
+      ]
+     ]
+    }
+   ],
+   "risultati": {
+    "ATTUATORE": {
+     "titolo": "Un attuatore smart sulla valvola esistente",
+     "testo": "Se il rubinetto generale è una valvola a sfera con leva, un attuatore smart si monta senza idraulico. Controlla diametro e spazio attorno alla valvola, abbinalo a tre o quattro sensori nei punti bassi e verifica che la leva giri bene a mano. Se scopri che hai una saracinesca a volantino, serve invece una valvola motorizzata nuova."
+    },
+    "VALVOLA": {
+     "titolo": "Una valvola motorizzata completa",
+     "testo": "Una valvola con motore integrato, montata dall'idraulico sulla tua linea dopo il contatore, è la soluzione più robusta e funziona con qualsiasi impianto. Scegli un protocollo compatibile con il tuo hub, un comando manuale di emergenza e aggiungi i sensori vicino a lavatrice, lavello e scaldabagno."
+    },
+    "SENSORI": {
+     "titolo": "Parti dai sensori di perdita",
+     "testo": "Per cominciare bastano alcuni sensori di perdita con notifica sul telefono, da mettere nei punti bassi vicino a lavatrice, lavastoviglie, lavello e scaldabagno. Scegli un protocollo che in futuro possa comandare anche una valvola, così potrai aggiungerla senza cambiare tutto."
+    }
+   }
+  }
+ },
+ {
+  "sez": "cucina",
+  "slug": "coltello-da-chef-o-santoku-quale-scegliere",
+  "titolo": "Coltello da chef o santoku: quale scegliere per tagliare tutto in cucina",
+  "desc": "Coltello da chef o santoku? Differenze di forma, acciaio e taglio, la lunghezza giusta per te e gli errori che rovinano la lama: scegli il coltello tuttofare.",
+  "html": "<p>Se in cucina usi sempre lo stesso coltello per tutto, dalla cipolla al petto di pollo, quel coltello è il più importante che hai. E quando arriva il momento di sostituirlo, le due strade principali sono quasi sempre queste: il classico <b>coltello da chef</b> di tradizione europea o il <b>santoku</b> giapponese. Si somigliano, fanno più o meno le stesse cose, ma hanno forme diverse che premiano gesti diversi. Scegliere bene non dipende dalla moda, ma da come tagli, da quanto è grande la tua mano e da quanta cura sei disposto a dedicare alla lama.</p>\n\n<h2>Due coltelli, due modi di tagliare</h2>\n<p>Il <b>coltello da chef</b> ha una lama lunga, di solito tra 20 e 25 cm, con il filo curvo verso la punta e la punta acuminata. La curva permette il <b>taglio a dondolo</b>: la punta resta appoggiata sul tagliere e la lama si alza e si abbassa come una leva. È il gesto ideale per tritare erbe, aglio e cipolla molto fini.</p>\n<p>Il <b>santoku</b> è più corto, in genere tra 16 e 18 cm, con il filo quasi dritto e la punta che scende verso il basso. Il nome viene spesso tradotto come \"tre virtù\", perché è pensato per carne, pesce e verdure. Con il filo dritto il gesto naturale è il <b>taglio in avanti e in basso</b>: la lama scivola sul tagliere in tutta la sua lunghezza. Molti santoku hanno sul fianco degli incavi ovali (lama alveolata) che aiutano le fette a staccarsi.</p>\n\n<h2>Le differenze in breve</h2>\n<table>\n<tr><th>Tipo</th><th>Punto forte</th><th>Limite</th></tr>\n<tr><td>Chef europeo</td><td>Taglio a dondolo</td><td>Più lungo e pesante</td></tr>\n<tr><td>Santoku</td><td>Fette sottili, leggero</td><td>Punta poco utile</td></tr>\n<tr><td>Chef giapponese</td><td>Lama sottile e lunga</td><td>Più delicato</td></tr>\n</table>\n<p>L'ultima riga merita una nota: il <b>gyuto</b> è il coltello da chef in stile giapponese, con la forma occidentale ma una lama più sottile e dura. È una via di mezzo per chi ama il taglio a dondolo ma vuole la leggerezza di un coltello giapponese.</p>\n\n<h2>Acciaio, durezza e angolo del filo</h2>\n<p>La forma conta, ma conta altrettanto come è fatta la lama. La durezza dell'acciaio si misura in gradi <b>HRC</b> (scala Rockwell). Molti coltelli di tradizione tedesca stanno intorno ai 55-58 HRC; quelli giapponesi partono spesso da 60 HRC e oltre. Cosa cambia in pratica:</p>\n<ul>\n<li><b>Acciaio più morbido</b> (55-58 HRC): perdona gli urti, si raddrizza bene con l'acciaino, ma il filo si arrotonda prima e va ravvivato spesso.</li>\n<li><b>Acciaio più duro</b> (60 HRC e oltre): tiene il filo più a lungo e permette angoli più sottili, ma è più fragile. Ossa, croste dure, cibi surgelati o un tagliere di vetro possono scheggiarlo.</li>\n</ul>\n<p>Anche l'<b>angolo di affilatura</b> fa la differenza. I coltelli giapponesi sono spesso affilati intorno ai 15 gradi per lato, quelli europei tradizionali intorno ai 20, anche se molti produttori occidentali oggi usano angoli più sottili. Un angolo più acuto entra nel pomodoro senza schiacciarlo, uno più aperto è più resistente. Controlla l'angolo nella scheda: ti servirà quando dovrai affilarlo, come spieghiamo nella guida su <a href=\"affilacoltelli-manuale-o-elettrico-come-scegliere.html\">affilacoltelli manuale o elettrico</a>.</p>\n<p>Attenzione ai nomi: esistono santoku \"europei\" in acciaio tedesco e coltelli da chef in acciaio giapponese. La forma dice come taglia, la scheda tecnica dice come si comporta.</p>\n<p><a class=\"btn-amz\" href=\"https://www.amazon.it/s?k=coltello+santoku&amp;tag=bussolaacquis-21\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Vedi i coltelli santoku su Amazon</a></p>\n<p class=\"nota-amz\">Link affiliato: se acquisti, Bussola Acquisti riceve una piccola commissione senza costi per te.</p>\n\n<h2>Forgiato o tranciato, e il codolo</h2>\n<p>Nelle schede troverai due modi di costruire la lama. Il coltello <b>forgiato</b> nasce da un pezzo d'acciaio scaldato e battuto: di solito è più spesso vicino al manico e spesso ha una <b>ghiera</b>, il rigonfiamento tra lama e impugnatura che protegge le dita e sposta il peso indietro. Il coltello <b>tranciato</b> (o stampato) è ritagliato da una lamiera: è più leggero, costa meno e può tagliare benissimo, come dimostrano molti coltelli professionali da cucina. Guarda anche il <b>codolo</b>, la parte della lama che entra nel manico: se è passante e visibile per tutta la lunghezza, il coltello è più bilanciato e robusto; se è nascosto, come nei manici giapponesi tradizionali, il coltello è più leggero e la sensazione in mano cambia. Nessuna delle due soluzioni è sbagliata: conta che il coltello ti sembri equilibrato quando lo impugni.</p>\n\n<h2>Come scegliere: le domande giuste</h2>\n<ol>\n<li><b>Come tagli di solito?</b> Se trituri a dondolo, il coltello da chef è il tuo. Se tagli soprattutto verdure a fette e cubetti spingendo la lama in avanti, il santoku è più naturale.</li>\n<li><b>Quanto spazio hai sul tagliere?</b> Una lama da 25 cm su un tagliere piccolo è scomoda. Con un tagliere di 30-35 cm di lato, un santoku da 18 cm o uno chef da 20 cm sono più gestibili. Se stai cambiando anche il tagliere, leggi la nostra guida su <a href=\"tagliere-in-polietilene-o-legno-quale-scegliere.html\">tagliere in polietilene o legno</a>.</li>\n<li><b>Quanto è grande la tua mano?</b> Con mani piccole o polsi delicati, un coltello leggero e corto stanca meno. Il santoku spesso pesa meno del classico chef europeo con il manico pesante.</li>\n<li><b>Quanta manutenzione vuoi fare?</b> Se vuoi un coltello robusto da usare anche di fretta, scegli un acciaio più tenero. Se ti piace curare la lama e affilarla con la pietra, un acciaio duro ti ripaga.</li>\n<li><b>Lama liscia o alveolata?</b> Gli incavi aiutano con patate, formaggi e fette sottili; sono comodi ma non indispensabili, e con le affilature ripetute nel corso degli anni tendono ad avvicinarsi al filo.</li>\n<li><b>Manico:</b> deve stare bene in mano. Il manico occidentale è più pieno, quello giapponese tradizionale (spesso ottagonale o a \"D\") è più leggero e sposta il peso verso la lama.</li>\n</ol>\n<p>Una regola semplice: per un solo coltello tuttofare in una cucina di casa, un santoku da 16-18 cm o uno chef da 20 cm coprono quasi tutto. A completarlo bastano uno spelucchino per i lavori piccoli e un coltello da pane seghettato.</p>\n<p><a class=\"btn-amz\" href=\"https://www.amazon.it/s?k=coltello+da+chef+20+cm&amp;tag=bussolaacquis-21\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Confronta i coltelli da chef da 20 cm su Amazon</a></p>\n\n<h2>Errori da evitare</h2>\n<ul>\n<li><b>Usare un santoku duro per tagliare ossa, zucca dura o cibi congelati:</b> la lama sottile si scheggia. Per questi lavori serve un coltello più robusto.</li>\n<li><b>Lavarlo in lavastoviglie:</b> detersivi, calore e urti rovinano filo e manico. Lavalo a mano e asciugalo subito.</li>\n<li><b>Tagliare su vetro, marmo o ceramica:</b> rovinano il filo in pochi colpi. Usa legno o polietilene.</li>\n<li><b>Raschiare il tagliere con il filo:</b> per raccogliere gli ingredienti gira la lama e usa il dorso.</li>\n<li><b>Scegliere la lama più lunga \"perché fa più cose\":</b> un coltello che non controlli bene è meno preciso e meno sicuro.</li>\n</ul>\n\n<h2>Sicurezza</h2>\n<p>Un coltello affilato è più sicuro di uno che non taglia, perché non scivola e non costringe a spingere. Tieni le dita della mano che regge il cibo piegate \"ad artiglio\", con le nocche contro la lama. Non lasciare il coltello nel lavello pieno d'acqua, dove non si vede, e conservalo in un ceppo, su una barra magnetica o con un copri-lama, non sciolto nel cassetto. Quando la lama comincia a scivolare sulla buccia del pomodoro invece di inciderla, è il momento di affilarla.</p>\n\n<p class=\"tip\"><b>In breve:</b> se trituri con il movimento a dondolo e ti piacciono le lame lunghe, scegli un coltello da chef da 20 cm. Se tagli soprattutto verdure a fette e cubetti e vuoi un coltello leggero e maneggevole, scegli un santoku da 16-18 cm. Acciaio più tenero per un uso senza pensieri, più duro per un filo che dura, ma da trattare con cura.</p>",
+  "punti": [
+   "Lo chef taglia a dondolo, il santoku in avanti.",
+   "Santoku 16-18 cm, chef 20 cm: misure da cucina di casa.",
+   "Acciaio duro tiene il filo ma si scheggia di più.",
+   "Mai in lavastoviglie, mai su vetro o marmo."
+  ],
+  "faq": [
+   {
+    "q": "Il santoku può sostituire il coltello da chef?",
+    "a": "Per la maggior parte dei tagli di tutti i giorni sì: verdure, carne disossata e pesce. Si adatta meno al taglio a dondolo per tritare finissimo, dove la lama curva dello chef è più comoda."
+   },
+   {
+    "q": "Che lunghezza scegliere?",
+    "a": "In una cucina di casa un santoku da 16-18 cm o un coltello da chef da 20 cm coprono quasi tutto. Lame più lunghe servono soprattutto con taglieri grandi e grandi quantità."
+   },
+   {
+    "q": "I coltelli giapponesi sono più fragili?",
+    "a": "Gli acciai più duri, spesso usati nei coltelli giapponesi, tengono il filo più a lungo ma sono più soggetti a scheggiarsi con ossa, cibi surgelati o taglieri duri. Vanno usati e conservati con più cura."
+   },
+   {
+    "q": "La lama alveolata serve davvero?",
+    "a": "Aiuta le fette di patate, formaggi e verdure umide a staccarsi dalla lama. È comoda ma non indispensabile."
+   }
+  ],
+  "quiz": {
+   "domande": [
+    {
+     "q": "Come tagli di solito?",
+     "opzioni": [
+      [
+       "Tengo la punta sul tagliere e faccio dondolare la lama",
+       "CHEF"
+      ],
+      [
+       "Spingo la lama in avanti e in basso",
+       "SANTOKU"
+      ]
+     ]
+    },
+    {
+     "q": "Cosa tagli più spesso?",
+     "opzioni": [
+      [
+       "Erbe, aglio e cipolla tritati fini",
+       "CHEF"
+      ],
+      [
+       "Verdure a fette e cubetti",
+       "SANTOKU"
+      ],
+      [
+       "Un po' di tutto, anche pezzi di carne grandi",
+       "CHEF"
+      ]
+     ]
+    },
+    {
+     "q": "Che coltello ti mette più a tuo agio?",
+     "opzioni": [
+      [
+       "Lungo e con un po' di peso",
+       "CHEF"
+      ],
+      [
+       "Corto e leggero",
+       "SANTOKU"
+      ]
+     ]
+    }
+   ],
+   "risultati": {
+    "CHEF": {
+     "titolo": "Il coltello da chef",
+     "testo": "La lama curva e lunga asseconda il taglio a dondolo e i lavori grandi. Una lama da 20 cm è la misura più versatile in casa. Se ti piace la leggerezza, guarda un gyuto, il coltello da chef in stile giapponese; se vuoi zero pensieri, un acciaio più tenero che si ravviva con l'acciaino."
+    },
+    "SANTOKU": {
+     "titolo": "Il santoku",
+     "testo": "Il filo quasi dritto e la lama corta rendono naturale il taglio in avanti e le fette sottili, con meno fatica per mano e polso. Scegli 16-18 cm e, se tagli molte patate o formaggi, valuta la lama alveolata. Lavalo a mano e non usarlo su ossa o cibi surgelati."
+    }
+   }
+  }
+ },
+ {
   "sez": "cucina",
   "slug": "pentola-a-pressione-acciaio-o-alluminio",
   "titolo": "Pentola a pressione in acciaio o alluminio: quale scegliere e di che misura",
