@@ -1,5 +1,325 @@
 [
  {
+  "sez": "casa-smart",
+  "slug": "videocitofono-smart-memoria-locale-o-cloud",
+  "titolo": "Videocitofono smart con memoria locale o cloud: quale scegliere",
+  "desc": "Videocitofono smart: memoria microSD, hub locale o cloud in abbonamento. Costi negli anni, privacy, alimentazione, regole del Garante ed errori da evitare.",
+  "html": "<p>Hai visto un videocitofono smart a un prezzo interessante, ma dopo l'installazione scopri che per rivedere chi ha suonato mentre eri fuori serve un abbonamento mensile. È la sorpresa più comune con questi dispositivi: il prezzo di acquisto dice poco, perché la vera differenza sta in <b>dove finiscono le registrazioni</b>. Su una scheda microSD o un hub in casa, oppure sui server del produttore con un canone. In questa guida vediamo cosa cambia tra le due soluzioni per costi, privacy e affidabilità, e cosa controllare prima di comprare.</p>\n\n<h2>Memoria locale, cloud o ibrido: le tipologie</h2>\n\n<table>\n<tr><th>Archiviazione</th><th>Punto forte</th><th>Limite</th></tr>\n<tr><td><b>microSD nel dispositivo</b></td><td>Nessun canone</td><td>Si può rubare</td></tr>\n<tr><td><b>Hub o NVR in casa</b></td><td>Video al sicuro dentro</td><td>Apparecchio in più</td></tr>\n<tr><td><b>Cloud in abbonamento</b></td><td>Video sempre altrove</td><td>Costo ricorrente</td></tr>\n<tr><td><b>Ibrido</b></td><td>Locale più backup</td><td>Più da configurare</td></tr>\n</table>\n\n<h3>Memoria locale</h3>\n\n<p>Le clip si salvano su una scheda microSD inserita nel videocitofono, nella suoneria interna o in una base, oppure su un hub o un videoregistratore di rete (NVR) dentro casa. Non ci sono canoni e i video restano a casa tua. Alcuni produttori elaborano anche il riconoscimento di persone e pacchi direttamente sul dispositivo, senza abbonamento: è un dato da cercare nella scheda. Il limite principale riguarda la scheda montata all'esterno: se qualcuno stacca il videocitofono, porta via anche le registrazioni. Per questo un hub o una base interna sono più sicuri della sola microSD nel pulsante.</p>\n\n<h3>Cloud in abbonamento</h3>\n\n<p>Le clip vengono caricate su Internet e si rivedono dall'app ovunque tu sia. Il vantaggio è che restano disponibili anche se il dispositivo viene danneggiato o rubato. Lo svantaggio è il costo ricorrente e la dipendenza dal servizio: con alcuni marchi, senza abbonamento, puoi vedere la diretta e rispondere alle chiamate ma i video non vengono salvati affatto. Ring, per esempio, lo scrive chiaramente nelle sue pagine di assistenza. Prima di comprare, quindi, verifica cosa resta funzionante senza abbonamento, e non solo cosa offre il piano a pagamento.</p>\n\n<h3>Soluzioni ibride</h3>\n\n<p>Diversi modelli salvano in locale e offrono il cloud come opzione. Altri supportano protocolli come RTSP o ONVIF, che permettono di registrare su un NAS o su un NVR di altre marche. È la scelta più flessibile, ma richiede un po' di pratica con la configurazione della rete.</p>\n\n<h2>I criteri di scelta</h2>\n\n<h3>1. Il costo vero negli anni</h3>\n\n<p>Per confrontare due modelli non guardare solo il prezzo di acquisto. Fai questo conto: prezzo del dispositivo, più il canone annuale moltiplicato per gli anni in cui pensi di usarlo, più l'eventuale scheda microSD o hub. Controlla anche se l'abbonamento copre un solo dispositivo o tutti quelli della casa: se prevedi di aggiungere videocamere, un piano per indirizzo può cambiare il calcolo. E ricorda che le condizioni dei servizi possono cambiare nel tempo.</p>\n\n<h3>2. Quanta memoria serve</h3>\n\n<p>Un videocitofono registra di solito clip brevi quando qualcuno suona o viene rilevato un movimento, quindi una scheda di media capacità basta per settimane di eventi. La registrazione continua 24 ore su 24 riempie la memoria molto più in fretta e su alcuni marchi richiede un abbonamento. Controlla la capacità massima della microSD supportata e usa schede adatte alla videosorveglianza, pensate per scritture continue. Quando la scheda è piena, di solito il dispositivo sovrascrive le clip più vecchie: verifica che questa funzione ci sia.</p>\n\n<h3>3. Alimentazione e collegamento</h3>\n\n<ul>\n<li><b>A batteria:</b> si installa ovunque, ma va ricaricata. Molte registrazioni e il freddo intenso accorciano l'autonomia.</li>\n<li><b>Cablato:</b> sfrutta i fili del vecchio campanello, non va mai ricaricato e permette funzioni più continue. Controlla la tensione richiesta nella scheda.</li>\n<li><b>Wi-Fi:</b> il segnale deve arrivare forte fino alla porta. Molti modelli lavorano solo sulla banda a 2,4 GHz; se il router è lontano, valuta un ripetitore.</li>\n</ul>\n\n<p>Attenzione ai condomini: un videocitofono smart Wi-Fi non sostituisce da solo il citofono condominiale collegato al portone. Per aprire il portone dallo smartphone esistono moduli specifici da collegare all'impianto esistente: verifica la compatibilità con il tuo citofono prima di comprare.</p>\n\n<h3>4. Privacy e sicurezza dei dati</h3>\n\n<p>Con la memoria locale i video non escono da casa, ma è comunque importante proteggere l'app con una password robusta e l'autenticazione a due fattori. Con il cloud, leggi dove sono conservati i video, per quanto tempo e se il produttore offre la crittografia end-to-end. In ogni caso, scegli marchi che rilasciano aggiornamenti del firmware con regolarità.</p>\n\n<h2>Cosa puoi inquadrare: le regole del Garante</h2>\n\n<p>Un videocitofono è una piccola telecamera e le regole sulla videosorveglianza valgono anche per lui. Secondo le indicazioni del Garante per la protezione dei dati personali, un privato che riprende per uso domestico deve limitare l'inquadratura agli spazi di sua esclusiva proprietà, come l'ingresso di casa, e non riprendere aree comuni come pianerottolo, scale e cortile condominiale, né la strada pubblica o le proprietà dei vicini. In pratica:</p>\n\n<ul>\n<li>orienta l'obiettivo verso la tua porta o il tuo vialetto;</li>\n<li>usa le <b>zone di privacy</b> o le maschere che molti modelli offrono per oscurare le aree che non ti appartengono;</li>\n<li>riduci la zona di rilevamento del movimento, così eviti anche notifiche inutili per chi passa;</li>\n<li>se il pianerottolo è condiviso, valuta un modello che registri solo quando suonano.</li>\n</ul>\n\n<p>Le stesse regole valgono per le videocamere di casa: trovi altri consigli nella guida su <a href=\"come-scegliere-videocamera-wifi-casa.html\">come scegliere una videocamera Wi-Fi per la casa</a>. Se stai rinnovando l'ingresso, può interessarti anche la guida alla <a href=\"serratura-smart-impronta-o-smartphone-come-sceglierla.html\">serratura smart con impronta o smartphone</a>.</p>\n\n<h2>Tre situazioni tipiche</h2>\n\n<ul>\n<li><b>Villetta con cancello e vialetto:</b> qui l'inquadratura resta facilmente dentro la proprietà. Un modello cablato con hub interno registra senza canoni e non va mai ricaricato.</li>\n<li><b>Appartamento in condominio:</b> il pulsante sta sul pianerottolo comune, quindi conta molto poter limitare la ripresa. Meglio un modello che registri solo quando suonano, con zone di privacy, e verifica a parte come aprire il portone.</li>\n<li><b>Casa spesso vuota o seconda casa:</b> se nessuno controlla il dispositivo per giorni, il cloud o un backup esterno proteggono le clip anche in caso di furto o guasto della scheda.</li>\n</ul>\n\n<h2>Come leggere la scheda tecnica</h2>\n\n<ol>\n<li><b>Archiviazione:</b> microSD inclusa o no, capacità massima, hub o NVR compatibili, cloud facoltativo o obbligatorio.</li>\n<li><b>Funzioni senza abbonamento:</b> registrazione, cronologia, riconoscimento di persone e pacchi.</li>\n<li><b>Video:</b> risoluzione e formato dell'immagine. Un formato verticale mostra la persona dalla testa ai piedi e i pacchi a terra.</li>\n<li><b>Visione notturna</b> e grado di protezione IP per pioggia e polvere.</li>\n<li><b>Alimentazione:</b> batteria, cablato o entrambi.</li>\n<li><b>Compatibilità:</b> Alexa, Google Home, Apple Home, suonerie interne e monitor.</li>\n</ol>\n\n<h2>Errori da evitare</h2>\n\n<ul>\n<li><b>Guardare solo il prezzo di acquisto.</b> Un canone di pochi euro al mese, in cinque anni, può superare il costo del dispositivo.</li>\n<li><b>Dare per scontato che registri senza abbonamento.</b> Con alcuni marchi senza piano non si salva nulla.</li>\n<li><b>Lasciare tutto sulla microSD esterna.</b> Se il dispositivo viene strappato, perdi anche le prove.</li>\n<li><b>Inquadrare strada e pianerottolo.</b> Oltre a violare le regole sulla privacy, riempi la memoria di clip inutili.</li>\n<li><b>Installarlo dove il Wi-Fi è debole.</b> Le chiamate arrivano in ritardo o non arrivano.</li>\n</ul>\n\n<p class=\"tip\"><b>In breve:</b> se vuoi zero canoni e i video in casa, scegli la memoria locale, meglio con un hub interno che con la sola microSD nel pulsante. Se vuoi le clip al sicuro anche in caso di furto, il cloud ha senso, ma calcola il costo negli anni. In entrambi i casi verifica cosa funziona senza abbonamento e inquadra solo il tuo ingresso.</p>\n",
+  "punti": [
+   "Verifica cosa registra senza abbonamento.",
+   "Un hub interno protegge i video dai furti.",
+   "Calcola il canone su più anni.",
+   "Inquadra solo il tuo ingresso."
+  ],
+  "faq": [
+   {
+    "q": "Un videocitofono smart funziona senza abbonamento?",
+    "a": "Dipende dal marchio. Con alcuni, senza piano, puoi vedere la diretta e rispondere ma i video non vengono salvati; altri registrano su microSD o hub in casa senza canoni. Controllalo prima di comprare."
+   },
+   {
+    "q": "Meglio microSD o hub interno?",
+    "a": "Entrambi evitano il canone. L'hub o la base interna sono più sicuri, perché se qualcuno stacca il videocitofono dalla parete le registrazioni restano in casa."
+   },
+   {
+    "q": "Posso inquadrare il pianerottolo del condominio?",
+    "a": "Secondo le indicazioni del Garante privacy, chi riprende per uso domestico deve limitarsi agli spazi di sua esclusiva proprietà, escludendo pianerottolo, scale, strada e proprietà dei vicini. Usa le zone di privacy del dispositivo."
+   },
+   {
+    "q": "Il videocitofono smart sostituisce il citofono condominiale?",
+    "a": "Non da solo. Per aprire il portone condominiale dallo smartphone servono moduli specifici compatibili con l'impianto esistente: verifica il tuo citofono prima dell'acquisto."
+   }
+  ],
+  "quiz": {
+   "domande": [
+    {
+     "q": "Vuoi pagare un canone mensile?",
+     "opzioni": [
+      [
+       "No, preferisco zero canoni",
+       "L"
+      ],
+      [
+       "Sì, se serve",
+       "C"
+      ],
+      [
+       "Dipende da cosa offre",
+       "L"
+      ]
+     ]
+    },
+    {
+     "q": "Cosa ti preoccupa di più?",
+     "opzioni": [
+      [
+       "Che i video escano di casa",
+       "L"
+      ],
+      [
+       "Perdere i video se lo rubano",
+       "C"
+      ],
+      [
+       "Spendere troppo negli anni",
+       "L"
+      ]
+     ]
+    }
+   ],
+   "risultati": {
+    "L": {
+     "titolo": "Videocitofono con memoria locale",
+     "testo": "Scegli un modello che registri su hub o base interna, o almeno su microSD, con riconoscimento delle persone senza abbonamento. Se temi il furto del dispositivo, preferisci l'hub interno o un modello ibrido con cloud facoltativo."
+    },
+    "C": {
+     "titolo": "Videocitofono con cloud",
+     "testo": "Il cloud tiene le clip al sicuro anche se il dispositivo viene danneggiato. Calcola il canone sugli anni di utilizzo e verifica cosa funziona senza piano. Se vuoi limitare i costi, valuta un modello ibrido che salvi anche in locale."
+    }
+   }
+  }
+ },
+ {
+  "sez": "cucina",
+  "slug": "casseruola-ghisa-smaltata-o-alluminio-pressofuso",
+  "titolo": "Casseruola in ghisa smaltata o alluminio pressofuso: quale scegliere",
+  "desc": "Casseruola in ghisa smaltata o alluminio pressofuso per cotture lente: peso, calore, antiaderente, induzione, forno e manutenzione. Come scegliere bene.",
+  "html": "<p>Per un ragù che sobbolle tutta la mattina, uno spezzatino o un brasato da finire in forno serve una casseruola che tenga il calore costante e non attacchi sul fondo. Le due scelte più comuni sono la <b>ghisa smaltata</b>, pesante e quasi eterna, e l'<b>alluminio pressofuso</b>, leggero e quasi sempre antiaderente. Non sono due versioni dello stesso oggetto: si usano, si puliscono e invecchiano in modo diverso. Vediamo come scegliere in base a cosa cucini, al piano cottura che hai e al peso che sei disposto a sollevare.</p>\n\n<h2>Ghisa smaltata e alluminio pressofuso a confronto</h2>\n\n<table>\n<tr><th>Aspetto</th><th>Ghisa smaltata</th><th>Alluminio pressofuso</th></tr>\n<tr><td><b>Peso</b></td><td>Molto pesante</td><td>Leggero</td></tr>\n<tr><td><b>Calore</b></td><td>Lo trattiene a lungo</td><td>Si scalda in fretta</td></tr>\n<tr><td><b>Superficie</b></td><td>Smalto, non antiaderente</td><td>Rivestimento antiaderente</td></tr>\n<tr><td><b>Forno</b></td><td>Adatta, anche a lungo</td><td>Fino al limite indicato</td></tr>\n<tr><td><b>Durata</b></td><td>Decenni se curata</td><td>Finché dura il rivestimento</td></tr>\n</table>\n\n<p>Un chiarimento importante: l'alluminio pressofuso da cucina ha quasi sempre un <b>rivestimento antiaderente</b> all'interno, a base di PTFE o di ceramica sol-gel, perché l'alluminio nudo reagisce con i cibi acidi. Quindi non è un'alternativa agli antiaderenti: è un antiaderente con una struttura più spessa delle padelle stampate. Se cerchi una pentola senza rivestimenti antiaderenti, la scelta è la ghisa smaltata (o l'acciaio inox).</p>\n\n<h2>Come si comportano in cottura</h2>\n\n<h3>Ghisa smaltata: il calore che non cala</h3>\n\n<p>La ghisa si scalda lentamente ma, una volta calda, mantiene la temperatura molto a lungo. Per le cotture lente è un vantaggio: il sugo sobbolle in modo regolare anche a fiamma bassa, e se aggiungi ingredienti freddi la temperatura cala poco. Il coperchio pesante chiude bene e limita l'evaporazione. È la pentola classica per brasati che iniziano sul fornello e finiscono in forno, per lo spezzatino e anche per il pane cotto in pentola.</p>\n\n<p>Lo smalto interno non è antiaderente: all'inizio va usato con un filo di grasso e lasciando rosolare la carne finché non si stacca da sola. Con l'uso si impara presto a gestirlo.</p>\n\n<h3>Alluminio pressofuso: veloce e facile</h3>\n\n<p>L'alluminio conduce bene il calore: la casseruola si scalda in fretta e in modo uniforme, e risponde subito quando abbassi la fiamma. Il fondo e le pareti spessi della pressofusione aiutano a non creare punti troppo caldi. Il rivestimento antiaderente rende tutto più semplice: si cuoce con poco grasso e si lava in un attimo. Per le cotture lente sul fornello funziona bene, purché la fiamma resti bassa e regolare.</p>\n\n<h2>I criteri di scelta</h2>\n\n<h3>1. Il peso, da pieno</h3>\n\n<p>È il criterio più sottovalutato. La ghisa smaltata pesa molto già da vuota, e con dentro tre o quattro litri di sugo spostarla dal fornello al forno o al lavello richiede forza e due mani. Le casseruole in alluminio pressofuso da 24-28 cm pesano invece, secondo le schede dei produttori, da meno di un chilo a circa tre chili. Se hai problemi ai polsi o alla schiena, o se il forno è in basso, il peso conta più di qualsiasi altra caratteristica. Controlla sempre il peso netto nella scheda prima di comprare.</p>\n\n<h3>2. Il piano cottura</h3>\n\n<ul>\n<li><b>Induzione:</b> la ghisa è magnetica e funziona per natura. L'alluminio no: serve un fondo con piastra in acciaio, che va verificato nella scheda (simbolo induzione).</li>\n<li><b>Vetroceramica e induzione:</b> la ghisa pesante va appoggiata, non trascinata, per non graffiare il vetro.</li>\n<li><b>Gas:</b> vanno bene entrambe; con la ghisa scegli un fuoco proporzionato al fondo.</li>\n</ul>\n\n<h3>3. Il forno</h3>\n\n<p>Se fai brasati o pane in pentola, controlla la temperatura massima in forno. Per la ghisa il limite dipende spesso dal pomolo del coperchio: quelli in metallo resistono di più di quelli in plastica o fenolici. Per l'alluminio pressofuso i produttori indicano di solito limiti intorno ai 200-230 °C, a volte senza manici: leggi le istruzioni del modello.</p>\n\n<h3>4. Durata e manutenzione</h3>\n\n<p>Una casseruola in ghisa smaltata, se non si scheggia lo smalto, può durare decenni. L'alluminio antiaderente dura finché dura il rivestimento: quando si rovina o il cibo comincia ad attaccare, va sostituito. Per farlo durare di più:</p>\n<ul>\n<li>usa utensili in legno o silicone;</li>\n<li>non scaldarlo vuoto a fuoco alto;</li>\n<li>lavalo a mano con una spugna morbida, anche se è dichiarato adatto alla lavastoviglie.</li>\n</ul>\n\n<h3>5. Dimensione e forma</h3>\n\n<p>Per due persone una casseruola da 20-22 cm basta; per quattro persone e cotture abbondanti servono 24-28 cm. Le casseruole rotonde stanno meglio sui fornelli; quelle ovali sono comode per arrosti interi ma si scaldano meno uniformemente su un fornello rotondo. Controlla anche che le maniglie siano larghe abbastanza da afferrarle con i guanti da forno.</p>\n\n<h2>Come usarla bene nelle cotture lente</h2>\n\n<ol>\n<li><b>Scalda gradualmente.</b> Con la ghisa parti da fiamma media e lasciala arrivare in temperatura qualche minuto prima di rosolare; con l'alluminio bastano pochi istanti.</li>\n<li><b>Rosola a pezzi.</b> Se metti troppa carne insieme, la temperatura cala e la carne bolle invece di dorare. Rosola in due o tre volte.</li>\n<li><b>Sfuma e raschia il fondo.</b> Il vino o il brodo staccano i residui caramellati, che danno sapore. Sullo smalto e sull'antiaderente usa un cucchiaio di legno.</li>\n<li><b>Abbassa al minimo e copri.</b> Il sugo deve appena fremere. Con la ghisa puoi spesso abbassare più del solito, perché il calore accumulato fa il resto.</li>\n<li><b>Controlla il liquido.</b> Anche con un buon coperchio parte del liquido evapora: aggiungi brodo caldo, non freddo, soprattutto nella ghisa.</li>\n</ol>\n\n<p>Per chi passa dal fornello al forno, la ghisa ha un vantaggio pratico: dopo la rosolatura basta coprire e infornare a temperatura moderata, senza cambiare pentola. Con l'alluminio pressofuso lo stesso passaggio si può fare solo se il modello lo prevede e restando sotto il limite indicato.</p>\n\n<h2>Quale scegliere in base a cosa cucini</h2>\n\n<ul>\n<li><b>Brasati, stracotti e ragù di ore:</b> ghisa smaltata, che tiene il calore anche a fiamma minima.</li>\n<li><b>Pane in pentola e piatti dal fornello al forno:</b> ghisa smaltata con pomolo in metallo.</li>\n<li><b>Spezzatini, risotti, sughi di tutti i giorni:</b> alluminio pressofuso, più leggero e veloce da lavare.</li>\n<li><b>Cucina con poco grasso o per chi è alle prime armi:</b> alluminio antiaderente.</li>\n</ul>\n\n<p>Se vuoi cotture lente senza sorvegliare il fornello, valuta anche un apparecchio con programmi di cottura: trovi i criteri nella guida su <a href=\"come-scegliere-robot-da-cucina.html\">come scegliere un robot da cucina</a>.</p>\n\n<h2>Errori da evitare</h2>\n\n<ul>\n<li><b>Shock termici sulla ghisa.</b> Non versare acqua fredda nella pentola rovente e non scaldarla vuota a fuoco alto: lo smalto può incrinarsi.</li>\n<li><b>Utensili metallici.</b> Graffiano l'antiaderente e possono scheggiare lo smalto.</li>\n<li><b>Lasciare a lungo cibi acidi in una casseruola con smalto scheggiato.</b> Se lo smalto interno è rovinato, la ghisa sotto può arrugginire.</li>\n<li><b>Superare il limite di temperatura del forno.</b> Vale per il rivestimento antiaderente e per i pomoli non metallici.</li>\n<li><b>Comprarla troppo grande.</b> Una casseruola sovradimensionata sul fornello piccolo scalda male i bordi e, se in ghisa, pesa inutilmente.</li>\n</ul>\n\n<h2>Sicurezza</h2>\n\n<p>Maniglie e coperchi di entrambe diventano roventi, soprattutto dopo il forno: usa sempre le presine. Con la ghisa piena muoviti con due mani e appoggia la pentola su una superficie stabile e resistente al calore. Un rivestimento antiaderente molto graffiato o che si sfalda va sostituito.</p>\n\n<p class=\"tip\"><b>In breve:</b> la ghisa smaltata è la scelta per brasati e cotture di ore, anche in forno, se il peso non è un problema. L'alluminio pressofuso, quasi sempre antiaderente, è più leggero e facile da usare per i piatti di tutti i giorni. Controlla il peso netto, la compatibilità con il tuo piano cottura e la temperatura massima in forno.</p>\n",
+  "punti": [
+   "La ghisa trattiene il calore più a lungo.",
+   "L'alluminio pressofuso è quasi sempre antiaderente.",
+   "Controlla il peso netto nella scheda.",
+   "Verifica induzione e limite del forno."
+  ],
+  "faq": [
+   {
+    "q": "La casseruola in alluminio pressofuso è senza antiaderente?",
+    "a": "Quasi mai: all'interno ha di solito un rivestimento antiaderente in PTFE o ceramica, perché l'alluminio nudo reagisce con i cibi acidi. Se cerchi una pentola senza rivestimento antiaderente, scegli ghisa smaltata o acciaio inox."
+   },
+   {
+    "q": "La ghisa smaltata va bene sull'induzione?",
+    "a": "Sì, la ghisa è magnetica e funziona sull'induzione. Appoggiala senza trascinarla per non graffiare il vetro del piano."
+   },
+   {
+    "q": "Posso mettere la casseruola in forno?",
+    "a": "La ghisa smaltata sì, entro il limite indicato per il pomolo del coperchio. L'alluminio pressofuso ha in genere limiti intorno ai 200-230 °C, a volte senza manici: leggi le istruzioni del modello."
+   },
+   {
+    "q": "Quanto dura una casseruola in alluminio antiaderente?",
+    "a": "Finché dura il rivestimento. Utensili in legno o silicone, niente fuoco alto a vuoto e lavaggio a mano lo fanno durare di più; quando il cibo attacca o il rivestimento si rovina va sostituita."
+   }
+  ],
+  "quiz": {
+   "domande": [
+    {
+     "q": "Cosa cucini più spesso in casseruola?",
+     "opzioni": [
+      [
+       "Brasati e ragù di ore",
+       "G"
+      ],
+      [
+       "Spezzatini e sughi veloci",
+       "A"
+      ],
+      [
+       "Piatti che finiscono in forno",
+       "G"
+      ]
+     ]
+    },
+    {
+     "q": "Il peso è un problema per te?",
+     "opzioni": [
+      [
+       "Sì, preferisco pentole leggere",
+       "A"
+      ],
+      [
+       "No, nessun problema",
+       "G"
+      ],
+      [
+       "Un po'",
+       "A"
+      ]
+     ]
+    }
+   ],
+   "risultati": {
+    "G": {
+     "titolo": "Casseruola in ghisa smaltata",
+     "testo": "Per cotture lunghe e passaggi in forno la ghisa tiene il calore come nessun'altra. Scegli un pomolo in metallo se la usi spesso in forno. Se il peso ti crea difficoltà, prendi una misura più piccola o valuta l'alluminio pressofuso."
+    },
+    "A": {
+     "titolo": "Casseruola in alluminio pressofuso",
+     "testo": "Leggera e antiaderente, si scalda in fretta ed è facile da lavare. Verifica il fondo per induzione e il limite del forno. Per brasati molto lunghi in forno, la ghisa resta la scelta migliore se riesci a gestirne il peso."
+    }
+   }
+  }
+ },
+ {
+  "sez": "cucina",
+  "slug": "macchina-del-pane-una-o-due-pale-come-sceglierla",
+  "titolo": "Macchina del pane a una o due pale: come sceglierla",
+  "desc": "Macchina del pane a una o due pale: cosa cambia davvero, formati della pagnotta, farine integrali, timer, ingombro e pulizia. Come scegliere senza errori.",
+  "html": "<p>Hai deciso di fare il pane in casa senza impastare a mano, ma davanti alle macchine del pane il dubbio è sempre lo stesso: basta una pala sola o serve il modello a due pale con la vasca lunga? La risposta dipende da tre cose molto concrete: quanto pane fai ogni volta, che farine usi e quanto spazio hai sul piano di lavoro. In questa guida vediamo cosa cambia davvero tra le due soluzioni, come leggere la scheda tecnica e quali errori portano a pagnotte basse, crude al centro o con farina secca negli angoli.</p>\n\n<h2>Una pala o due: le tipologie a confronto</h2>\n\n<p>In ogni macchina del pane c'è un cestello antiaderente con una o due pale sul fondo, mosse da un motore, e una resistenza che cuoce. La forma del cestello e il numero di pale vanno quasi sempre insieme.</p>\n\n<table>\n<tr><th>Tipo</th><th>Punto forte</th><th>Limite</th></tr>\n<tr><td><b>Una pala, cestello alto</b></td><td>Compatta e semplice</td><td>Pagnotta alta e stretta</td></tr>\n<tr><td><b>Una pala, cestello cubico</b></td><td>Impasta bene dosi medie</td><td>Formati più piccoli</td></tr>\n<tr><td><b>Due pale, cestello lungo</b></td><td>Pagnotta a cassetta</td><td>Più ingombro</td></tr>\n</table>\n\n<p>Le prove pubblicate non danno un vincitore assoluto. <b>Altroconsumo</b>, nei suoi test, non ha trovato motivi per preferire le due pale alla pala singola e indica lo spazio disponibile come criterio principale. <b>America's Test Kitchen</b> ha invece preferito i modelli a due pale perché amalgamano meglio gli ingredienti nel cestello lungo e danno pagnotte più regolari, riconoscendo però che una sola pala va benissimo nei cestelli cubici e compatti. Il punto, quindi, non è il numero di pale in sé, ma se le pale riescono a raggiungere tutto l'impasto nel cestello che hanno intorno.</p>\n\n<h3>Perché il cestello conta quanto le pale</h3>\n\n<p>In un cestello lungo e orizzontale una pala sola non arriva agli angoli: è lì che restano grumi di farina secca, da staccare a mano con una spatola. Le due pale servono proprio a coprire tutta la lunghezza. In un cestello quadrato o alto, invece, una pala centrale lavora l'impasto in modo uniforme. Per questo, quando trovi un modello con cestello allungato e una pala sola, guarda con attenzione le opinioni sugli angoli prima di comprarlo.</p>\n\n<h2>I criteri di scelta</h2>\n\n<h3>1. La quantità di pane che fai ogni volta</h3>\n\n<p>La capacità si indica come peso della pagnotta finita: nei cataloghi si va da circa mezzo chilo dei modelli base fino a 1,5 kg e, per alcuni modelli grandi, 2 kg. Quasi tutte le macchine offrono due o tre formati. Fai il conto su quanto pane mangiate in uno o due giorni, perché il pane fatto in casa senza conservanti secca prima di quello confezionato.</p>\n\n<ul>\n<li><b>Una o due persone:</b> formato da 500-750 g. Una macchina a pala singola compatta basta e avanza.</li>\n<li><b>Famiglia di tre-quattro persone:</b> formati da 1 kg, con la possibilità di scendere quando serve.</li>\n<li><b>Famiglia numerosa o pane per più giorni:</b> formati da 1,2-1,5 kg, dove i modelli a due pale e cestello lungo sono comodi anche per affettare il pane a cassetta.</li>\n</ul>\n\n<p>Attenzione al rovescio della medaglia: i modelli a due pale e cestello lungo sono pensati per dosi grandi e possono lavorare male le ricette piccole, perché l'impasto non basta a riempire il cestello e le pale girano a vuoto. Se fai spesso pagnotte da mezzo chilo, una pala sola è più adatta.</p>\n\n<h3>2. Le farine che usi</h3>\n\n<p>Con farine integrali, segale e semi l'impasto diventa più denso e pesante. Qui conta più la robustezza dell'insieme che il numero di pale:</p>\n\n<ul>\n<li>un <b>programma integrale</b> dedicato, con impastatura e lievitazione più lunghe;</li>\n<li>un motore che non si affatica: la potenza indicata in watt riguarda soprattutto la resistenza di cottura, quindi da sola dice poco sulla forza dell'impastatura;</li>\n<li>una macchina pesante e stabile, che non \"cammina\" sul piano mentre impasta;</li>\n<li>se cerchi il pane di segale, un programma specifico per la segale o la possibilità di personalizzare i tempi.</li>\n</ul>\n\n<p>Un consiglio che vale per qualsiasi macchina: un pane fatto solo con farina integrale o di segale viene basso e compatto, perché queste farine sviluppano poco glutine. King Arthur Baking suggerisce di mescolarle con farina bianca. Molti manuali indicano anche proporzioni massime: leggi quelle del modello che ti interessa.</p>\n\n<h3>3. Le lievitazioni lunghe e il timer</h3>\n\n<p>Se vuoi il pane pronto al mattino, il timer di partenza ritardata è essenziale: nelle schede si trovano spesso valori fino a 13-15 ore. Considera però che con il timer gli ingredienti restano nel cestello per molte ore: evita di usarlo con latte fresco, uova o altri ingredienti deperibili, come raccomandano i manuali.</p>\n\n<p>Per le lievitazioni lunghe sono utili anche:</p>\n<ul>\n<li>un <b>programma solo impasto</b>, per poi formare e cuocere il pane in forno con i tempi che preferisci;</li>\n<li>un <b>programma personalizzabile</b>, in cui scegli la durata di impasto, lievitazione e cottura;</li>\n<li>il <b>dispenser automatico</b> per lievito o per semi e frutta secca, che li aggiunge al momento giusto anche quando non sei in casa.</li>\n</ul>\n\n<h3>4. Ingombro e altezza sotto i pensili</h3>\n\n<p>Le macchine a due pale sono più larghe; quelle a pala singola con cestello alto sono più strette ma più alte. Misura lo spazio dove la terrai e lo spazio sopra: il coperchio va aperto, e durante la cottura dalle feritoie esce vapore caldo, quindi non deve stare schiacciata sotto un pensile.</p>\n\n<h3>5. Pulizia e pale removibili</h3>\n\n<p>Le pale restano dentro il pane durante la cottura e lasciano uno o due fori sul fondo della pagnotta. Spesso rimangono incastrate e vanno tolte con l'apposito gancio. Alcuni modelli hanno pale ripiegabili, che lasciano un foro più piccolo. Controlla che il cestello e le pale si stacchino facilmente e leggi nel manuale come pulirli: in molti casi il produttore sconsiglia la lavastoviglie per non rovinare l'antiaderente.</p>\n\n<h2>Come leggere la scheda tecnica</h2>\n\n<ol>\n<li><b>Formati della pagnotta:</b> cerca il minimo e il massimo, non solo il massimo.</li>\n<li><b>Numero di pale e forma del cestello:</b> due pale con cestello lungo, una pala con cestello alto o cubico.</li>\n<li><b>Programmi utili:</b> integrale, solo impasto, personalizzabile, senza glutine se ti serve. Trenta programmi non valgono più di cinque buoni.</li>\n<li><b>Timer:</b> quante ore di partenza ritardata e quanto dura il mantenimento in caldo.</li>\n<li><b>Accessori:</b> dispenser, gancio per le pale, misurino e cucchiaio dosatore.</li>\n<li><b>Ricambi:</b> verifica che cestello e pale si trovino come ricambi, perché sono le parti che si consumano.</li>\n</ol>\n\n<h2>Macchina del pane o impastatrice?</h2>\n\n<p>La macchina del pane fa tutto in un unico cestello, cottura compresa, ma la pagnotta ha sempre la forma del cestello. Se ti interessa soprattutto impastare pizza e pane da cuocere in forno, in quantità generose, può avere più senso un'impastatrice: trovi i criteri nella guida su <a href=\"impastatrice-per-pizza-e-pane-come-sceglierla.html\">come scegliere un'impastatrice per pizza e pane</a>. Se invece cerchi un apparecchio che faccia molto più del pane, leggi la guida su <a href=\"come-scegliere-robot-da-cucina.html\">come scegliere un robot da cucina</a>.</p>\n\n<h2>Errori da evitare</h2>\n\n<ul>\n<li><b>Scegliere solo in base al numero di pale.</b> Conta l'abbinamento tra pale e cestello, e quanto pane fai.</li>\n<li><b>Comprare un cestello da 1,5 kg per fare pagnotte da mezzo chilo.</b> L'impasto si lavora male e il pane viene irregolare.</li>\n<li><b>Superare la dose massima.</b> L'impasto può uscire dal cestello e sporcare la resistenza.</li>\n<li><b>Mettere gli ingredienti in ordine casuale.</b> Segui l'ordine del manuale: di solito il lievito non deve toccare il sale o l'acqua prima della partenza, soprattutto con il timer.</li>\n<li><b>Usare utensili metallici nel cestello.</b> Graffiano l'antiaderente: per staccare la pagnotta e le pale usa il gancio in dotazione o utensili in legno o silicone.</li>\n</ul>\n\n<h2>Sicurezza e manutenzione</h2>\n\n<p>A fine cottura cestello e pale sono molto caldi: usa sempre i guanti da forno per estrarre il cestello. Non aprire il coperchio durante la cottura e non coprire le feritoie del vapore. Prima di pulire la macchina staccala dalla presa e lasciala raffreddare. Se il cestello inizia a perdere l'antiaderente o la pala gira con gioco, cambiali con i ricambi originali.</p>\n\n<p class=\"tip\"><b>In breve:</b> per pagnotte piccole e medie una macchina a pala singola con cestello cubico è perfetta e occupa poco spazio. Se fai spesso pane da 1-1,5 kg o vuoi la forma a cassetta, scegli due pale con cestello lungo. In entrambi i casi guarda il programma integrale, il timer e la facilità di pulizia.</p>\n",
+  "punti": [
+   "Conta l'abbinamento tra pale e cestello.",
+   "Due pale servono nei cestelli lunghi.",
+   "Per pagnotte piccole basta una pala.",
+   "Guarda programma integrale e timer."
+  ],
+  "faq": [
+   {
+    "q": "La macchina del pane a due pale impasta meglio?",
+    "a": "Nei cestelli lunghi sì, perché copre anche gli angoli. Nei cestelli cubici una pala sola lavora bene: Altroconsumo nei suoi test non ha trovato motivi per preferire le due pale, mentre America's Test Kitchen le ha preferite per i cestelli lunghi."
+   },
+   {
+    "q": "Posso fare pane integrale al 100% con la macchina del pane?",
+    "a": "Si può, ma il pane viene basso e compatto perché la farina integrale sviluppa poco glutine. Usa il programma integrale e, per un risultato più soffice, mescola la farina integrale con farina bianca rispettando le dosi del manuale."
+   },
+   {
+    "q": "Che capacità scegliere per una famiglia di quattro persone?",
+    "a": "Un formato da circa 1 kg è adatto, meglio se la macchina permette anche formati più piccoli. Il pane fatto in casa secca prima di quello confezionato, quindi conviene farne la quantità che si consuma in uno o due giorni."
+   },
+   {
+    "q": "Posso usare il timer con latte e uova?",
+    "a": "Meglio di no: con la partenza ritardata gli ingredienti restano molte ore a temperatura ambiente. I manuali raccomandano di usare il timer solo con ingredienti che non si deteriorano."
+   }
+  ],
+  "quiz": {
+   "domande": [
+    {
+     "q": "Quanto pane fai di solito ogni volta?",
+     "opzioni": [
+      [
+       "Poco, per una o due persone",
+       "U"
+      ],
+      [
+       "Una pagnotta per la famiglia",
+       "U"
+      ],
+      [
+       "Tanto, anche per più giorni",
+       "D"
+      ]
+     ]
+    },
+    {
+     "q": "Quanto spazio hai sul piano di lavoro?",
+     "opzioni": [
+      [
+       "Poco",
+       "U"
+      ],
+      [
+       "Abbastanza",
+       "D"
+      ],
+      [
+       "Molto",
+       "D"
+      ]
+     ]
+    }
+   ],
+   "risultati": {
+    "U": {
+     "titolo": "Macchina del pane a una pala",
+     "testo": "Una pala con cestello cubico o alto impasta bene le dosi piccole e medie e occupa poco spazio. Se a volte ti servono pagnotte da 1 kg, scegli un modello con almeno due formati. Se hai molto spazio e fai spesso pane per più giorni, valuta anche le due pale."
+    },
+    "D": {
+     "titolo": "Macchina del pane a due pale",
+     "testo": "Due pale con cestello lungo lavorano bene le dosi grandi e danno la pagnotta a cassetta. Controlla il formato minimo: se fai spesso pagnotte piccole, una pala con cestello cubico è più adatta e ingombra meno."
+    }
+   }
+  }
+ },
+ {
+  "sez": "casa-smart",
+  "slug": "serratura-smart-impronta-o-smartphone-come-sceglierla",
+  "titolo": "Serratura smart con impronta o smartphone: come sceglierla",
+  "desc": "Serratura smart con impronta digitale o app: compatibilità con la porta, cilindro europeo, funzione di emergenza, connessione, batterie e sicurezza.",
+  "html": "<p>Rientri con le borse della spesa e devi cercare le chiavi in fondo alla tasca; oppure un familiare deve entrare mentre sei al lavoro. Una serratura smart risolve queste situazioni, ma quando si tratta di scegliere il modo di aprire la porta il dubbio è concreto: meglio appoggiare il dito su un lettore di impronte o aprire con lo smartphone? Prima ancora, però, c'è una domanda che decide tutto: la tua porta può ospitare una serratura smart? In questa guida partiamo dalla porta, poi confrontiamo i metodi di apertura e vediamo cosa controllare per non restare chiusi fuori.</p>\n\n<h2>Prima di tutto: che serratura ha la tua porta?</h2>\n\n<p>In Italia molte porte blindate hanno ancora la <b>serratura a doppia mappa</b>, quella con la chiave lunga a due alette. Le serrature smart da applicare sopra la serratura esistente non si montano su questo tipo: servono un <b>cilindro europeo</b>, cioè la chiave piatta con i dentini, oppure la sostituzione della serratura con un kit di conversione installato da un tecnico.</p>\n\n<p>Se hai un cilindro europeo, verifica anche che abbia la <b>funzione di emergenza</b>: permette di aprire dall'esterno con la chiave anche quando dall'interno c'è un'altra chiave inserita. È indispensabile per i modelli che si montano all'interno sopra la chiave lasciata nella toppa, perché altrimenti, in caso di guasto o batteria scarica, non potresti più entrare. Diversi produttori offrono un test di compatibilità online e alcuni kit includono già un cilindro nuovo con questa funzione.</p>\n\n<h2>Le tipologie di serratura smart</h2>\n\n<table>\n<tr><th>Tipo</th><th>Come funziona</th><th>Adatta a</th></tr>\n<tr><td><b>Da applicare</b></td><td>Motore che gira la chiave</td><td>Cilindro europeo esistente</td></tr>\n<tr><td><b>Cilindro smart</b></td><td>Sostituisce il cilindro</td><td>Chi cambia il cilindro</td></tr>\n<tr><td><b>Serratura completa</b></td><td>Maniglia con lettore</td><td>Porte nuove o rifatte</td></tr>\n</table>\n\n<p>I modelli <b>da applicare</b> sono i più diffusi in casa: il motore si fissa all'interno della porta, sopra il cilindro, e dall'esterno la porta resta uguale. L'impronta e il codice arrivano tramite una tastiera esterna, spesso venduta a parte. I <b>cilindri smart</b> si montano al posto del cilindro e si azionano con un pomolo; le <b>serrature complete</b>, con lettore integrato nella maniglia, sono tipiche delle porte nuove.</p>\n\n<h2>Impronta, smartphone o codice: i metodi di apertura</h2>\n\n<table>\n<tr><th>Metodo</th><th>Punto forte</th><th>Limite</th></tr>\n<tr><td><b>Impronta digitale</b></td><td>Veloce, nulla da portare</td><td>Dita bagnate o ferite</td></tr>\n<tr><td><b>Smartphone</b></td><td>Accessi a distanza</td><td>Serve il telefono carico</td></tr>\n<tr><td><b>Codice PIN</b></td><td>Per ospiti e tecnici</td><td>Codice da proteggere</td></tr>\n<tr><td><b>Tessera NFC</b></td><td>Per bambini e anziani</td><td>Si può perdere</td></tr>\n</table>\n\n<h3>Impronta digitale</h3>\n\n<p>È il metodo più rapido per chi vive in casa: appoggi il dito e la porta si apre, senza estrarre nulla dalla tasca. È comodo per i bambini più grandi, che non devono portare chiavi, e per chi rientra con le mani occupate. L'impronta non si presta e non si dimentica, ma ha limiti pratici: con dita bagnate, molto secche o con un taglio il lettore può non riconoscerla, quindi conviene registrare almeno due dita per persona.</p>\n\n<p>Alcuni produttori dichiarano un tasso di falsa accettazione (FAR), cioè la probabilità che il lettore accetti un'impronta sbagliata: è un dato utile per confrontare i modelli, a patto che sia indicato in scheda. Controlla anche il grado di protezione IP se il lettore resta esposto a pioggia o sole e quante impronte si possono registrare.</p>\n\n<h3>Smartphone</h3>\n\n<p>L'app è il centro di controllo di quasi tutte le serrature smart: serve per configurarle, vedere chi è entrato e quando, creare accessi temporanei per ospiti, colf o tecnici e aprire a distanza. Per aprire davanti alla porta basta di solito il Bluetooth; per aprire da fuori casa serve una connessione a Internet, tramite il Wi-Fi integrato o un bridge. Il limite è evidente: se il telefono è scarico o lo dimentichi, ti serve un altro metodo.</p>\n\n<h3>La scelta più sensata: combinarli</h3>\n\n<p>Per la maggior parte delle famiglie la risposta non è \"impronta o smartphone\", ma entrambi: l'impronta per l'uso quotidiano di chi abita in casa, l'app per gestire gli accessi e aprire a distanza, il codice o la tessera per chi non ha l'app. Se scegli un modello da applicare, verifica che la tastiera con lettore di impronte sia compatibile e se è inclusa nella confezione.</p>\n\n<h2>I criteri di scelta</h2>\n\n<h3>1. Connessione: Bluetooth, Wi-Fi o Thread</h3>\n\n<ul>\n<li><b>Solo Bluetooth:</b> funziona vicino alla porta; per il controllo remoto serve un bridge o un hub.</li>\n<li><b>Wi-Fi integrato:</b> controllo remoto senza hub, ma in genere consuma di più le batterie.</li>\n<li><b>Matter su Thread:</b> si integra con Apple Home, Google Home, Alexa e SmartThings e consuma poco, ma richiede un controller Thread, come alcuni smart speaker o hub.</li>\n</ul>\n\n<h3>2. Alimentazione e piano di riserva</h3>\n\n<p>Le serrature smart vanno a batterie, stilo o ricaricabili. L'app avvisa quando sono quasi scariche, ma prima di comprare controlla cosa succede se si esauriscono del tutto: molti modelli completi hanno una presa USB-C esterna di emergenza per alimentarli con un powerbank; quasi tutti permettono di aprire con la chiave meccanica. Tieni sempre una chiave in un posto sicuro fuori casa, per esempio da un familiare.</p>\n\n<h3>3. Sicurezza meccanica</h3>\n\n<p>La parte smart non rende la porta più robusta: la resistenza all'effrazione dipende dalla porta e dal cilindro. Per i cilindri meccanici la classificazione è quella della norma <b>EN 1303</b>, per quelli meccatronici la <b>EN 15684</b>: in scheda cerca protezioni antitrapano, antibumping e antistrappo. Se il tuo cilindro è vecchio, cambiarlo insieme alla serratura smart è un miglioramento anche per la sicurezza.</p>\n\n<h3>4. Funzioni utili nella vita di tutti i giorni</h3>\n\n<ul>\n<li><b>Chiusura automatica</b> dopo un tempo impostato o quando la porta si chiude;</li>\n<li><b>sensore porta</b>, che dice se la porta è davvero chiusa e non solo bloccata;</li>\n<li><b>apertura automatica</b> quando ti avvicini a casa con il telefono;</li>\n<li><b>registro degli accessi</b> e notifiche;</li>\n<li><b>numero di mandate</b> supportate, importante sulle porte blindate.</li>\n</ul>\n\n<h2>Privacy e dati</h2>\n\n<p>L'impronta viene salvata dal lettore come modello matematico, non come fotografia, e nei buoni prodotti resta memorizzata nel dispositivo. Leggi comunque nell'informativa del produttore dove sono conservati impronte e registro accessi, se l'app chiede la registrazione di un account e se gli aggiornamenti del firmware arrivano con regolarità. Se usi anche videocamere in casa, i criteri di privacy sono simili a quelli della guida su <a href=\"come-scegliere-videocamera-wifi-casa.html\">come scegliere una videocamera Wi-Fi per la casa</a>.</p>\n\n<h2>Installazione: fai da te o tecnico?</h2>\n\n<p>I modelli da applicare si montano di solito in pochi minuti con adesivo o viti sulla placca interna, senza toccare la porta dall'esterno: basta seguire le istruzioni e calibrare il motore dall'app, che impara il numero di mandate e la posizione di apertura. Se invece devi cambiare il cilindro, conviene misurarlo con cura, perché le due parti, interna ed esterna, devono avere la lunghezza giusta rispetto allo spessore della porta. Per i kit di conversione della doppia mappa e per le serrature complete serve un tecnico. Se sei in affitto, chiedi il permesso al proprietario prima di cambiare il cilindro e conserva quello originale.</p>\n\n<h2>Errori da evitare</h2>\n\n<ul>\n<li><b>Comprare senza verificare la porta.</b> Una serratura a doppia mappa non accetta i modelli da applicare.</li>\n<li><b>Ignorare la funzione di emergenza del cilindro.</b> Senza, un guasto può lasciarti fuori casa.</li>\n<li><b>Contare su un solo metodo.</b> Impronta e telefono possono fallire: tieni un'alternativa.</li>\n<li><b>Montarla su una porta che chiude a fatica.</b> Se la chiave gira dura o la porta sfrega, il motore si sforza e consuma batteria: sistema prima la porta.</li>\n<li><b>Dare un codice fisso a tutti.</b> Per ospiti e tecnici crea accessi temporanei e revocali quando non servono più.</li>\n</ul>\n\n<p class=\"tip\"><b>In breve:</b> controlla prima di tutto che la porta abbia un cilindro europeo con funzione di emergenza. Poi scegli l'impronta per chi entra ogni giorno e l'app per gestire gli accessi e aprire a distanza: insieme sono la combinazione più pratica. Tieni sempre una chiave di riserva e verifica la sicurezza meccanica del cilindro.</p>\n",
+  "punti": [
+   "Serve un cilindro europeo, non la doppia mappa.",
+   "Il cilindro deve avere la funzione di emergenza.",
+   "Impronta per tutti i giorni, app per gli ospiti.",
+   "Tieni sempre una chiave di riserva."
+  ],
+  "faq": [
+   {
+    "q": "Posso montare una serratura smart su una porta blindata con doppia mappa?",
+    "a": "Non i modelli da applicare sopra la serratura esistente: servono un cilindro europeo o un kit di conversione installato da un tecnico, che sostituisce la serratura a doppia mappa."
+   },
+   {
+    "q": "Cos'è la funzione di emergenza del cilindro?",
+    "a": "Permette di aprire la porta dall'esterno con la chiave anche se all'interno c'è un'altra chiave inserita. È necessaria per le serrature smart che si montano all'interno sopra la chiave lasciata nella toppa."
+   },
+   {
+    "q": "Cosa succede se le batterie si scaricano?",
+    "a": "L'app avvisa in anticipo. Se si scaricano del tutto, molti modelli completi si alimentano dall'esterno con un powerbank tramite USB-C e quasi tutti si aprono con la chiave meccanica: tienine sempre una di riserva."
+   },
+   {
+    "q": "L'impronta digitale è più sicura dello smartphone?",
+    "a": "Sono sicure in modo diverso: l'impronta non si presta e non si dimentica, lo smartphone permette di gestire e revocare gli accessi. La resistenza all'effrazione dipende soprattutto dalla porta e dal cilindro."
+   }
+  ],
+  "quiz": {
+   "domande": [
+    {
+     "q": "Che serratura ha la tua porta d'ingresso?",
+     "opzioni": [
+      [
+       "Cilindro europeo, chiave piatta",
+       "C"
+      ],
+      [
+       "Doppia mappa, chiave lunga",
+       "M"
+      ],
+      [
+       "Non lo so",
+       "M"
+      ]
+     ]
+    },
+    {
+     "q": "Chi deve entrare in casa?",
+     "opzioni": [
+      [
+       "Solo la famiglia",
+       "I"
+      ],
+      [
+       "Anche ospiti, colf o tecnici",
+       "C"
+      ],
+      [
+       "Famiglia con bambini o anziani",
+       "I"
+      ]
+     ]
+    }
+   ],
+   "risultati": {
+    "C": {
+     "titolo": "Serratura da applicare con app e tastiera",
+     "testo": "Con un cilindro europeo con funzione di emergenza puoi montare un modello da applicare all'interno, con l'app per gli accessi temporanei e una tastiera con impronta per chi entra ogni giorno. Se hai una doppia mappa o non sai che serratura hai, fai prima controllare la porta da un tecnico."
+    },
+    "I": {
+     "titolo": "Serratura smart con lettore di impronte",
+     "testo": "Per chi abita in casa l'impronta è il metodo più rapido, con un codice o una tessera NFC come alternativa per bambini e anziani. Verifica che la porta abbia un cilindro europeo con funzione di emergenza; con una doppia mappa serve un kit di conversione installato da un tecnico."
+    },
+    "M": {
+     "titolo": "Prima verifica la porta",
+     "testo": "Con una serratura a doppia mappa i modelli da applicare non si montano: serve un kit di conversione a cilindro europeo installato da un tecnico, che è anche l'occasione per scegliere un cilindro robusto. Fatto questo, combina impronta per l'uso quotidiano e app per gestire gli ospiti."
+    }
+   }
+  }
+ },
+ {
   "sez": "pulizia",
   "slug": "aspirabriciole-senza-fili-come-sceglierlo",
   "titolo": "Aspirabriciole senza fili: come sceglierlo per tavolo, divano e auto",
