@@ -1,6 +1,255 @@
 [
  {
   "sez": "casa-smart",
+  "slug": "termostato-smart-opentherm-o-on-off-quale-scegliere",
+  "titolo": "Termostato smart OpenTherm o on/off: quale scegliere per la tua caldaia",
+  "desc": "Termostato smart on/off o OpenTherm? Come capire cosa supporta la caldaia, cosa cambia davvero con la modulazione, classi ErP e gli errori da evitare.",
+  "html": "<p>Quando si cambia il vecchio termostato con uno smart, la domanda che decide tutto non è l'app o l'assistente vocale, ma come il termostato \"parla\" con la caldaia. Ci sono due strade: il classico contatto on/off, che dice solo \"accendi\" o \"spegni\", e un collegamento digitale come OpenTherm, che permette di dire alla caldaia anche quanto scaldare. Scegliere quello sbagliato significa comprare un apparecchio che non si può collegare, oppure rinunciare a funzioni che la caldaia avrebbe già. Vediamo come capire cosa supporta la tua caldaia e quale termostato ha senso.</p>\n\n<h2>On/off e OpenTherm a confronto</h2>\n\n<table>\n<tr><th>Aspetto</th><th>On/off</th><th>OpenTherm</th></tr>\n<tr><td><b>Comando</b></td><td>Accende o spegne</td><td>Chiede una temperatura</td></tr>\n<tr><td><b>Caldaie</b></td><td>Quasi tutte</td><td>Solo compatibili</td></tr>\n<tr><td><b>Dati caldaia</b></td><td>Nessuno</td><td>Spesso visibili in app</td></tr>\n<tr><td><b>Classe ErP</b></td><td>I, o IV se TPI</td><td>Da V in su</td></tr>\n</table>\n\n<p>Con il contatto on/off il termostato chiude o apre un circuito, proprio come un interruttore. Con OpenTherm il termostato e la caldaia si scambiano dati su due fili a bassa tensione: il termostato può chiedere una certa temperatura dell'acqua di mandata e, a seconda dei modelli, leggere informazioni come lo stato della fiamma, il livello di modulazione o la pressione dell'impianto.</p>\n\n<h2>Un equivoco da chiarire: la caldaia modula comunque?</h2>\n\n<p>Molte guide dicono che con un termostato on/off la caldaia \"parte sempre al massimo\". Non è esatto. Una caldaia modulante moderna regola la fiamma da sola per raggiungere la temperatura di mandata impostata sul suo pannello, anche se riceve solo un comando on/off. La differenza è un'altra: con l'on/off la caldaia non sa quanto manca alla temperatura desiderata nella stanza, quindi lavora verso un valore di mandata fisso e si spegne quando il termostato apre il contatto.</p>\n\n<p>Con un termostato modulante, invece, la temperatura di mandata scende man mano che la stanza si avvicina a quella impostata. Acqua più tiepida significa, in una caldaia a condensazione, ritorni più freddi e condizioni più favorevoli alla condensazione dei fumi, oltre a meno accensioni e spegnimenti. Il guadagno reale dipende però da casa, impianto e regolazione: diffida di percentuali di risparmio promesse senza condizioni.</p>\n\n<h2>Le classi ErP: un dato verificabile</h2>\n\n<p>Il regolamento europeo 811/2013 sull'etichettatura degli apparecchi di riscaldamento classifica i dispositivi di controllo della temperatura e assegna a ciascuna classe un contributo all'efficienza stagionale dell'impianto. Alcuni esempi:</p>\n\n<ul>\n<li><b>Classe I:</b> termostato ambiente on/off, contributo dell'1%.</li>\n<li><b>Classe IV:</b> termostato on/off con funzione TPI, che regola la durata dei cicli in proporzione alla temperatura, 2%.</li>\n<li><b>Classe V:</b> termostato ambiente modulante con caldaia modulante, 3%.</li>\n<li><b>Classe VI:</b> termostato modulante abbinato a una sonda esterna, 4%.</li>\n</ul>\n\n<p>Lo stesso termostato può avere classi diverse a seconda del collegamento: alcuni produttori dichiarano per esempio la classe IV se collegato in on/off e la classe VI se collegato in OpenTherm. Cerca questa informazione nella scheda tecnica: è il modo più onesto per confrontare due modelli.</p>\n\n<h2>Come capire cosa supporta la tua caldaia</h2>\n\n<ol>\n<li><b>Leggi il manuale di installazione della caldaia.</b> Cerca le parole OpenTherm, OT, termostato modulante o \"bus di comunicazione\". Il solo contatto \"TA\" (termostato ambiente) indica un ingresso on/off.</li>\n<li><b>Guarda la morsettiera, ma solo a corrente staccata e se sai cosa stai facendo.</b> Alcune caldaie hanno morsetti separati per OpenTherm, altre usano gli stessi morsetti con un'impostazione diversa. Nel dubbio chiedi al tecnico durante la manutenzione.</li>\n<li><b>Verifica i protocolli proprietari.</b> Diverse marche di caldaie usano un proprio bus digitale invece di OpenTherm, per esempio eBUS su alcune caldaie Vaillant. In questi casi servono un termostato della stessa marca, un modello che supporti quel protocollo o un'interfaccia apposita.</li>\n<li><b>Controlla la lista di compatibilità del termostato.</b> Molti produttori offrono sul sito una verifica per marca e modello di caldaia: è il controllo più rapido.</li>\n</ol>\n\n<h2>Criteri di scelta del termostato smart</h2>\n\n<ul>\n<li><b>Collegamento:</b> se la caldaia supporta OpenTherm, scegli un termostato che lo supporti davvero, non solo \"compatibile con caldaie OpenTherm\" in modalità on/off. Se la caldaia è solo on/off, cerca almeno la funzione TPI.</li>\n<li><b>Prospettiva futura:</b> un termostato che supporta sia on/off sia OpenTherm resta utile anche se cambi caldaia.</li>\n<li><b>Alimentazione e installazione:</b> alcuni modelli vanno a batterie, altri prendono corrente dalla caldaia o da un modulo ricevitore vicino alla caldaia. Verifica dove va montato il ricevitore e se serve un tecnico.</li>\n<li><b>Sonda esterna:</b> se la caldaia ne ha già una, un termostato capace di usarla può lavorare in modo climatico, con classi ErP più alte.</li>\n<li><b>Integrazione:</b> controlla compatibilità con le app e gli assistenti che usi e con le valvole dei termosifoni, se vuoi gestire le stanze separatamente. Per il controllo stanza per stanza, leggi anche la guida su <a href=\"valvole-termostatiche-smart-come-sceglierle.html\">come scegliere le valvole termostatiche smart</a>.</li>\n<li><b>Funzioni senza abbonamento:</b> verifica quali funzioni restano disponibili gratis e se il termostato continua a funzionare quando internet non c'è.</li>\n</ul>\n\n<h2>Esempi concreti</h2>\n\n<ul>\n<li><b>Caldaia a condensazione recente con OpenTherm:</b> un termostato OpenTherm sfrutta la modulazione e mostra spesso dati utili come lo stato della fiamma o la pressione dell'impianto.</li>\n<li><b>Caldaia con protocollo proprietario e senza OpenTherm:</b> valuta il termostato smart della stessa marca o un modello che supporti quel protocollo; altrimenti resti in on/off.</li>\n<li><b>Caldaia vecchia solo on/off:</b> un termostato smart con TPI e programmazione oraria resta un buon passo avanti rispetto a un termostato manuale.</li>\n<li><b>Riscaldamento centralizzato in condominio:</b> il termostato in casa di solito non comanda la caldaia; in questo caso contano le valvole termostatiche sui termosifoni.</li>\n</ul>\n\n<h2>Cosa chiedere al tecnico prima di comprare</h2>\n\n<p>Se la manutenzione della caldaia è vicina, approfittane: bastano pochi minuti per togliersi i dubbi. Ecco le domande utili da fare:</p>\n\n<ul>\n<li>La caldaia supporta OpenTherm, un protocollo della marca o solo il contatto on/off?</li>\n<li>C'è già una sonda esterna collegata o si può aggiungere?</li>\n<li>A che temperatura di mandata è impostata oggi la caldaia, e si può abbassare senza perdere comfort?</li>\n<li>Il ricevitore del termostato può essere alimentato dalla caldaia o serve una presa vicina?</li>\n<li>Il collegamento di un termostato di un'altra marca ha effetti sulla garanzia della caldaia?</li>\n</ul>\n\n<p>Con queste risposte potrai scegliere il termostato giusto al primo colpo, senza adattatori comprati all'ultimo momento.</p>\n\n<h2>Errori da evitare</h2>\n\n<ol>\n<li><b>Pensare che \"smart\" voglia dire modulante.</b> Molti termostati con Wi-Fi e app lavorano solo in on/off.</li>\n<li><b>Comprare senza controllare la lista di compatibilità</b> con la marca e il modello esatto della caldaia.</li>\n<li><b>Fidarsi di promesse di risparmio senza condizioni.</b> Le classi ErP sono un riferimento normativo; il risparmio reale dipende da casa e abitudini.</li>\n<li><b>Posizionare male il termostato:</b> vicino a termosifoni, televisori, luce solare diretta o porte d'ingresso legge temperature non rappresentative.</li>\n<li><b>Collegare i fili a caso.</b> Mettere la tensione di rete su un ingresso a bassa tensione può danneggiare la scheda della caldaia.</li>\n</ol>\n\n<h2>Sicurezza</h2>\n\n<p>Prima di aprire la caldaia o toccare la morsettiera stacca l'alimentazione elettrica. Il collegamento del termostato è un lavoro semplice per un tecnico ma rischioso per chi non conosce i circuiti: se la caldaia è in garanzia o non sei sicuro, fallo eseguire da un installatore abilitato, magari in occasione della manutenzione periodica. Non modificare le impostazioni interne della caldaia senza le indicazioni del manuale.</p>\n\n<p class=\"tip\"><b>In breve:</b> prima di comprare un termostato smart verifica nel manuale come comunica la tua caldaia. Se supporta OpenTherm, scegli un termostato che lo usi davvero: la caldaia potrà abbassare la temperatura di mandata quando la stanza è quasi in temperatura. Se la caldaia usa un protocollo proprietario, servono un termostato compatibile o un'interfaccia. Se è solo on/off, un termostato smart con TPI resta una buona scelta. Confronta i modelli con la classe ErP dichiarata, non con promesse di risparmio.</p>\n",
+  "punti": [
+   "Smart non vuol dire modulante.",
+   "Controlla nel manuale se c'è OpenTherm.",
+   "Alcune marche usano protocolli propri.",
+   "Confronta la classe ErP dichiarata."
+  ],
+  "faq": [
+   {
+    "q": "Come faccio a sapere se la mia caldaia è OpenTherm?",
+    "a": "Cerca OpenTherm o OT nel manuale di installazione o nella scheda tecnica della caldaia, oppure usa la verifica di compatibilità sul sito del produttore del termostato. Il solo ingresso TA indica un collegamento on/off."
+   },
+   {
+    "q": "Con un termostato on/off la caldaia va sempre al massimo?",
+    "a": "No. Una caldaia modulante regola la fiamma da sola per raggiungere la temperatura di mandata impostata. Con l'on/off però non sa quanto manca alla temperatura della stanza, quindi non può abbassare la mandata man mano che ci si avvicina."
+   },
+   {
+    "q": "Un termostato OpenTherm funziona con una caldaia solo on/off?",
+    "a": "Molti modelli sì, perché supportano anche il collegamento on/off, ma in quel caso la modulazione non è disponibile. Verifica nella scheda tecnica quali collegamenti sono previsti."
+   },
+   {
+    "q": "Cosa significano le classi ErP dei termostati?",
+    "a": "Sono classi del regolamento europeo 811/2013 che indicano il contributo del controllo all'efficienza stagionale: per esempio classe I per l'on/off (1%), IV per l'on/off con TPI (2%), V per il termostato modulante (3%)."
+   }
+  ],
+  "quiz": {
+   "domande": [
+    {
+     "q": "Cosa dice il manuale della tua caldaia?",
+     "opzioni": [
+      [
+       "Cita OpenTherm o OT",
+       "O"
+      ],
+      [
+       "Solo contatto TA on/off",
+       "T"
+      ],
+      [
+       "Non lo so o non lo trovo",
+       "V"
+      ]
+     ]
+    },
+    {
+     "q": "Pensi di cambiare caldaia nei prossimi anni?",
+     "opzioni": [
+      [
+       "Sì, probabilmente",
+       "V"
+      ],
+      [
+       "No",
+       "T"
+      ],
+      [
+       "Non so",
+       "O"
+      ]
+     ]
+    }
+   ],
+   "risultati": {
+    "O": {
+     "titolo": "Termostato smart con OpenTherm",
+     "testo": "Se la caldaia supporta OpenTherm, scegli un termostato che lo usi davvero: potrà abbassare la temperatura di mandata quando la stanza è quasi in temperatura. Se non hai ancora verificato, controlla prima la lista di compatibilità del produttore con il modello esatto della caldaia."
+    },
+    "T": {
+     "titolo": "Termostato smart on/off con TPI",
+     "testo": "Con una caldaia solo on/off cerca un termostato con funzione TPI e buona programmazione oraria. Se il manuale cita invece OpenTherm o un protocollo della marca, valuta un modello che lo supporti per sfruttare la modulazione."
+    },
+    "V": {
+     "titolo": "Termostato che supporta on/off e OpenTherm",
+     "testo": "Un modello che funziona in entrambe le modalità ti copre oggi e con una caldaia futura. Prima dell'acquisto fai controllare al tecnico il tipo di collegamento e se la caldaia usa un protocollo proprietario come eBUS."
+    }
+   }
+  }
+ },
+ {
+  "sez": "cucina",
+  "slug": "frullatore-a-immersione-come-sceglierlo",
+  "titolo": "Frullatore a immersione: come sceglierlo tra potenza, asta e accessori",
+  "desc": "Come scegliere il frullatore a immersione: tempo di utilizzo continuo, asta in acciaio, campana, velocità e accessori utili, con gli errori da evitare.",
+  "html": "<p>Un frullatore a immersione sembra tutto uguale finché non si prova a frullare un hummus denso, a montare una maionese o a ripulire una campana con i residui incastrati. Lì emergono le differenze: un motore che dopo un minuto chiede una pausa, un'asta in plastica che si macchia di pomodoro, un grilletto che ha solo due velocità e fa impazzire le emulsioni. Questa guida mette in fila le caratteristiche che contano davvero, spiega come leggerle sulla scheda tecnica e aiuta a capire quali accessori valgono lo spazio nel cassetto.</p>\n\n<h2>Le tipologie a confronto</h2>\n\n<p>Sul mercato si trovano quattro grandi famiglie. Non c'è una migliore in assoluto: cambia in base a cosa cucini e a quanto spesso.</p>\n\n<table>\n<tr><th>Tipo</th><th>Punto forte</th><th>Limite</th></tr>\n<tr><td><b>Base a filo</b></td><td>Compatto, semplice da pulire</td><td>Poche velocità, niente accessori</td></tr>\n<tr><td><b>Con accessori</b></td><td>Trita, monta e fa purè</td><td>Pezzi da riporre</td></tr>\n<tr><td><b>A batteria</b></td><td>Nessun cavo sul piano</td><td>Autonomia da ricaricare</td></tr>\n<tr><td><b>Professionale</b></td><td>Grandi volumi e lavori lunghi</td><td>Pesante e ingombrante</td></tr>\n</table>\n\n<p>Per una famiglia che prepara vellutate, salse e qualche trito, il modello con asta in acciaio e due o tre accessori copre quasi tutto. Il professionale ha senso solo per pentoloni da molti litri; il modello a batteria conviene se le prese vicino ai fornelli sono poche o scomode.</p>\n\n<h2>Potenza e tempo di utilizzo: cosa leggere davvero</h2>\n\n<p>I watt dichiarati sono il numero più in vista, ma da soli dicono poco: indicano quanta energia assorbe il motore, non quanto bene lavora la lama. Due apparecchi con la stessa potenza possono dare risultati molto diversi a seconda della forma della campana, delle lame e della qualità della trasmissione.</p>\n\n<p>Il dato più utile si trova invece nel libretto di istruzioni: il <b>tempo massimo di funzionamento continuo</b>. Molti frullatori a immersione domestici sono pensati per lavorare circa un minuto alla volta e poi riposare qualche minuto; alcuni manuali indicano tempi ancora più brevi per gli alimenti solidi, per esempio 30 secondi. Se prepari spesso composti densi come hummus, creme di legumi o burro di frutta secca, cerca un modello che dichiari tempi più lunghi o che preveda esplicitamente questi usi, e lavora comunque a intervalli.</p>\n\n<p>Un esempio pratico: per una vellutata di 1,5 litri bastano di solito poche decine di secondi; per 300 grammi di ceci con poca acqua possono servire più passate. Con un apparecchio che tollera un minuto di lavoro, la seconda preparazione richiede pause, ed è normale: non è un difetto, ma va saputo prima.</p>\n\n<h2>Asta, campana e lame</h2>\n\n<p><b>Materiale dell'asta.</b> L'acciaio inossidabile è preferibile alla plastica: non si macchia con carote, zucca o pomodoro, non trattiene gli odori e regge meglio i liquidi caldi. Controlla anche la temperatura massima indicata nel manuale: alcuni produttori fissano un limite per gli alimenti a contatto con gambo e lame (per esempio 70-80 °C). Per questo è buona abitudine togliere la pentola dal fuoco e lasciar calare il bollore prima di frullare.</p>\n\n<p><b>Aggancio.</b> L'asta deve staccarsi dal corpo motore con un gesto semplice, a pulsante o a baionetta, e restare salda durante l'uso. Un aggancio comodo significa lavare l'asta ogni volta senza bagnare la parte elettrica.</p>\n\n<p><b>Campana.</b> Le aperture laterali fanno circolare il liquido verso le lame e riducono l'effetto ventosa, cioè la campana che si \"incolla\" al fondo della pentola. Alcuni modelli hanno un bordo o una forma pensati apposta per ridurre gli schizzi: è un dettaglio che si nota ogni giorno.</p>\n\n<p><b>Lame.</b> Le lame a più ali, spesso su due livelli, lavorano una porzione maggiore di cibo a ogni giro e aiutano a ottenere creme più lisce. Più del numero conta però che siano in acciaio inox e ben protette dalla campana.</p>\n\n<h2>Velocità, ergonomia e peso</h2>\n\n<p>I modelli più semplici hanno una velocità normale e un tasto turbo. Quelli più curati offrono una ghiera con molti livelli oppure un grilletto a pressione variabile: più premi, più gira. Questa regolazione fine è preziosa per la maionese, dove conviene partire piano con la campana sul fondo del bicchiere e risalire lentamente, e per evitare schizzi quando si inizia a frullare un liquido.</p>\n\n<p>Il corpo motore si tiene con una mano per minuti interi. Prima di comprare guarda forma e posizione dei pulsanti: devono essere raggiungibili senza cambiare presa, anche con le dita unte. Il peso va valutato insieme al bilanciamento: un apparecchio molto pesante in cima stanca il polso, mentre uno molto leggero può essere più facile da maneggiare ma meno stabile sui composti densi. Se puoi, confronta il peso dichiarato con l'asta montata.</p>\n\n<p>Per i modelli a batteria verifica quanto dura una carica secondo il produttore, quanto tempo serve per ricaricare e se la batteria è sostituibile. Per una zuppa al giorno l'autonomia è raramente un problema; per chi cucina grandi quantità il filo resta più comodo.</p>\n\n<h2>Gli accessori: quali servono davvero</h2>\n\n<ul>\n<li><b>Bicchiere graduato:</b> alto e stretto, meglio se con base antiscivolo e coperchio. È il compagno ideale per maionese, frullati e piccole quantità.</li>\n<li><b>Tritatutto:</b> le capienze più comuni vanno da circa 350 a 500 ml, con versioni più grandi in alcuni kit. Basta per cipolla, prezzemolo, frutta secca e formaggio stagionato.</li>\n<li><b>Frusta:</b> utile per panna, albumi e pastelle leggere se non hai uno sbattitore.</li>\n<li><b>Accessorio per purè:</b> spinge le patate attraverso una griglia invece di tagliarle. Le lame ad alta velocità rompono le cellule e i granuli di amido delle patate e rendono il purè colloso; per questo l'accessorio dedicato o il classico schiacciapatate danno un risultato migliore.</li>\n</ul>\n\n<p>Per il ghiaccio e i cibi congelati non usare le lame standard se il manuale non lo prevede: alcuni produttori offrono accessori appositi, dichiarati adatti a tritare il ghiaccio.</p>\n\n<h3>Tritatutto separato o accessorio del minipimer?</h3>\n\n<p>Se hai già un frullatore a immersione con un sistema di aggancio diffuso, l'accessorio tritatutto compatibile è spesso la soluzione più economica in termini di spazio: un motore solo, un contenitore in più. Un tritatutto elettrico separato ha senso se triti quasi ogni giorno e vuoi un apparecchio sempre pronto sul piano, oppure se il tuo frullatore non ha accessori compatibili. Chi cerca anche impasti e cotture può valutare un <a href=\"come-scegliere-robot-da-cucina.html\">robot da cucina</a>, che però occupa ben altro spazio.</p>\n\n<h2>Errori da evitare</h2>\n\n<ol>\n<li><b>Scegliere solo in base ai watt.</b> Conta il risultato: campana, lame e tempi di utilizzo dichiarati dicono di più.</li>\n<li><b>Ignorare il libretto.</b> Tempo massimo continuo e temperatura massima degli alimenti sono informazioni essenziali, e cambiano da modello a modello.</li>\n<li><b>Comprare il kit più ricco.</b> Accessori che non userai occupano spazio. Meglio pochi pezzi solidi e un corpo motore di qualità.</li>\n<li><b>Frullare ghiaccio o cibi congelati con la lama normale</b> senza che il produttore lo preveda: si rischia di rovinare lame e innesto.</li>\n<li><b>Fare il purè con la lama.</b> Il risultato è appiccicoso: serve l'accessorio dedicato o lo schiacciapatate.</li>\n</ol>\n\n<h2>Sicurezza e pulizia</h2>\n\n<ul>\n<li><b>Stacca la spina</b> (o blocca il modello a batteria, se previsto) prima di toccare le lame, togliere residui o cambiare accessorio.</li>\n<li><b>Immergi la campana prima di accendere</b> e spegni prima di estrarla: così eviti schizzi caldi.</li>\n<li><b>Lava subito l'asta:</b> spesso basta farla girare qualche secondo in acqua calda con una goccia di detersivo, poi sciacquarla. Non immergere mai il corpo motore.</li>\n<li><b>Attenzione ai coperchi con ingranaggi</b> di tritatutto e frusta: molti produttori indicano che motore e ingranaggi non vanno in lavastoviglie, mentre ciotole e lame sì. Controlla le indicazioni del tuo modello.</li>\n</ul>\n\n<p class=\"tip\"><b>In breve:</b> scegli un frullatore a immersione con asta in acciaio staccabile, campana che riduce schizzi ed effetto ventosa e una regolazione della velocità abbastanza fine per le emulsioni. Leggi nel manuale il tempo massimo di funzionamento continuo e la temperatura ammessa degli alimenti, prendi solo gli accessori che userai davvero e per il purè affidati all'accessorio dedicato, non alla lama.</p>\n",
+  "punti": [
+   "I watt contano meno di campana e lame.",
+   "Leggi il tempo massimo di uso continuo.",
+   "Asta in acciaio staccabile, non in plastica.",
+   "Per il purè usa l'accessorio, non la lama."
+  ],
+  "faq": [
+   {
+    "q": "Quanti watt deve avere un frullatore a immersione?",
+    "a": "Non esiste una soglia valida per tutti: i watt indicano quanta energia assorbe il motore, non quanto bene frulla. Contano anche forma della campana, lame e tempo massimo di uso continuo indicato nel manuale."
+   },
+   {
+    "q": "Posso frullare direttamente nella pentola sul fuoco?",
+    "a": "Meglio togliere la pentola dal fuoco e lasciar calare il bollore. Alcuni manuali indicano una temperatura massima per gli alimenti a contatto con gambo e lame, per esempio 70-80 °C: controlla quella del tuo modello."
+   },
+   {
+    "q": "Perché il purè fatto con il minipimer diventa colloso?",
+    "a": "Le lame ad alta velocità rompono le cellule e i granuli di amido delle patate, che liberano amido e rendono il purè appiccicoso. Serve l'accessorio per purè, che spinge le patate attraverso una griglia, o un classico schiacciapatate."
+   },
+   {
+    "q": "Il frullatore a immersione può tritare il ghiaccio?",
+    "a": "Solo se il produttore lo prevede, di solito con un accessorio dedicato. Con la lama standard il ghiaccio può rovinare lame e innesto."
+   }
+  ],
+  "quiz": {
+   "domande": [
+    {
+     "q": "Cosa prepari più spesso?",
+     "opzioni": [
+      [
+       "Vellutate, passati e frullati",
+       "B"
+      ],
+      [
+       "Triti, salse e maionese",
+       "A"
+      ],
+      [
+       "Creme dense come hummus, in quantità",
+       "P"
+      ]
+     ]
+    },
+    {
+     "q": "Quanto spazio hai nei cassetti?",
+     "opzioni": [
+      [
+       "Pochissimo",
+       "B"
+      ],
+      [
+       "Abbastanza per qualche accessorio",
+       "A"
+      ],
+      [
+       "Non è un problema",
+       "P"
+      ]
+     ]
+    }
+   ],
+   "risultati": {
+    "B": {
+     "titolo": "Modello base con asta in acciaio",
+     "testo": "Per zuppe e frullati basta un modello semplice con asta in acciaio staccabile e una campana che riduca gli schizzi. Se ogni tanto prepari triti o maionese, scegline uno compatibile con un tritatutto e con più velocità, da aggiungere quando serve."
+    },
+    "A": {
+     "titolo": "Modello con regolazione fine e due accessori",
+     "testo": "Cerca una ghiera o un grilletto a velocità variabile, utile per le emulsioni, più bicchiere graduato e tritatutto da 350-500 ml. Se lo spazio è poco, rinuncia alla frusta e agli accessori che non useresti."
+    },
+    "P": {
+     "titolo": "Modello robusto con tempi d'uso più lunghi",
+     "testo": "Per composti densi e grandi quantità controlla nel manuale il tempo massimo di uso continuo e scegli un modello che preveda questi usi, lavorando comunque a intervalli. Se lo spazio è poco, punta su un corpo motore solido e un solo accessorio utile."
+    }
+   }
+  }
+ },
+ {
+  "sez": "pulizia",
+  "slug": "lavapavimenti-a-vapore-o-a-batteria-per-pavimenti-delicati",
+  "titolo": "Lavapavimenti a vapore o a batteria: quale scegliere per pavimenti delicati",
+  "desc": "Vapore o lavapavimenti a batteria per parquet, marmo e laminato? Come riconoscere la finitura del pavimento, cosa controllare e gli errori da evitare.",
+  "html": "<p>Parquet, marmo, cotto, graniglia, resina: sono i pavimenti che più si temono di rovinare quando si passa dal mocio a una macchina. Le due strade più diffuse sono la scopa a vapore, che pulisce con il calore, e la lavapavimenti a batteria che lava e aspira l'acqua sporca nello stesso passaggio. Nessuna delle due è \"delicata\" o \"aggressiva\" in assoluto: quello che decide è la finitura del pavimento e quanta acqua e quanto calore può sopportare. Questa guida ti aiuta a capirlo prima di comprare.</p>\n\n<h2>Le due tecnologie a confronto</h2>\n\n<table>\n<tr><th>Aspetto</th><th>Vapore</th><th>A batteria</th></tr>\n<tr><td><b>Come pulisce</b></td><td>Calore e panno in microfibra</td><td>Rullo, acqua e aspirazione</td></tr>\n<tr><td><b>Acqua a terra</b></td><td>Poca, ma calda</td><td>Aspirata subito</td></tr>\n<tr><td><b>Sporco solido</b></td><td>Va aspirato prima</td><td>Spesso raccolto insieme</td></tr>\n<tr><td><b>Energia</b></td><td>Di solito a filo</td><td>Batteria da ricaricare</td></tr>\n<tr><td><b>Pulizia</b></td><td>Calcare e lavaggio panni</td><td>Rullo e serbatoio sporco</td></tr>\n</table>\n\n<p>In sintesi: il vapore scioglie bene grasso e sporco appiccicoso senza detergenti, ma porta calore e umidità sulla superficie; la lavapavimenti a batteria lavora a temperatura ambiente (alcuni modelli scaldano l'acqua o asciugano il rullo con aria calda) e recupera gran parte del liquido, ma richiede più pulizia della macchina.</p>\n\n<h2>Prima di tutto: che finitura ha il tuo pavimento?</h2>\n\n<p>La stessa parola, \"parquet\" o \"marmo\", indica pavimenti molto diversi. Prima di scegliere la macchina, conviene capire tre cose.</p>\n\n<ol>\n<li><b>È sigillato?</b> Un parquet verniciato o un laminato resistente all'umidità ha uno strato che protegge il legno. Una prova semplice, suggerita da molte guide sulla manutenzione: lascia cadere qualche goccia d'acqua in un punto nascosto. Se resta in superficie, il pavimento è protetto; se viene assorbita e lascia una macchia scura, il legno è esposto e non va lavato con macchine.</li>\n<li><b>È oliato o cerato?</b> Le finiture a olio e a cera richiedono prodotti specifici. Diversi produttori di pulitori a vapore escludono esplicitamente le superfici cerate.</li>\n<li><b>Cosa dice il produttore del pavimento?</b> È il riferimento più sicuro. Molti produttori di parquet sconsigliano il vapore; altri lo tollerano al minimo. Se hai le istruzioni di posa o di manutenzione, controllale.</li>\n</ol>\n\n<h2>Quando ha senso il vapore</h2>\n\n<p>La scopa a vapore dà il meglio su gres porcellanato, ceramica e piastrelle smaltate, in cucina e in bagno: il calore aiuta a sciogliere grasso e residui nelle fughe senza bisogno di detergenti. Alcuni produttori indicano i loro apparecchi anche per marmo, pietra e parquet, ma con una condizione precisa: pavimenti trattati e impermeabili. Su parquet e laminato le indicazioni tipiche sono vapore al minimo, panno ben assorbente, passaggi rapidi e mai sulle superfici cerate.</p>\n\n<p>Per la pietra naturale vale la stessa logica: marmo, granito o ardesia sigillati possono tollerare il vapore, mentre una pietra porosa e non trattata può macchiarsi assorbendo umidità. Se il tuo marmo è lucidato e non sai come è stato trattato, chiedi a chi lo ha posato o fai una prova in un angolo nascosto.</p>\n\n<p>Se stai valutando un apparecchio a vapore anche per altri usi in casa, nella guida su <a href=\"come-scegliere-pulitore-a-vapore.html\">come scegliere un pulitore a vapore</a> trovi le differenze tra scopa, pulitore a cilindro e portatile.</p>\n\n<h2>Quando conviene la lavapavimenti a batteria</h2>\n\n<p>La lavapavimenti a batteria è spesso la scelta più semplice per chi ha legno sigillato, laminato, vinile o pavimenti misti. Il rullo inumidito strofina la superficie e l'aspirazione raccoglie subito l'acqua sporca in un serbatoio separato, così il pavimento resta poco bagnato. Anche qui, però, i produttori parlano di legno \"sigillato\": su legno grezzo, oliato o cerato servono indicazioni specifiche.</p>\n\n<p>Per i pavimenti sensibili all'umidità contano soprattutto tre dettagli:</p>\n\n<ul>\n<li><b>Regolazione del flusso d'acqua:</b> poter scegliere un livello minimo è più utile della potenza massima.</li>\n<li><b>Modalità di sola aspirazione o di ripasso:</b> permette di togliere l'acqua rimasta in un secondo passaggio.</li>\n<li><b>Detergente consigliato:</b> molte macchine richiedono prodotti poco schiumogeni. Sul legno sigillato servono detergenti adatti al legno, sulla pietra naturale prodotti a pH neutro: quelli acidi, come aceto e anticalcare, possono opacizzare marmo e calcari.</li>\n</ul>\n\n<h2>Esempi concreti</h2>\n\n<ul>\n<li><b>Parquet verniciato in soggiorno:</b> lavapavimenti con flusso al minimo e detergente per legno; vapore solo se il produttore del parquet lo consente, al minimo e con panno doppio.</li>\n<li><b>Parquet oliato o cerato:</b> niente vapore. Meglio un panno ben strizzato con il prodotto indicato per quella finitura; la lavapavimenti solo se il produttore del pavimento lo ammette.</li>\n<li><b>Gres in cucina con fughe ingrigite:</b> qui il vapore è nel suo ambiente. In alternativa una lavapavimenti con spazzola adatta alle fughe.</li>\n<li><b>Marmo lucidato:</b> pulizia con acqua e prodotto neutro; lavapavimenti con poca acqua oppure vapore solo se la pietra è sigillata e dopo una prova nascosta.</li>\n<li><b>Casa con pavimenti misti e animali:</b> la lavapavimenti che aspira e lava insieme evita di passare prima l'aspirapolvere.</li>\n</ul>\n\n<h2>Cosa controllare nella scheda tecnica</h2>\n\n<h3>Per la scopa a vapore</h3>\n<ul>\n<li><b>Livelli di vapore:</b> almeno un livello minimo chiaramente indicato, indispensabile per legno e laminato sigillati.</li>\n<li><b>Tempo di riscaldamento e capienza del serbatoio:</b> dicono quanto aspetti prima di iniziare e quante volte dovrai riempirlo per pulire tutta la casa.</li>\n<li><b>Tipo di acqua ammessa:</b> alcuni modelli accettano l'acqua del rubinetto con un filtro anticalcare, altri chiedono di miscelarla con acqua demineralizzata.</li>\n<li><b>Panni di ricambio:</b> conviene averne almeno due, per cambiarli a metà pulizia.</li>\n</ul>\n\n<h3>Per la lavapavimenti a batteria</h3>\n<ul>\n<li><b>Autonomia dichiarata e modalità a cui si riferisce:</b> spesso è misurata al livello più basso, quindi confrontala con i metri quadri da pulire.</li>\n<li><b>Capienza dei due serbatoi:</b> acqua pulita e acqua sporca; un serbatoio pulito piccolo obbliga a fermarsi spesso.</li>\n<li><b>Autopulizia del rullo:</b> molte basi risciacquano il rullo a fine lavoro e alcune lo asciugano, riducendo gli odori.</li>\n<li><b>Altezza del corpo e inclinazione:</b> se vuoi pulire sotto letti e divani, verifica di quanto può abbassarsi.</li>\n</ul>\n\n<h2>Errori da evitare</h2>\n\n<ol>\n<li><b>Fidarsi della scritta \"per tutti i pavimenti\"</b> senza leggere le esclusioni nel manuale: quasi sempre ci sono condizioni su legno e superfici cerate.</li>\n<li><b>Usare il vapore su un pavimento sporco di polvere e briciole:</b> il panno si impasta subito. Prima va aspirato.</li>\n<li><b>Lasciare la macchina ferma sul pavimento</b> con il vapore attivo o il rullo bagnato: il calore o l'acqua si concentrano in un punto.</li>\n<li><b>Eccedere con il detergente:</b> crea una patina che attira sporco e lascia aloni. Segui il dosaggio indicato.</li>\n<li><b>Trascurare il calcare</b> nei modelli a vapore se l'acqua di casa è dura: usa l'acqua indicata dal produttore e decalcifica quando previsto.</li>\n<li><b>Lasciare acqua sporca nel serbatoio</b> della lavapavimenti: in pochi giorni produce cattivi odori. Svuotalo e sciacqualo dopo ogni uso.</li>\n</ol>\n\n<h2>Sicurezza</h2>\n\n<ul>\n<li>Il vapore e le parti calde possono ustionare: non dirigere il getto verso persone o animali, tieni i bambini lontani e aspetta che la base si raffreddi prima di cambiare il panno.</li>\n<li>Stacca la spina prima di riempire o svuotare il serbatoio di un apparecchio a filo.</li>\n<li>Ricarica le macchine a batteria con il caricatore originale, in un luogo asciutto e lontano da fonti di calore.</li>\n<li>Non usare acqua o vapore vicino a prese e cavi a pavimento.</li>\n</ul>\n\n<p class=\"tip\"><b>In breve:</b> prima di scegliere guarda la finitura del pavimento. Il vapore è ideale per gres e ceramica e va usato su parquet, laminato e pietra solo se sono sigillati e il produttore lo consente, sempre al minimo e mai su superfici cerate. La lavapavimenti a batteria, con flusso d'acqua regolabile e detergente adatto, è spesso la scelta più semplice per legno sigillato e pavimenti misti, ma richiede di pulire rullo e serbatoio dopo ogni uso.</p>\n",
+  "punti": [
+   "Decide la finitura del pavimento.",
+   "Vapore ideale su gres e ceramica.",
+   "Su legno e pietra solo se sigillati.",
+   "La lavapavimenti va pulita dopo ogni uso."
+  ],
+  "faq": [
+   {
+    "q": "Il vapore rovina il parquet?",
+    "a": "Può farlo se il legno non è sigillato o è trattato a cera o a olio. Alcuni produttori di scope a vapore lo ammettono solo su parquet trattato e impermeabile, al minimo e con panno doppio; molti produttori di parquet lo sconsigliano. Controlla le istruzioni del tuo pavimento."
+   },
+   {
+    "q": "Come capisco se il mio parquet è sigillato?",
+    "a": "Lascia cadere qualche goccia d'acqua in un punto nascosto: se resta in superficie la finitura protegge il legno; se viene assorbita e lascia una macchia scura, il legno è esposto e non va lavato con macchine."
+   },
+   {
+    "q": "Si può usare la lavapavimenti sul marmo?",
+    "a": "Sì, con poca acqua e un detergente a pH neutro. Evita prodotti acidi come aceto e anticalcare, che possono opacizzare marmo e calcari."
+   },
+   {
+    "q": "Serve passare l'aspirapolvere prima?",
+    "a": "Con la scopa a vapore sì, altrimenti il panno si impasta di polvere. Molte lavapavimenti a batteria raccolgono invece briciole e sporco leggero insieme al lavaggio."
+   }
+  ],
+  "quiz": {
+   "domande": [
+    {
+     "q": "Che pavimento hai soprattutto?",
+     "opzioni": [
+      [
+       "Gres o ceramica",
+       "V"
+      ],
+      [
+       "Parquet verniciato o laminato",
+       "B"
+      ],
+      [
+       "Legno oliato o cerato",
+       "M"
+      ]
+     ]
+    },
+    {
+     "q": "Cosa ti dà più fastidio?",
+     "opzioni": [
+      [
+       "Grasso e fughe sporche",
+       "V"
+      ],
+      [
+       "Briciole e peli insieme allo sporco",
+       "B"
+      ],
+      [
+       "Il timore di rovinare il pavimento",
+       "M"
+      ]
+     ]
+    }
+   ],
+   "risultati": {
+    "V": {
+     "titolo": "Scopa a vapore",
+     "testo": "Su gres e ceramica il vapore scioglie grasso e sporco nelle fughe senza detergenti. Aspira prima e decalcifica quando previsto. Se hai anche legno o pietra, usala lì solo se sono sigillati e il produttore del pavimento lo consente, al minimo; sulle superfici cerate mai."
+    },
+    "B": {
+     "titolo": "Lavapavimenti a batteria",
+     "testo": "Lava e aspira l'acqua sporca nello stesso passaggio ed è comoda su legno sigillato, laminato e pavimenti misti. Scegli un modello con flusso d'acqua regolabile e svuota il serbatoio dopo ogni uso. Se il legno è oliato o cerato, verifica prima che il produttore del pavimento ammetta la pulizia meccanica."
+    },
+    "M": {
+     "titolo": "Prima la finitura, poi la macchina",
+     "testo": "Su legno oliato o cerato niente vapore: usa un panno ben strizzato con il prodotto indicato per quella finitura. Una lavapavimenti con flusso minimo ha senso solo se il produttore del pavimento la ammette; per gres e ceramica, invece, il vapore resta la soluzione più efficace."
+    }
+   }
+  }
+ },
+ {
+  "sez": "casa-smart",
   "slug": "rilevatore-di-fumo-o-di-calore-smart-per-la-cucina",
   "titolo": "Rilevatore di fumo o di calore smart per la cucina: quale scegliere",
   "desc": "Ottico, di calore o multisensore: quale rilevatore smart mettere in cucina senza falsi allarmi, dove installarlo, quali certificazioni controllare.",
