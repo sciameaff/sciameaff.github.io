@@ -1,5 +1,88 @@
 [
  {
+  "sez": "casa-smart",
+  "slug": "valvole-termostatiche-smart-come-sceglierle",
+  "titolo": "Valvole termostatiche smart: come sceglierle (e farle funzionare)",
+  "desc": "Compatibilità M30 x 1,5, Wi-Fi, Zigbee o Thread, rilevamento finestre, caldaia autonoma o centralizzato: la guida per scegliere le valvole termostatiche smart.",
+  "html": "<p>Hai una stanza che scotta e un'altra fredda, la camera riscaldata anche quando dormi in salotto e lo studio caldo tutto il giorno anche se ci entri la sera. Le valvole termostatiche smart risolvono proprio questo: sostituiscono la testina del termosifone e ti fanno decidere temperatura e orari di ogni stanza dal telefono. Ma prima di comprarle bisogna capire tre cose: se si avvitano sul tuo radiatore, come comunicano con la rete di casa e come convivono con la caldaia o con il riscaldamento condominiale.</p>\n\n<h2>Come funziona una testina termostatica smart</h2>\n<p>Sul termosifone ci sono due parti: il <b>corpo valvola</b>, avvitato al tubo, e la <b>testina</b>, cioè la manopola che lo apre e lo chiude. La versione smart sostituisce solo la testina: un piccolo motore a batterie spinge lo spillo della valvola in base alla temperatura misurata e al programma impostato. Non si tocca l'impianto idraulico e, nella maggior parte dei casi, non serve svuotare i termosifoni.</p>\n<p>Un punto da chiarire subito: la testina regola il singolo radiatore, ma <b>non accende la caldaia</b>. In un impianto autonomo la caldaia continua a obbedire al termostato ambiente; le testine smart danno il meglio quando il sistema le collega a un termostato compatibile, che accende la caldaia se una qualsiasi stanza chiede calore.</p>\n\n<h2>Prima di tutto: la compatibilità con il tuo radiatore</h2>\n<p>L'attacco più diffuso è il filetto <b>M30 x 1,5</b> (30 mm di diametro, passo 1,5 mm): su questo quasi tutte le testine smart si avvitano senza adattatori. Altri corpi valvola, come i Danfoss della serie RA o alcuni modelli Caleffi e Giacomini, richiedono un adattatore. Le marche principali ne includono diversi nella confezione, ma non coprono tutto.</p>\n<ol>\n<li><b>Svita la testina attuale</b> (di solito basta portarla al massimo e girare la ghiera) e guarda il corpo valvola: marca e modello sono spesso stampati sul metallo.</li>\n<li><b>Fotografa l'attacco</b> e misurane il diametro: se è filettato e intorno ai 30 mm è probabilmente M30 x 1,5.</li>\n<li><b>Confronta con la tabella di compatibilità</b> del produttore, che di solito elenca marca per marca quale adattatore serve.</li>\n</ol>\n<p>Se trovi solo un rubinetto manuale senza testina staccabile, la valvola non è termostatizzabile: prima va sostituito il corpo valvola, un lavoro da idraulico.</p>\n\n<h2>Wi-Fi, Zigbee, Thread o Bluetooth: come comunicano</h2>\n<p>È la scelta che condiziona di più l'esperienza d'uso, perché decide se ti serve un hub e con quali app e assistenti vocali potrai gestirle.</p>\n<table>\n<tr><th>Collegamento</th><th>Serve un hub?</th><th>Punti di forza</th><th>Limiti</th></tr>\n<tr><td><b>Wi-Fi</b></td><td>No, oppure un termostato della stessa marca</td><td>Installazione immediata, nessun apparecchio in più</td><td>Consuma di più le batterie; alcune funzioni dipendono dal cloud del produttore</td></tr>\n<tr><td><b>Zigbee</b></td><td>Sì, un gateway Zigbee 3.0</td><td>Batterie più durature, rete stabile, molte marche compatibili</td><td>Senza hub non funzionano; l'app dipende dal gateway scelto</td></tr>\n<tr><td><b>Thread con Matter</b></td><td>Sì, un border router Thread (spesso già in uno smart speaker o in un bridge)</td><td>Funzionano con Apple Home, Google Home, Alexa e SmartThings</td><td>Le funzioni avanzate restano a volte nell'app del produttore</td></tr>\n<tr><td><b>Bluetooth</b></td><td>Solo per il controllo fuori casa</td><td>Semplice per una o due stanze</td><td>Portata limitata; da remoto serve un gateway</td></tr>\n</table>\n<p>Se hai già un ecosistema smart, parti da lì: chi ha un hub Zigbee o un border router Thread risparmia un apparecchio. Chi parte da zero e vuole il kit più semplice trova nei sistemi con bridge proprietario la configurazione più guidata.</p>\n\n<h2>Le funzioni che contano davvero</h2>\n<h3>Programmazione per stanza</h3>\n<p>È il vero motivo per comprarle. Un esempio concreto: camera a 18 °C di notte e 16 °C di giorno, studio a 20 °C solo dalle 17 alle 22, bagno a 21 °C mezz'ora prima della doccia. Controlla che l'app permetta fasce orarie diverse per ogni giorno e per ogni stanza, non un unico programma per tutta la casa.</p>\n<h3>Rilevamento finestra aperta</h3>\n<p>Quando la testina registra un calo rapido di temperatura chiude il radiatore per qualche minuto. Funziona bene se il radiatore è vicino alla finestra; altrimenti è più affidabile un sensore di apertura collegato allo stesso sistema.</p>\n<h3>Sensore di temperatura</h3>\n<p>La testina misura la temperatura a pochi centimetri da un radiatore caldo, quindi tende a leggere più del reale, soprattutto se è coperta da tende o mobili. Utili la correzione manuale della temperatura (offset) o un sensore ambiente separato da mettere nella stanza.</p>\n<h3>Batterie e rumorosità</h3>\n<p>Quasi tutte usano pile stilo AA o ministilo AAA: verifica la durata dichiarata e che l'app avvisi quando sono scariche. Il motorino emette un leggero ronzio quando apre o chiude: in camera da letto conviene un modello con modalità notturna o regolazioni meno frequenti.</p>\n<h3>Altre funzioni utili</h3>\n<ul>\n<li><b>Blocco bambini</b>, per evitare che la manopola venga girata per gioco.</li>\n<li><b>Antigelo</b>, che apre la valvola se la stanza scende sotto pochi gradi.</li>\n<li><b>Funzionamento offline</b>: il programma deve restare attivo anche se cade la connessione.</li>\n<li><b>Display</b> sulla testina, comodo per chi in casa non usa l'app.</li>\n</ul>\n\n<h2>Impianto autonomo o condominio centralizzato</h2>\n<p><b>Con la caldaia autonoma</b> il risparmio arriva se la caldaia si accende solo quando serve: scegli testine che dialogano con un termostato o una centralina compatibile con la tua caldaia. Se tutte le testine si chiudono mentre il termostato continua a chiedere calore, la caldaia lavora a vuoto; per questo molti produttori raccomandano di lasciare almeno un radiatore senza testina o con valvola sempre aperta.</p>\n<p><b>Nei condomìni con riscaldamento centralizzato</b> le valvole termostatiche sono obbligatorie dal 2017 insieme ai ripartitori del calore (D.Lgs. 102/2014 e correttivo 141/2016). Qui la testina smart sostituisce quella esistente sullo stesso corpo valvola, senza toccare il ripartitore. Prima di cambiarla controlla il regolamento condominiale e, nel dubbio, chiedi all'amministratore o alla ditta che gestisce la contabilizzazione.</p>\n\n<h2>Gli errori da evitare</h2>\n<ul>\n<li><b>Comprare prima di aver guardato il corpo valvola</b>: un adattatore mancante blocca tutto il progetto.</li>\n<li><b>Mescolare protocolli</b> senza un'app che li unisca: tre testine con tre app diverse sono ingestibili.</li>\n<li><b>Coprire la testina</b> con tende o copritermosifoni: misura male e il programma non viene rispettato.</li>\n<li><b>Impostare 24 °C nella speranza di scaldare prima</b>: la valvola apre al massimo comunque, la stanza non si scalda più in fretta.</li>\n<li><b>Dimenticare la sicurezza dell'app</b>: password robusta e autenticazione a due fattori, come per ogni dispositivo connesso. Lo spieghiamo anche nella guida alla <a href=\"come-scegliere-videocamera-wifi-casa.html\">videocamera Wi-Fi per la casa</a>.</li>\n</ul>\n\n<h2>Montaggio in sicurezza</h2>\n<p>Svitare la vecchia testina non fa uscire acqua: lo spillo resta nel corpo valvola. Se però vedi gocciolare dal corpo valvola o la ghiera è bloccata dal calcare, non forzare con pinze e chiama un idraulico. Monta le testine a impianto spento o freddo, segui la calibrazione indicata dal produttore, che serve alla testina per riconoscere la corsa dello spillo, e non usare pile ricaricabili se il manuale non le prevede.</p>\n\n<h2>Quante valvole servono e da dove partire</h2>\n<p>Non serve equipaggiare subito tutta la casa. Parti dalle stanze dove la differenza è più evidente: camere da letto, studio e stanze usate poco, cioè quelle che oggi scaldi più del necessario. Il bagno può arrivare dopo. Nella stanza in cui si trova il termostato ambiente, invece, molti produttori consigliano di lasciare il radiatore senza testina: è il termostato a regolare quella stanza, e due regolatori sullo stesso ambiente finirebbero per contraddirsi.</p><p>Più del numero di testine conta che sistema e caldaia lavorino insieme.</p>\n\n<p class=\"tip\"><b>In breve:</b> controlla prima il corpo valvola (M30 x 1,5 o adattatore), poi scegli il collegamento in base all'ecosistema che hai già, verifica che le testine dialoghino con la caldaia e inizia dalle stanze che usi di meno.</p>",
+  "punti": [
+   "Controlla il corpo valvola: M30 x 1,5 o adattatore.",
+   "Scegli Wi-Fi, Zigbee o Thread in base all'hub che hai.",
+   "Con caldaia autonoma servono testine collegate al termostato.",
+   "Parti da camere, studio e stanze usate poco."
+  ],
+  "faq": [
+   {
+    "q": "Le valvole termostatiche smart vanno su tutti i termosifoni?",
+    "a": "Su quasi tutti quelli con corpo valvola termostatizzabile, direttamente sull'attacco M30 x 1,5 o con un adattatore. I radiatori con semplice rubinetto manuale richiedono prima la sostituzione del corpo valvola."
+   },
+   {
+    "q": "Serve per forza un hub?",
+    "a": "Dipende dal collegamento: i modelli Wi-Fi possono farne a meno, quelli Zigbee richiedono un gateway e quelli Thread un border router, spesso già presente in uno smart speaker."
+   },
+   {
+    "q": "Posso montarle in un condominio con riscaldamento centralizzato?",
+    "a": "In genere sì, al posto della testina esistente e senza toccare il ripartitore. Conviene però controllare il regolamento e chiedere all'amministratore."
+   },
+   {
+    "q": "Le valvole smart accendono la caldaia?",
+    "a": "Da sole no: la caldaia risponde al termostato ambiente. Servono testine integrate con un termostato o una centralina compatibile."
+   }
+  ],
+  "quiz": {
+   "domande": [
+    {
+     "q": "Che riscaldamento hai?",
+     "opzioni": [
+      [
+       "Caldaia autonoma",
+       "T"
+      ],
+      [
+       "Centralizzato condominiale",
+       "C"
+      ],
+      [
+       "Autonomo, ma voglio solo una o due stanze",
+       "S"
+      ]
+     ]
+    },
+    {
+     "q": "Hai già un hub o uno smart speaker?",
+     "opzioni": [
+      [
+       "No, voglio un kit completo",
+       "T"
+      ],
+      [
+       "Sì, Zigbee o Thread",
+       "C"
+      ],
+      [
+       "No, e non voglio aggiungerne",
+       "S"
+      ]
+     ]
+    }
+   ],
+   "risultati": {
+    "T": {
+     "titolo": "Kit completo della stessa marca",
+     "testo": "Testine e bridge o termostato dello stesso sistema: con caldaia autonoma la caldaia si accende solo quando una stanza chiede calore, in condominio bastano bridge e testine."
+    },
+    "C": {
+     "titolo": "Testine Zigbee o Thread sul tuo hub",
+     "testo": "Sfrutta l'ecosistema che hai già. Con caldaia autonoma abbinale a un termostato collegato allo stesso hub; in condominio sostituisci solo le testine, senza toccare i ripartitori."
+    },
+    "S": {
+     "titolo": "Poche testine Wi-Fi, senza hub",
+     "testo": "Ideali per una o due stanze o per chi non vuole apparecchi in più. Con caldaia autonoma lascia al termostato il comando della caldaia; in condominio montale al posto delle testine esistenti."
+    }
+   }
+  }
+ },
+ {
   "sez": "cucina",
   "slug": "impastatrice-per-pizza-e-pane-come-sceglierla",
   "titolo": "Impastatrice per pizza e pane: planetaria o a spirale, come sceglierla",
