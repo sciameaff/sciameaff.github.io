@@ -1,3 +1,9 @@
+@font-face{font-family:Outfit;font-style:normal;font-weight:500;font-display:swap;src:url(font-outfit-latin-500.woff2) format('woff2')}
+@font-face{font-family:Outfit;font-style:normal;font-weight:700;font-display:swap;src:url(font-outfit-latin-700.woff2) format('woff2')}
+@font-face{font-family:Outfit;font-style:normal;font-weight:800;font-display:swap;src:url(font-outfit-latin-800.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(font-inter-latin-400.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(font-inter-latin-500.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(font-inter-latin-600.woff2) format('woff2')}
 :root{--navy:#163a5f;--navy2:#0f2742;--gold:#f2b134;--bg:#f7f5f0;--card:#fff;--ink:#1a2333;--mute:#5b6576;--line:#e7e2d8;--sh:0 10px 30px -12px rgba(15,39,66,.25);--r:18px}
 .scuro{--bg:#0d1726;--card:#142236;--ink:#e9eef6;--mute:#9fb0c6;--line:#223652;--sh:0 10px 30px -12px rgba(0,0,0,.6)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
