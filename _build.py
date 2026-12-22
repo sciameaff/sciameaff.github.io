@@ -52,7 +52,7 @@ def page(fn, title, desc, body, sez="", jsonld=None, og_img=None):
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     canon = f"{URL}/{'' if fn == 'index.html' else fn}"
     with open(fn, "w", encoding="utf-8") as f: f.write(f'''<!DOCTYPE html>
-<html lang="it" data-sez="{sez}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="it" data-sez="{sez}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="impact-site-verification" value="eb4c56ec-c390-46b8-8f1f-e79e2d67b57c">
 <title>{E(title)}</title>{'<meta name="robots" content="noindex, follow">' if fn in NOINDEX else ''}<meta name="description" content="{E(desc)}"><link rel="canonical" href="{canon}">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{canon}"><meta property="og:locale" content="it_IT"><meta property="og:image" content="{URL}/og-bussola.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#163a5f"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23163a5f'/%3E%3Cpath d='M16 6l3.4 10L16 26l-3.4-10z' fill='%23f2b134'/%3E%3C/svg%3E">
