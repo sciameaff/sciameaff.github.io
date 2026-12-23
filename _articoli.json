@@ -1615,7 +1615,9 @@
      "testo": "Rilava i bicchieri con la dose indicata sulla confezione per la tua acqua e abbassa di un livello il brillantante. Guarda il risultato dopo due o tre lavaggi prima di cambiare ancora."
     }
    }
-  }
+  },
+  "img": "img/bicchieri-opachi-dopo-la-lavastoviglie-come-farli-tornare-brillanti-cover.jpg",
+  "img_alt": "Quattro bicchieri di vetro trasparenti e lucidi su un piano di marmo chiaro"
  },
  {
   "sez": "pulizia",
@@ -3493,7 +3495,9 @@
      "testo": "Tampona e sciacqua con acqua fredda, poi sapone di Marsiglia e lavaggio delicato se l'etichetta lo permette. Su pizzo, ricami o tovaglie di valore niente prodotti forti: portala in lavanderia dicendo che è vino rosso."
     }
    }
-  }
+  },
+  "img": "img/macchie-di-vino-rosso-sulla-tovaglia-come-toglierle-cover.jpg",
+  "img_alt": "Due bicchieri di vino rosso appoggiati su una tovaglia bianca di lino"
  },
  {
   "sez": "cucina",
@@ -4285,7 +4289,9 @@
      "testo": "Ghisa smaltata: acqua tiepida e bicarbonato a fuoco basso per 8-10 minuti, poi raschietto di plastica. Ghisa nuda: sale grosso e olio come grattugia, asciugatura sul fuoco e un velo d'olio finale."
     }
    }
-  }
+  },
+  "img": "img/pentola-bruciata-come-pulirla-senza-rovinarla-cover.jpg",
+  "img_alt": "Padella di acciaio pulita e lucida appoggiata su un piano di marmo"
  },
  {
   "sez": "cucina",
