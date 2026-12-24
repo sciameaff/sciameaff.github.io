@@ -27,6 +27,7 @@
   let idx = null, sel = 0;
   const modal = $("#cerca"), q = $("#q"), ris = $("#ris");
   const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const STOP = new Set("il lo la i gl gli le un una uno di da in con su per tra fra e o a al allo alla ai agli alle del dello della dei degli delle nel nella sul sulla come che quale quali cosa mio mia".split(" "));
   async function apri() {
     modal.hidden = false; q.value = ""; q.focus();
     if (!idx) { try { idx = await (await fetch("cerca.json")).json(); } catch (e) { idx = []; } }
@@ -35,8 +36,8 @@
   function chiudi() { modal.hidden = true; }
   function mostra(v) {
     if (!idx) return;
-    const t = norm(v).split(/\s+/).filter(Boolean);
-    const r = idx.map(a => { const h = norm(a.t + " " + a.d + " " + a.z + " " + a.k); return [t.reduce((n, w) => n + (h.includes(w) ? (norm(a.t).includes(w) ? 3 : 1) : -5), 0), a]; })
+    const t = norm(v).split(/[^a-z0-9]+/).filter(w => w && !STOP.has(w)).map(w => w.length > 4 ? w.slice(0, Math.max(4, w.length - 2)) : w);
+    const r = idx.map(a => { const h = norm(a.t + " " + a.d + " " + a.z + " " + a.k); return [t.reduce((n, w) => n + (h.includes(w) ? (norm(a.t).includes(w) ? 3 : 1) : 0), 0), a]; })
       .filter(x => !t.length || x[0] > 0).sort((a, b) => b[0] - a[0]).slice(0, 8);
     sel = 0;
     ris.innerHTML = r.map(([, a], i) => `<li><a href="${esc(a.s)}.html" class="${i ? "" : "on"}"><b>${esc(a.t)}</b><small>${esc(a.z)} · ${esc(a.d)}</small></a></li>`).join("") || "<li class='hint'>Nessuna guida trovata: prova con un'altra parola.</li>";
