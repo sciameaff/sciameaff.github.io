@@ -936,7 +936,9 @@
      "testo": "Non si lava: sostituiscilo ogni 1-2 mesi o quando cambia colore. Taglialo sulla misura della griglia, senza lasciare spazi ai bordi, così il grasso non passa oltre e non sporca il motore."
     }
    }
-  }
+  },
+  "img": "img/cappa-della-cucina-unta-come-pulire-i-filtri-e-quando-cambiarli-cover.jpg",
+  "img_alt": "Cappa da cucina in acciaio a parete con tre filtri metallici a vista e due luci accese, sopra un piano in marmo bianco"
  },
  {
   "sez": "pulizia",
@@ -1036,7 +1038,9 @@
      "testo": "Su antiaderente, lavello e sanitari scegli la spugna che non graffia, di solito blu o bianca: controlla la confezione. Ammorbidisci prima i residui con acqua calda e detersivo, così basta poca forza."
     }
    }
-  }
+  },
+  "img": "img/spugna-verde-o-panno-in-microfibra-cosa-usare-per-non-graffiare-cover.jpg",
+  "img_alt": "Spugna verde e due panni in microfibra piegati, uno blu e uno verde, appoggiati su un piano di lavoro della cucina"
  },
  {
   "sez": "pulizia",
