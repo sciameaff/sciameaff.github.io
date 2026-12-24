@@ -69,7 +69,7 @@ def page(fn, title, desc, body, sez="", jsonld=None, og_img=None):
 <section class="cta wrap"><div><h2>Una guida nuova ogni giorno</h2><p>Seguici dove preferisci: ti avvisiamo quando esce una guida utile per la tua casa.</p></div><div class="row"><a class="btn tg" href="{TG}" rel="noopener">{ICON["tg"]} Canale Telegram</a><a class="btn pin" href="{PIN}" rel="noopener">{ICON["pin"]} Pinterest</a></div></section>
 <footer><div class="wrap ft"><div><a class="logo" href="index.html">{LOGO}<span>Bussola<b>Acquisti</b></span></a><p>Guide all'acquisto chiare e indipendenti per casa, cucina e tecnologia.</p></div>
 <div><h4>Sezioni</h4>{NAV}</div><div><h4>Il progetto</h4><a href="chi-siamo.html">Chi siamo e come lavoriamo</a><a href="affiliazione.html">Affiliazione</a><a href="privacy.html">Privacy</a><a href="cookie.html">Cookie</a></div></div>
-<p class="wrap cp">© {OGGI.year} {SITE} · Nessun cookie di tracciamento · Bussola Acquisti partecipa a programmi di affiliazione: alcuni link possono generare una commissione senza costi per te. In qualità di Affiliato Amazon, Bussola Acquisti riceve un guadagno dagli acquisti idonei. <a href="affiliazione.html">Dettagli</a> · P.IVA {PIVA} · <a href="note-legali.html">Note legali</a></p></footer>
+<p class="wrap cp">© {OGGI.year} {SITE} · Nessun cookie di tracciamento · In qualità di Affiliato Amazon, Bussola Acquisti riceve un guadagno dagli acquisti idonei; anche altri link possono generare una commissione, senza costi per te. <a href="affiliazione.html">Dettagli</a> · P.IVA {PIVA} · <a href="note-legali.html">Note legali</a></p></footer>
 <div id="cerca" class="modal" hidden><div class="mbox" role="dialog" aria-label="Cerca"><input id="q" type="search" placeholder="Cosa vuoi comprare? es. robot aspirapolvere" autocomplete="off"><ul id="ris"></ul><p class="hint">Invio per aprire · Esc per chiudere</p></div></div>
 <script src="app.js?v={OGGI:%Y%m%d}" defer></script>
 </body></html>''')
@@ -98,6 +98,8 @@ def main():
         sez = a.get("sez", "cucina"); n = SEZ.get(sez, SEZ["cucina"]); h = a["html"]
         h = re.sub(r"<h2>(.*?)</h2>", lambda m: f'<h2 id="{re.sub(r"[^a-z0-9]+","-",re.sub(r"<[^>]+>","",m.group(1)).lower()).strip("-")[:40] or "sezione"}">{m.group(1)}</h2>', h)
         h = h.replace("<table>", '<div class="tw"><table>').replace("</table>", "</table></div>")
+        h = re.sub(r'\s*<p class="nota-amz">.*?</p>', '', h, flags=re.S)   # una sola dichiarazione per pagina (in alto) + piè di pagina: niente ripetizioni sotto ogni bottone
+        aff = bool(re.search(r'tag=bussolaacquis|awin1\.com|rel="sponsored', h))
         toc = "".join(f'<a href="#{i}">{re.sub(r"<[^>]+>","",t)}</a>' for i, t in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', h))
         punti = a.get("punti") or []
         pk = f'<aside class="key"><h2>In 30 secondi</h2><ul>{"".join(f"<li>{E(p)}</li>" for p in punti)}</ul></aside>' if punti else ""
@@ -107,10 +109,10 @@ def main():
         share = f'''<div class="share"><span>Condividi</span><a href="https://wa.me/?text={E(a["titolo"])}%20{url}" rel="noopener" aria-label="WhatsApp">{ICON["wa"]}</a><a href="https://t.me/share/url?url={url}" rel="noopener" aria-label="Telegram">{ICON["tg"]}</a><a href="https://pinterest.com/pin/create/button/?url={url}" rel="noopener" aria-label="Pinterest">{ICON["pin"]}</a><button data-copia="{url}" aria-label="Copia link">{ICON["link"]}</button></div>'''
         body = f'''<article class="art" style="--c:{n[2]};--b:{n[3]}">
 <header class="ah"><div class="wrap ahg"><div><p class="crumb"><a href="index.html">Home</a> / <a href="{sez}.html">{n[0]}</a></p><h1>{E(a["titolo"])}</h1><p class="lead">{E(a["desc"])}</p>
-<p class="meta"><span>Aggiornata il {DATE}</span><span>{mins} min di lettura</span>{'<a href="#quiz">Fai il test</a>' if a.get("quiz") else ''}</p></div><div class="ahi">{illu(sez, 260) if not a.get("img") else cover(a)}</div></div></header>
+<p class="meta"><span>Aggiornata il {DATE}</span><span>{mins} min di lettura</span>{'<span class="aff"><a href="affiliazione.html">Contiene link affiliati</a></span>' if aff else ''}{'<a href="#quiz">Fai il test</a>' if a.get("quiz") else ''}</p></div><div class="ahi">{illu(sez, 260) if not a.get("img") else cover(a)}</div></div></header>
 <div class="wrap ag"><aside class="toc"><p>In questa guida</p>{toc}{'<a href="#quiz">Test: quale fa per te</a>' if a.get("quiz") else ''}{'<a href="#faq">Domande frequenti</a>' if a.get("faq") else ''}{share}</aside>
 <div class="ac">{pk}<div class="prose">{h}</div>{quiz_html(a.get("quiz"))}{faq_html(a.get("faq"))}
-<p class="nota">Questa guida si basa sulle schede tecniche dei produttori e sulle esperienze pubblicate dagli utenti. Non riportiamo prezzi perché cambiano spesso: controlla sempre quello attuale. Alcuni link possono essere di affiliazione: se acquisti potremmo ricevere una commissione, senza costi in più per te (<a href="affiliazione.html">dettagli</a>).</p>{share}</div></div>
+<p class="nota">Questa guida si basa sulle schede tecniche dei produttori e sulle esperienze pubblicate dagli utenti. Non riportiamo prezzi perché cambiano spesso: controlla sempre quello attuale.</p>{share}</div></div>
 <section class="wrap rel"><h2>Altre guide che potrebbero servirti</h2><div class="grid">{"".join(card(x) for x in rel)}</div></section></article>'''
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["titolo"], "description": a["desc"], "dateModified": OGGI.isoformat(), "inLanguage": "it-IT", "author": {"@type": "Organization", "name": SITE}, "publisher": {"@type": "Organization", "name": SITE}, "mainEntityOfPage": url}]
         if a.get("faq"): ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": x["q"], "acceptedAnswer": {"@type": "Answer", "text": x["a"]}} for x in a["faq"]]})
