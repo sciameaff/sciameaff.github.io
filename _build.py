@@ -2,7 +2,7 @@
 """Generatore del sito Bussola Acquisti (v2). Uso: python3 _build.py
 Legge _articoli.json (+ _extra.json opzionale) e scrive tutte le pagine HTML, sitemap.xml, robots.txt e cerca.json."""
 import json, html, re, os, datetime
-SITE = "Bussola Acquisti"; URL = "https://sciameaff.github.io"; TG = "https://t.me/bussolaacquisti"; PIN = "https://it.pinterest.com/bussolaacquisti/"
+SITE = "Bussola Acquisti"; URL = "https://bussolaacquisti.it"; TG = "https://t.me/bussolaacquisti"; PIN = "https://it.pinterest.com/bussolaacquisti/"
 OGGI = datetime.date.today()
 MESI = ["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"]
 DATE = f"{OGGI.day} {MESI[OGGI.month-1]} {OGGI.year}"
