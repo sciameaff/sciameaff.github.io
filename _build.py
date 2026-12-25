@@ -153,7 +153,8 @@ def main():
     json.dump([{"s": a["slug"], "t": a["titolo"], "d": a["desc"], "z": SEZ.get(a.get("sez"), ("",))[0], "k": " ".join(a.get("punti") or [])} for a in arts], open("cerca.json", "w", encoding="utf-8"), ensure_ascii=False)
     files = ["index.html"] + [f"{k}.html" for k in SEZ] + [f'{a["slug"]}.html' for a in arts] + [f for f in fisse if f not in NOINDEX]
     open("sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f'<url><loc>{URL}/{"" if f == "index.html" else f}</loc><lastmod>{OGGI.isoformat()}</lastmod></url>' for f in files) + "</urlset>\n")
-    open("robots.txt", "w").write(f"User-agent: *\nAllow: /\nSitemap: {URL}/sitemap.xml\n")
+    open("sitemap.txt", "w").write("".join(f'{URL}/{"" if f == "index.html" else f}\n' for f in files))   # seconda sitemap in testo semplice: Google non riusciva a leggere quella XML
+    open("robots.txt", "w").write(f"User-agent: *\nAllow: /\nSitemap: {URL}/sitemap.xml\nSitemap: {URL}/sitemap.txt\n")
     print(len(files), "pagine generate")
 
 if __name__ == "__main__": main()
