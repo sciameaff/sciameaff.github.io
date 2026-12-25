@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://sciameaff.github.io/sitemap.xml
-Sitemap: https://sciameaff.github.io/sitemap.txt
+Sitemap: https://bussolaacquisti.it/sitemap.xml
+Sitemap: https://bussolaacquisti.it/sitemap.txt
