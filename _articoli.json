@@ -729,7 +729,9 @@
      "testo": "Con grandi quantità e molti liquidi vale la spesa e l'ingombro: usa sacchetti lisci, che costano meno, e sigilla anche brodi e marinate senza problemi."
     }
    }
-  }
+  },
+  "img": "img/macchina-per-il-sottovuoto-come-sceglierla-cover.jpg",
+  "img_alt": "Macchina per il sottovuoto in acciaio su un piano di legno, accanto a pomodorini ed erba cipollina"
  },
  {
   "sez": "pulizia",
@@ -1762,7 +1764,9 @@
      "testo": "Per poche stoviglie poco sporche il rapido va bene, ma non farne un'abitudine. Se la macchina ha il mezzo carico o un solo cestello, usalo con l'eco: consuma meno."
     }
    }
-  }
+  },
+  "img": "img/programma-eco-della-lavastoviglie-perche-dura-tanto-e-quando-usarlo-cover.jpg",
+  "img_alt": "Lavastoviglie da incasso nera in una cucina grigia, sotto il piano di lavoro"
  },
  {
   "sez": "pulizia",
@@ -11526,7 +11530,9 @@
      "testo": "Dentro casa serve un tappeto che assorba acqua e polvere fine, con fondo antiscivolo. Su parquet, vinile o laminato verifica che il fondo sia adatto e solleva lo zerbino ogni tanto. Se lo metti fuori, scegli invece cocco o gomma."
     }
    }
-  }
+  },
+  "img": "img/zerbino-d-ingresso-come-scegliere-il-materiale-cover.jpg",
+  "img_alt": "Zerbino in fibra di cocco davanti a una porta d'ingresso aperta sul giardino"
  },
  {
   "sez": "pulizia",
