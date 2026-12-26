@@ -46,6 +46,8 @@ _MAIL = "sciame.affiliate@gmail.com"
 def mail_nascosta():
     enc = "".join(f"&#{ord(c)};" for c in _MAIL)
     return f'<a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;{enc}" rel="nofollow">{enc}</a>'
+# crescita (26/12): guide da mettere in evidenza in home (stagione + guide collegate agli Short). Si aggiorna a mano.
+PIU_CERCATE = ["saldi-di-gennaio-come-capire-se-lo-sconto-e-vero", "avanzi-del-cenone-quanto-durano-in-frigo-e-come-conservarli", "forno-incrostato-come-pulirlo-senza-rovinarlo", "piano-induzione-come-pulirlo-senza-graffiarlo", "macchie-di-vino-rosso-sulla-tovaglia-come-toglierle", "cera-di-candela-sulla-tovaglia-come-toglierla", "stendino-elettrico-riscaldato-conviene-come-sceglierlo", "deumidificatore-per-casa-capacita-rumore-e-consumi", "muffa-sui-muri-come-toglierla-e-non-farla-tornare", "rilevatore-di-fumo-o-di-calore-smart-per-la-cucina", "cappa-della-cucina-unta-come-pulire-i-filtri-e-quando-cambiarli", "sensore-di-movimento-pir-microonde-o-mmwave", "friggitrice-ad-aria-a-cestello-o-a-fornetto-quale-scegliere", "coltello-da-pane-come-sceglierlo"]
 NOINDEX = {"note-legali.html", "privacy.html", "cookie.html"}   # pagine legali fuori dai risultati di Google
 
 def page(fn, title, desc, body, sez="", jsonld=None, og_img=None):
@@ -125,6 +127,12 @@ def main():
         page(f"{k}.html", f"{nome}: guide all'acquisto | {SITE}", d, body, k)
     # home
     sez_cards = "".join(f'''<a class="sc" href="{k}.html" style="--c:{v[2]};--b:{v[3]}"><div class="sci">{illu(k, 140)}</div><div><h3>{v[0]}</h3><p>{v[1]}</p><span class="meta">{len([x for x in arts if x.get("sez") == k])} guide →</span></div></a>''' for k, v in SEZ.items())
+    # crescita (26/12): la home è l'unica pagina indicizzata; le guide erano a 2 clic e Google non le scopriva ("URL sconosciuto").
+    # Ora la home linka le guide più cercate del momento e, in fondo, tutte le guide per sezione.
+    _per_slug = {x["slug"]: x for x in arts}
+    _cerc = [_per_slug[k] for k in PIU_CERCATE if k in _per_slug]
+    piu_cercate = (f'<section class="wrap"><div class="sec-h"><h2>Le guide più cercate adesso</h2></div><div class="grid mini">' + "".join(f'<a href="{E(x["slug"])}.html">{E(x["titolo"])}</a>' for x in _cerc) + '</div></section>') if _cerc else ""
+    piu_cercate += '<section class="wrap"><div class="sec-h"><h2>Tutte le guide</h2></div>' + "".join(f'<h3>{v[0]}</h3><div class="grid mini">' + "".join(f'<a href="{E(x["slug"])}.html">{E(x["titolo"])}</a>' for x in sorted([y for y in arts if y.get("sez") == k], key=lambda y: y["titolo"].lower())) + '</div>' for k, v in SEZ.items()) + '</section>'
     wiz = "".join(f'<button class="chip" data-w="{k}" style="--c:{v[2]}">{v[0]}</button>' for k, v in SEZ.items())
     body = f'''<section class="hero"><div class="wrap hg"><div><span class="pill">✦ {len(arts)} guide · aggiornate ogni giorno</span><h1>Compra meglio,<br><em>con meno dubbi.</em></h1>
 <p class="lead">Guide all'acquisto chiare e indipendenti: cosa guardare davvero, cosa ignorare e quali errori evitare. Niente classifiche gonfiate, solo criteri che servono.</p>
@@ -136,7 +144,7 @@ def main():
 <div class="fl f1">{illu("cucina", 90)}</div><div class="fl f2">{illu("pulizia", 90)}</div><div class="fl f3">{illu("casa-smart", 90)}</div></div></div></section>
 <section class="wrap"><div class="sec-h"><h2>Le sezioni</h2></div><div class="scs">{sez_cards}</div></section>
 <section class="wrap"><div class="sec-h"><h2>Ultime guide</h2></div><div class="grid">{card(arts[0], True) if arts else ""}{"".join(card(x) for x in arts[1:9])}</div></section>
-<section class="wrap come"><h2>Come scriviamo le guide</h2><div class="steps"><div><b>1</b><h3>Partiamo da cosa ti serve</h3><p>Dall'uso reale, non dai numeri scritti in grande sulla scatola.</p></div><div><b>2</b><h3>Verifichiamo i dati</h3><p>Schede tecniche, manuali e fonti affidabili, controllati prima di pubblicare.</p></div><div><b>3</b><h3>Nessuna prova inventata</h3><p>Non pubblichiamo recensioni o test che non abbiamo fatto.</p></div></div></section>
+{piu_cercate}<section class="wrap come"><h2>Come scriviamo le guide</h2><div class="steps"><div><b>1</b><h3>Partiamo da cosa ti serve</h3><p>Dall'uso reale, non dai numeri scritti in grande sulla scatola.</p></div><div><b>2</b><h3>Verifichiamo i dati</h3><p>Schede tecniche, manuali e fonti affidabili, controllati prima di pubblicare.</p></div><div><b>3</b><h3>Nessuna prova inventata</h3><p>Non pubblichiamo recensioni o test che non abbiamo fatto.</p></div></div></section>
 <script type="application/json" id="wizdata">{json.dumps({k: [{"s": x["slug"], "t": x["titolo"]} for x in arts if x.get("sez") == k][:6] for k in SEZ}, ensure_ascii=False).replace("<", "\\u003c")}</script>'''
     page("index.html", f"{SITE}: guide all'acquisto chiare e indipendenti", "Guide all'acquisto per casa, cucina e tecnologia: come scegliere il prodotto giusto, cosa guardare nelle schede tecniche e quali errori evitare.", body, "", {"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": URL + "/", "inLanguage": "it-IT"})
     # pagine fisse
