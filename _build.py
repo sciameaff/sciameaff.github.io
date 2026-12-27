@@ -59,7 +59,7 @@ def page(fn, title, desc, body, sez="", jsonld=None, og_img=None):
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{canon}"><meta property="og:locale" content="it_IT"><meta property="og:image" content="{URL}/og-bussola.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#163a5f"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23163a5f'/%3E%3Cpath d='M16 6l3.4 10L16 26l-3.4-10z' fill='%23f2b134'/%3E%3C/svg%3E">
 
-<link rel="stylesheet" href="stile.css?v={OGGI:%Y%m%d}f">{ld}
+<link rel="stylesheet" href="stile.css?v={OGGI:%Y%m%d}g">{ld}
 <script>try{{if(localStorage.tema==="scuro")document.documentElement.classList.add("scuro")}}catch(e){{}}</script>
 </head><body>
 <div id="prog" aria-hidden="true"></div>
@@ -104,7 +104,11 @@ def main():
         aff = bool(re.search(r'tag=bussolaacquis|awin1\.com|rel="sponsored', h))
         toc = "".join(f'<a href="#{i}">{re.sub(r"<[^>]+>","",t)}</a>' for i, t in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', h))
         punti = a.get("punti") or []
-        pk = f'<aside class="key"><h2>In 30 secondi</h2><ul>{"".join(f"<li>{E(p)}</li>" for p in punti)}</ul></aside>' if punti else ""
+        # crescita (27/12): chi arriva da uno Short legge "In 30 secondi" e se ne va; il primo bottone prodotto era a metà pagina (43%).
+        # Ripetiamo SOLO il primo bottone già presente nella guida (stesso link e stessa scritta) in fondo al riquadro.
+        _b1 = re.search(r'<a class="btn-amz" href="([^"]+)"[^>]*>(.*?)</a>', h, flags=re.S)
+        _cta = f'<p class="key-cta"><a class="btn-amz" href="{_b1.group(1)}" target="_blank" rel="sponsored nofollow noopener">{_b1.group(2)}</a></p>' if _b1 else ""
+        pk = f'<aside class="key"><h2>In 30 secondi</h2><ul>{"".join(f"<li>{E(p)}</li>" for p in punti)}</ul>{_cta}</aside>' if punti else ""
         rel = ([x for x in arts if x["slug"] != a["slug"] and x.get("sez") == sez] + [x for x in arts if x["slug"] != a["slug"] and x.get("sez") != sez])[:3]
         mins = max(2, round(words(a["html"]) / 220))
         url = f"{URL}/{a['slug']}.html"
