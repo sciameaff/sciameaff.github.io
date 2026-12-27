@@ -90,6 +90,39 @@ def faq_html(f):
     if not f: return ""
     return '<section class="faq" id="faq"><h2>Domande frequenti</h2>' + "".join(f'<details><summary>{E(x["q"])}</summary><p>{E(x["a"])}</p></details>' for x in f) + "</section>"
 
+# crescita (27/12 14:00): prima ogni guida linkava sempre le stesse 3 guide (le prime della sezione): link interni inutili per Google e per chi legge.
+# Ora 6 guide davvero vicine per argomento: somiglianza tra titolo, descrizione e punti chiave (parole rare pesano di più), a parità stessa sezione.
+import math
+_STOP = set("a ad al alla alle allo agli ai anche che chi ci come con conviene cosa da dal dalla dai dei del della delle dello degli di e ed è fa fare fino gli i il in la le lo ma meglio mai nel nella nei non o per piu più qual quale quali quando quanto se senza si sono su sul sulla tra tuo tua tuoi un una uno va vale vs scegliere sceglierlo sceglierla sceglierne comprare usare serve servono basta guida modello modelli prima dopo ogni anni anno euro casa davvero tutto tutti questo questa quella quello sempre spesso molto poco più meno così bene solo".split())
+def _parole(x):
+    t = " ".join([x["slug"].replace("-", " "), x["titolo"], x.get("desc", ""), " ".join(x.get("punti") or [])]).lower()
+    return [w[:7] for w in re.sub(r"[^a-zàèéìòù0-9]+", " ", t).split() if len(w) > 3 and w not in _STOP]
+_VEC = {}
+def _vettori(arts):
+    if _VEC.get("n") == len(arts): return _VEC["v"]
+    docs = {x["slug"]: _parole(x) for x in arts}
+    df = {}
+    for ws in docs.values():
+        for w in set(ws): df[w] = df.get(w, 0) + 1
+    N = len(arts); v = {}
+    for k, ws in docs.items():
+        tf = {}
+        for w in ws: tf[w] = tf.get(w, 0) + 1
+        vec = {w: c * math.log(N / df[w]) for w, c in tf.items() if df[w] > 1}
+        nrm = math.sqrt(sum(q * q for q in vec.values())) or 1
+        v[k] = {w: q / nrm for w, q in vec.items()}
+    _VEC.update(n=len(arts), v=v); return v
+def correlate(a, arts, n=6):
+    v = _vettori(arts); va = v[a["slug"]]
+    cand = []
+    for i, x in enumerate(arts):
+        if x["slug"] == a["slug"]: continue
+        vx = v[x["slug"]]
+        sim = sum(q * vx.get(w, 0) for w, q in va.items())
+        cand.append((-(sim + (0.03 if x.get("sez") == a.get("sez") else 0)), i, x))
+    cand.sort(key=lambda c: (c[0], c[1]))
+    return [c[2] for c in cand[:n]]
+
 def main():
     arts = json.load(open("_articoli.json", encoding="utf-8"))
     extra = json.load(open("_extra.json", encoding="utf-8")) if os.path.exists("_extra.json") else {}
@@ -109,7 +142,7 @@ def main():
         _b1 = re.search(r'<a class="btn-amz" href="([^"]+)"[^>]*>(.*?)</a>', h, flags=re.S)
         _cta = f'<p class="key-cta"><a class="btn-amz" href="{_b1.group(1)}" target="_blank" rel="sponsored nofollow noopener">{_b1.group(2)}</a></p>' if _b1 else ""
         pk = f'<aside class="key"><h2>In 30 secondi</h2><ul>{"".join(f"<li>{E(p)}</li>" for p in punti)}</ul>{_cta}</aside>' if punti else ""
-        rel = ([x for x in arts if x["slug"] != a["slug"] and x.get("sez") == sez] + [x for x in arts if x["slug"] != a["slug"] and x.get("sez") != sez])[:3]
+        rel = correlate(a, arts, 6)
         mins = max(2, round(words(a["html"]) / 220))
         url = f"{URL}/{a['slug']}.html"
         share = f'''<div class="share"><span>Condividi</span><a href="https://wa.me/?text={E(a["titolo"])}%20{url}" rel="noopener" aria-label="WhatsApp">{ICON["wa"]}</a><a href="https://t.me/share/url?url={url}" rel="noopener" aria-label="Telegram">{ICON["tg"]}</a><a href="https://pinterest.com/pin/create/button/?url={url}" rel="noopener" aria-label="Pinterest">{ICON["pin"]}</a><button data-copia="{url}" aria-label="Copia link">{ICON["link"]}</button></div>'''
