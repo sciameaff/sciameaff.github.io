@@ -79,7 +79,7 @@ def page(fn, title, desc, body, sez="", jsonld=None, og_img=None):
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{canon}"><meta property="og:locale" content="it_IT"><meta property="og:image" content="{URL}/og-bussola.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#163a5f"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23163a5f'/%3E%3Cpath d='M16 6l3.4 10L16 26l-3.4-10z' fill='%23f2b134'/%3E%3C/svg%3E">
 
-<link rel="stylesheet" href="stile.css?v={OGGI:%Y%m%d}g">{ld}
+<link rel="stylesheet" href="stile.css?v={OGGI:%Y%m%d}h">{ld}
 <script>try{{if(localStorage.tema==="scuro")document.documentElement.classList.add("scuro")}}catch(e){{}}</script>
 </head><body>
 <div id="prog" aria-hidden="true"></div>
@@ -176,6 +176,7 @@ def main():
 <p class="meta"><span>Aggiornata il {DATE}</span><span>{mins} min di lettura</span>{'<span class="aff"><a href="affiliazione.html">Contiene link affiliati</a></span>' if aff else ''}<span class="ia"><a href="chi-siamo.html">Testo preparato con l'aiuto dell'IA e controllato</a></span>{'<a href="#quiz">Fai il test</a>' if a.get("quiz") else ''}</p></div><div class="ahi">{illu(sez, 260) if not a.get("img") else cover(a) + '<p class="ia-img" style="font-size:.75rem;opacity:.75;margin:.35rem 0 0;text-align:center">' + didascalia_img(a) + '</p>'}</div></div></header>
 <div class="wrap ag"><aside class="toc"><p>In questa guida</p>{toc}{'<a href="#quiz">Test: quale fa per te</a>' if a.get("quiz") else ''}{'<a href="#faq">Domande frequenti</a>' if a.get("faq") else ''}{share}</aside>
 <div class="ac">{pk}<div class="prose">{h}</div>{quiz_html(a.get("quiz"))}{faq_html(a.get("faq"))}
+<aside class="tgbox"><div><p class="tgt">Ti è stata utile questa guida?</p><p>Sul nostro canale Telegram trovi una guida nuova ogni giorno per scegliere meglio e risparmiare in casa. Niente spam, ti togli quando vuoi.</p></div><a class="btn tg" href="{TG}" rel="noopener">{ICON["tg"]} Segui il canale Telegram</a></aside>
 <p class="nota">Questa guida si basa sulle schede tecniche dei produttori e sulle esperienze pubblicate dagli utenti. Non riportiamo prezzi perché cambiano spesso: controlla sempre quello attuale.</p>{share}</div></div>
 <section class="wrap rel"><h2>Altre guide che potrebbero servirti</h2><div class="grid">{"".join(card(x) for x in rel)}</div></section></article>'''
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["titolo"], "description": a["desc"], "dateModified": OGGI.isoformat(), "inLanguage": "it-IT", "author": {"@type": "Organization", "name": SITE}, "publisher": {"@type": "Organization", "name": SITE}, "mainEntityOfPage": url}]
