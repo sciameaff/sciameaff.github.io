@@ -159,8 +159,13 @@ def main():
         punti = a.get("punti") or []
         # crescita (27/12): chi arriva da uno Short legge "In 30 secondi" e se ne va; il primo bottone prodotto era a metà pagina (43%).
         # Ripetiamo SOLO il primo bottone già presente nella guida (stesso link e stessa scritta) in fondo al riquadro.
-        _b1 = re.search(r'<a class="btn-amz" href="([^"]+)"[^>]*>(.*?)</a>', h, flags=re.S)
-        _cta = f'<p class="key-cta"><a class="btn-amz" href="{_b1.group(1)}" target="_blank" rel="sponsored nofollow noopener">{_b1.group(2)}</a></p>' if _b1 else ""
+        # crescita (30/12): un solo bottone non basta quando la guida consiglia tipi diversi (pizza: lo Short dice "serve la spirale",
+        # il bottone in alto portava alle planetarie). Mettiamo fino a 3 bottoni DIVERSI già presenti nella guida, nello stesso ordine.
+        _bs = []
+        for _m in re.finditer(r'<a class="btn-amz" href="([^"]+)"[^>]*>(.*?)</a>', h, flags=re.S):
+            if _m.group(1) not in [x[0] for x in _bs]: _bs.append((_m.group(1), _m.group(2)))
+        _bs = _bs[:3]
+        _cta = (('<p class="key-sc">Scegli il tipo che fa per te:</p>' if len(_bs) > 1 else '') + '<p class="key-cta">' + "".join(f'<a class="btn-amz" href="{u}" target="_blank" rel="sponsored nofollow noopener">{t}</a>' for u, t in _bs) + '</p>') if _bs else ""
         pk = f'<aside class="key"><h2>In 30 secondi</h2><ul>{"".join(f"<li>{E(p)}</li>" for p in punti)}</ul>{_cta}</aside>' if punti else ""
         rel = correlate(a, arts, 6)
         mins = max(2, round(words(a["html"]) / 220))
