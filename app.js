@@ -77,6 +77,28 @@
     });
   });
 
+  // barra prodotto in basso su telefono (crescita-25): il primo bottone della guida resta a portata di pollice
+  (() => {
+    const key = $(".key"), b0 = $(".key .btn-amz");
+    if (!key || !b0 || !matchMedia("(max-width:960px)").matches || !("IntersectionObserver" in window)) return;
+    try { if (sessionStorage.nobarra) return; } catch (e) {}
+    const altri = $$(".key .btn-amz").length > 1;
+    const bar = document.createElement("div");
+    bar.className = "barra-amz"; bar.hidden = true;
+    bar.innerHTML = `<div class="ba-in"><small>Scelta consigliata · link affiliato</small><a class="btn-amz" href="${esc(b0.href)}" target="_blank" rel="sponsored nofollow noopener">${esc(b0.textContent)}</a>${altri ? '<button class="ba-altri" type="button">Vedi gli altri tipi</button>' : ""}</div><button class="ba-x" type="button" aria-label="Chiudi">×</button>`;
+    document.body.appendChild(bar);
+    const D = new Date(), G = "" + D.getFullYear() + ("0" + (D.getMonth() + 1)).slice(-2) + ("0" + D.getDate()).slice(-2);
+    const hit = k => { try { if (location.hostname.endsWith("bussolaacquisti.it")) fetch("https://abacus.jasoncameron.dev/hit/bussolaacquisti-it/" + k, { mode: "cors", keepalive: true, credentials: "omit", referrerPolicy: "no-referrer" }).catch(() => {}); } catch (e) {} };
+    $("a", bar).addEventListener("click", () => { hit("barra"); hit("barra-" + G); });
+    $(".ba-altri", bar)?.addEventListener("click", () => key.scrollIntoView({ behavior: "smooth", block: "center" }));
+    let visti = new Set(), via = false;
+    const agg = () => { bar.hidden = via || visti.size > 0 || scrollY < 250; };
+    $(".ba-x", bar).addEventListener("click", () => { via = true; agg(); try { sessionStorage.nobarra = 1; } catch (e) {} });
+    const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? visti.add(e.target) : visti.delete(e.target)); agg(); });
+    [key, $("footer"), ...$$(".prose a.btn-amz, .prose a[href*='awin1.com']")].forEach(x => x && io.observe(x));
+    addEventListener("scroll", agg, { passive: true });
+  })();
+
   // copia link
   $$("[data-copia]").forEach(b => b.addEventListener("click", async () => {
     try { await navigator.clipboard.writeText(b.dataset.copia); b.style.color = "var(--c)"; b.title = "Link copiato"; } catch (e) {}
