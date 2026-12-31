@@ -144,8 +144,33 @@ def correlate(a, arts, n=6):
     cand.sort(key=lambda c: (c[0], c[1]))
     return [c[2] for c in cand[:n]]
 
+def _hash_art(a):
+    import hashlib
+    return hashlib.sha1(json.dumps({k: v for k, v in a.items() if k != "slug"}, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:12]
+
+def date_vere(arts):
+    """crescita-27 (31/12): data di pubblicazione e di ultima modifica VERA di ogni guida (_date.json: pub, mod, hash del contenuto).
+    Prima ogni ricostruzione scriveva la data di oggi su tutte le pagine (\"Aggiornata il\", dateModified, lastmod della sitemap):
+    Google usa lastmod solo se e' attendibile, e una data cambiata senza cambiare il testo non e' onesta col lettore.
+    La data si sposta solo quando il testo della guida in _articoli.json cambia davvero."""
+    try: dt = json.load(open("_date.json", encoding="utf-8"))
+    except Exception: dt = {}
+    oggi = OGGI.isoformat(); cambiato = False
+    for a in arts:
+        h = _hash_art(a); d = dt.get(a["slug"])
+        if not d: dt[a["slug"]] = {"pub": oggi, "mod": oggi, "h": h}; cambiato = True
+        elif d.get("h") != h: d["mod"] = oggi; d["h"] = h; cambiato = True
+    if cambiato:
+        json.dump(dt, open("_date.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
+    return dt
+
+def data_it(iso):
+    d = datetime.date.fromisoformat(iso)
+    return f"{d.day} {MESI[d.month-1]} {d.year}"
+
 def main():
     arts = json.load(open("_articoli.json", encoding="utf-8"))
+    DT = date_vere(arts)
     extra = json.load(open("_extra.json", encoding="utf-8")) if os.path.exists("_extra.json") else {}
     for a in arts:
         for k, v in extra.get(a["slug"], {}).items(): a.setdefault(k, v)
@@ -174,19 +199,19 @@ def main():
         share = f'''<div class="share"><span>Condividi</span><a href="https://wa.me/?text={E(a["titolo"])}%20{url}" rel="noopener" aria-label="WhatsApp">{ICON["wa"]}</a><a href="https://t.me/share/url?url={url}" rel="noopener" aria-label="Telegram">{ICON["tg"]}</a><a href="https://pinterest.com/pin/create/button/?url={url}" rel="noopener" aria-label="Pinterest">{ICON["pin"]}</a><button data-copia="{url}" aria-label="Copia link">{ICON["link"]}</button></div>'''
         body = f'''<article class="art" style="--c:{n[2]};--b:{n[3]}">
 <header class="ah"><div class="wrap ahg"><div><p class="crumb"><a href="index.html">Home</a> / <a href="{sez}.html">{n[0]}</a></p><h1>{E(a["titolo"])}</h1><p class="lead">{E(a["desc"])}</p>
-<p class="meta"><span>Aggiornata il {DATE}</span><span>{mins} min di lettura</span>{'<span class="aff"><a href="affiliazione.html">Contiene link affiliati</a></span>' if aff else ''}<span class="ia"><a href="chi-siamo.html">Testo preparato con l'aiuto dell'IA e controllato</a></span>{'<a href="#quiz">Fai il test</a>' if a.get("quiz") else ''}</p></div><div class="ahi">{illu(sez, 260) if not a.get("img") else cover(a) + '<p class="ia-img" style="font-size:.75rem;opacity:.75;margin:.35rem 0 0;text-align:center">' + didascalia_img(a) + '</p>'}</div></div></header>
+<p class="meta"><span>Aggiornata il {data_it(DT[a["slug"]]["mod"])}</span><span>{mins} min di lettura</span>{'<span class="aff"><a href="affiliazione.html">Contiene link affiliati</a></span>' if aff else ''}<span class="ia"><a href="chi-siamo.html">Testo preparato con l'aiuto dell'IA e controllato</a></span>{'<a href="#quiz">Fai il test</a>' if a.get("quiz") else ''}</p></div><div class="ahi">{illu(sez, 260) if not a.get("img") else cover(a) + '<p class="ia-img" style="font-size:.75rem;opacity:.75;margin:.35rem 0 0;text-align:center">' + didascalia_img(a) + '</p>'}</div></div></header>
 <div class="wrap ag"><aside class="toc"><p>In questa guida</p>{toc}{'<a href="#quiz">Test: quale fa per te</a>' if a.get("quiz") else ''}{'<a href="#faq">Domande frequenti</a>' if a.get("faq") else ''}{share}</aside>
 <div class="ac">{pk}<div class="prose">{h}</div>{quiz_html(a.get("quiz"))}{faq_html(a.get("faq"))}
 <aside class="tgbox"><div><p class="tgt">Ti è stata utile questa guida?</p><p>Sul nostro canale Telegram trovi una guida nuova ogni giorno per scegliere meglio e risparmiare in casa. Niente spam, ti togli quando vuoi.</p></div><a class="btn tg" href="{TG}" rel="noopener">{ICON["tg"]} Segui il canale Telegram</a></aside>
 <p class="nota">Questa guida si basa sulle schede tecniche dei produttori e sulle esperienze pubblicate dagli utenti. Non riportiamo prezzi perché cambiano spesso: controlla sempre quello attuale.</p>{share}</div></div>
 <section class="wrap rel"><h2>Altre guide che potrebbero servirti</h2><div class="grid">{"".join(card(x) for x in rel)}</div></section></article>'''
-        ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["titolo"], "description": a["desc"], "dateModified": OGGI.isoformat(), "inLanguage": "it-IT", "author": {"@type": "Organization", "name": SITE}, "publisher": {"@type": "Organization", "name": SITE}, "mainEntityOfPage": url}]
+        ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["titolo"], "description": a["desc"], "datePublished": DT[a["slug"]]["pub"], "dateModified": DT[a["slug"]]["mod"], "inLanguage": "it-IT", "author": {"@type": "Organization", "name": SITE}, "publisher": {"@type": "Organization", "name": SITE}, "mainEntityOfPage": url}]
         if a.get("faq"): ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": x["q"], "acceptedAnswer": {"@type": "Answer", "text": x["a"]}} for x in a["faq"]]})
         page(f'{a["slug"]}.html', f'{a["titolo"]} | {SITE}', a["desc"], body, sez, ld)
     # sezioni
     for k, (nome, d, c, b) in SEZ.items():
         lst = [x for x in arts if x.get("sez") == k]
-        body = f'''<section class="sh" style="--c:{c};--b:{b}"><div class="wrap shg"><div><p class="crumb"><a href="index.html">Home</a> / {nome}</p><h1>{nome}</h1><p class="lead">{d}</p><p class="meta"><span>{len(lst)} guide</span><span>Aggiornata il {DATE}</span></p></div><div>{illu(k, 280)}</div></div></section>
+        body = f'''<section class="sh" style="--c:{c};--b:{b}"><div class="wrap shg"><div><p class="crumb"><a href="index.html">Home</a> / {nome}</p><h1>{nome}</h1><p class="lead">{d}</p><p class="meta"><span>{len(lst)} guide</span><span>Aggiornata il {data_it(max([DT[x["slug"]]["mod"] for x in lst] or [OGGI.isoformat()]))}</span></p></div><div>{illu(k, 280)}</div></div></section>
 <section class="wrap"><div class="grid">{"".join(card(x) for x in lst) or "<p>Nuove guide in arrivo.</p>"}</div></section>'''
         page(f"{k}.html", f"{nome}: guide all'acquisto | {SITE}", d, body, k)
     # home
@@ -231,8 +256,11 @@ def main():
     scrivi_brevi({a["slug"] for a in arts})
     # indice ricerca, sitemap, robots
     json.dump([{"s": a["slug"], "t": a["titolo"], "d": a["desc"], "z": SEZ.get(a.get("sez"), ("",))[0], "k": " ".join(a.get("punti") or [])} for a in arts], open("cerca.json", "w", encoding="utf-8"), ensure_ascii=False)
+    LM = {f'{a["slug"]}.html': DT[a["slug"]]["mod"] for a in arts}
+    for k in SEZ: LM[f"{k}.html"] = max([DT[a["slug"]]["mod"] for a in arts if a.get("sez", "cucina") == k] or [OGGI.isoformat()])
+    LM_MAX = max(LM.values())   # home e pagine fisse: data della guida modificata piu' di recente
     files = ["index.html"] + [f"{k}.html" for k in SEZ] + [f'{a["slug"]}.html' for a in arts] + [f for f in fisse if f not in NOINDEX]
-    open("sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f'<url><loc>{URL}/{"" if f == "index.html" else f}</loc><lastmod>{OGGI.isoformat()}</lastmod></url>' for f in files) + "</urlset>\n")
+    open("sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f'<url><loc>{URL}/{"" if f == "index.html" else f}</loc><lastmod>{LM.get(f, LM_MAX)}</lastmod></url>' for f in files) + "</urlset>\n")
     open("sitemap.txt", "w").write("".join(f'{URL}/{"" if f == "index.html" else f}\n' for f in files))   # seconda sitemap in testo semplice: Google non riusciva a leggere quella XML
     open("robots.txt", "w").write(f"User-agent: *\nAllow: /\nSitemap: {URL}/sitemap.xml\nSitemap: {URL}/sitemap.txt\n")
     print(len(files), "pagine generate")
