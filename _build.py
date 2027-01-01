@@ -210,7 +210,7 @@ def main():
 <section class="wrap rel"><h2>Altre guide che potrebbero servirti</h2><div class="grid">{"".join(card(x) for x in rel)}</div></section></article>'''
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["titolo"], "description": a["desc"], "datePublished": DT[a["slug"]]["pub"], "dateModified": DT[a["slug"]]["mod"], "inLanguage": "it-IT", "author": {"@type": "Organization", "name": SITE}, "publisher": {"@type": "Organization", "name": SITE}, "mainEntityOfPage": url}]
         if a.get("faq"): ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": x["q"], "acceptedAnswer": {"@type": "Answer", "text": x["a"]}} for x in a["faq"]]})
-        page(f'{a["slug"]}.html', f'{a["titolo"]} | {SITE}', a["desc"], body, sez, ld)
+        page(f'{a["slug"]}.html', f'{a.get("titolo_seo") or a["titolo"]} | {SITE}', a["desc"], body, sez, ld)  # crescita-34: titolo corto per Google da _extra.json
     # sezioni
     for k, (nome, d, c, b) in SEZ.items():
         lst = [x for x in arts if x.get("sez") == k]

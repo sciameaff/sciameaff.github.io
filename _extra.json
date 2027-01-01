@@ -1,5 +1,6 @@
 {
  "impastatrice-per-pizza-e-pane-come-sceglierla": {
+  "titolo_seo": "Impastatrice per pizza: planetaria o a spirale?",
   "punti": ["Pizza e pane spesso e in dosi grandi: valuta un'impastatrice a spirale domestica.", "Dolci e pizza ogni tanto: basta una planetaria robusta, con ingranaggi in metallo.", "Confronta i chili di impasto dichiarati, non i litri della ciotola né i watt.", "Una buona prima velocità conta più di tante velocità alte."],
   "quiz": {"domande": [
     {"q": "Cosa impasti più spesso?", "opzioni": [["Quasi solo pizza e pane", "S"], ["Un po' di tutto, anche dolci", "P"], ["Impasto raramente", "R"]]},
@@ -66,5 +67,7 @@
    {"q": "Posso inquadrare il pianerottolo?", "a": "Le parti comuni del condominio e gli spazi pubblici non vanno inquadrati: nel dubbio consulta le indicazioni del Garante privacy."},
    {"q": "Serve per forza l'abbonamento?", "a": "No, molte videocamere registrano su microSD; alcune funzioni avanzate però possono richiedere il cloud a pagamento."},
    {"q": "Come proteggo la videocamera dagli accessi esterni?", "a": "Cambia la password predefinita, attiva l'autenticazione a due fattori e aggiorna il firmware."}]
- }
+ },
+ "scaldasonno-come-sceglierlo": {"titolo_seo": "Scaldasonno: come sceglierlo e quanto consuma"},
+ "zerbino-d-ingresso-come-scegliere-il-materiale": {"titolo_seo": "Zerbino da esterno o interno: quale materiale scegliere"}
 }
