@@ -175,3 +175,7 @@ footer{margin-top:50px;border-top:1px solid var(--line);padding:40px 0 20px;font
  .art .ac>.key>.key-cta{order:2;margin:8px 0 12px}
  .art .ac>.key>ul{order:3}
 }
+/* crescita-36 (1/1/2027): sopra ogni bottone del riquadro "In 30 secondi" una riga dice PER CHI è quel tipo */
+.key .key-op{display:flex;flex-direction:column;align-items:flex-start;gap:3px;width:100%}
+.key .key-per{display:block;font-size:14px;font-weight:700;color:#ffe3a3;line-height:1.3}
+.key .key-op+.key-op{margin-top:4px}

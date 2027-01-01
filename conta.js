@@ -38,6 +38,10 @@
     };
     document.addEventListener("visibilitychange", function () { conta_tempo(); attiva = !document.hidden; });
     setInterval(conta_tempo, 5000);
+    // crescita-36: una persona vera tocca, scorre, muove il mouse o usa la tastiera; i programmi automatici di solito no.
+    // "umano-D" (e umano-mob/desk) separa le visite vere da quelle automatiche, che gonfiano "diretto" e "desk".
+    var umano = function () { hit("umano-" + D); hit("umano-" + mob + "-" + D); ["touchstart", "scroll", "mousemove", "keydown"].forEach(function (ev) { window.removeEventListener(ev, umano, true); }); };
+    ["touchstart", "scroll", "mousemove", "keydown"].forEach(function (ev) { window.addEventListener(ev, umano, { capture: true, passive: true }); });
     // fin dove scende
     var scroll = function () {
       var h = document.documentElement, tot = Math.max(1, h.scrollHeight - h.clientHeight), p = (h.scrollTop || document.body.scrollTop) / tot;

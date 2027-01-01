@@ -192,6 +192,12 @@ def main():
             if _m.group(1) not in [x[0] for x in _bs]: _bs.append((_m.group(1), _m.group(2)))
         _bs = _bs[:3]
         _cta = (('<p class="key-sc">Scegli il tipo che fa per te:</p>' if len(_bs) > 1 else '') + '<p class="key-cta">' + "".join(f'<a class="btn-amz" href="{u}" target="_blank" rel="sponsored nofollow noopener">{t}</a>' for u, t in _bs) + '</p>') if _bs else ""
+        # crescita-36 (1/1/2027): 11 visite su 15 vedono i bottoni ma quasi tutti escono entro 10 secondi e nessuno clicca:
+        # i bottoni dicevano solo "Vedi X su Amazon" e non per CHI è ciascun tipo. Se _extra.json ha "scelte" (una riga per bottone,
+        # stesso ordine), sopra ogni bottone compare per chi è: chi arriva dallo Short capisce subito quale toccare.
+        _sc = a.get("scelte") or []
+        if _bs and len(_sc) >= len(_bs) > 1:
+            _cta = '<p class="key-sc">Qual è il tuo caso?</p><p class="key-cta">' + "".join(f'<span class="key-op"><small class="key-per">{E(_sc[i])}</small><a class="btn-amz" href="{u}" target="_blank" rel="sponsored nofollow noopener">{t}</a></span>' for i, (u, t) in enumerate(_bs)) + '</p>'
         # crescita (1/1/2027): su telefono la prima schermata mostrava solo titolo, sottotitolo e righe di servizio: 0 clic Amazon su ~90 visite.
         # Se c'è il riquadro "In 30 secondi", su telefono il sottotitolo passa SOTTO il riquadro (lead-m) e la testata si compatta (stile.css),
         # così risposta e primo bottone stanno nella prima schermata. Su computer non cambia nulla. Le righe su link affiliati e IA restano sopra.
