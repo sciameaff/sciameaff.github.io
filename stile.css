@@ -150,3 +150,19 @@ footer{margin-top:50px;border-top:1px solid var(--line);padding:40px 0 20px;font
 .barra-amz .ba-altri{align-self:flex-start;background:none;border:0;color:#fff;text-decoration:underline;font:600 13px Inter,system-ui,sans-serif;padding:2px 0;cursor:pointer}
 .barra-amz .ba-x{background:none;border:0;color:#cfd8e3;font-size:22px;line-height:1;padding:2px 6px;cursor:pointer}
 @media(min-width:961px){.barra-amz{display:none!important}}
+
+/* crescita 1/1/2027: su telefono risposta e primo bottone nella prima schermata */
+.lead-m{display:none}
+@media(max-width:800px){
+.art .ah{padding:16px 0 4px}
+.art .crumb{margin-bottom:4px}
+.art .ah h1{font-size:29px;line-height:1.1;margin:.15em 0 .35em}
+.art .ag{margin-top:6px}
+.art .lead-d{display:none}
+.art .lead-m{display:block;font-size:16px;margin:4px 0 14px}
+.art .meta{gap:2px 12px;font-size:13px}
+.art .meta>a[href="#quiz"]{display:none}
+.art .ac>.key{margin-top:4px;padding:16px 18px}
+.art .key li{margin:2px 0;font-size:15.5px;line-height:1.45}
+.art .key .key-sc{margin-top:10px}
+}

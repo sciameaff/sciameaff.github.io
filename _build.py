@@ -192,16 +192,19 @@ def main():
             if _m.group(1) not in [x[0] for x in _bs]: _bs.append((_m.group(1), _m.group(2)))
         _bs = _bs[:3]
         _cta = (('<p class="key-sc">Scegli il tipo che fa per te:</p>' if len(_bs) > 1 else '') + '<p class="key-cta">' + "".join(f'<a class="btn-amz" href="{u}" target="_blank" rel="sponsored nofollow noopener">{t}</a>' for u, t in _bs) + '</p>') if _bs else ""
+        # crescita (1/1/2027): su telefono la prima schermata mostrava solo titolo, sottotitolo e righe di servizio: 0 clic Amazon su ~90 visite.
+        # Se c'è il riquadro "In 30 secondi", su telefono il sottotitolo passa SOTTO il riquadro (lead-m) e la testata si compatta (stile.css),
+        # così risposta e primo bottone stanno nella prima schermata. Su computer non cambia nulla. Le righe su link affiliati e IA restano sopra.
         pk = f'<aside class="key"><h2>In 30 secondi</h2><ul>{"".join(f"<li>{E(p)}</li>" for p in punti)}</ul>{_cta}</aside>' if punti else ""
         rel = correlate(a, arts, 6)
         mins = max(2, round(words(a["html"]) / 220))
         url = f"{URL}/{a['slug']}.html"
         share = f'''<div class="share"><span>Condividi</span><a href="https://wa.me/?text={E(a["titolo"])}%20{url}" rel="noopener" aria-label="WhatsApp">{ICON["wa"]}</a><a href="https://t.me/share/url?url={url}" rel="noopener" aria-label="Telegram">{ICON["tg"]}</a><a href="https://pinterest.com/pin/create/button/?url={url}" rel="noopener" aria-label="Pinterest">{ICON["pin"]}</a><button data-copia="{url}" aria-label="Copia link">{ICON["link"]}</button></div>'''
         body = f'''<article class="art" style="--c:{n[2]};--b:{n[3]}">
-<header class="ah"><div class="wrap ahg"><div><p class="crumb"><a href="index.html">Home</a> / <a href="{sez}.html">{n[0]}</a></p><h1>{E(a["titolo"])}</h1><p class="lead">{E(a["desc"])}</p>
+<header class="ah"><div class="wrap ahg"><div><p class="crumb"><a href="index.html">Home</a> / <a href="{sez}.html">{n[0]}</a></p><h1>{E(a["titolo"])}</h1><p class="lead{' lead-d' if pk else ''}">{E(a["desc"])}</p>
 <p class="meta"><span>Aggiornata il {data_it(DT[a["slug"]]["mod"])}</span><span>{mins} min di lettura</span>{'<span class="aff"><a href="affiliazione.html">Contiene link affiliati</a></span>' if aff else ''}<span class="ia"><a href="chi-siamo.html">Testo preparato con l'aiuto dell'IA e controllato</a></span>{'<a href="#quiz">Fai il test</a>' if a.get("quiz") else ''}</p></div><div class="ahi">{illu(sez, 260) if not a.get("img") else cover(a) + '<p class="ia-img" style="font-size:.75rem;opacity:.75;margin:.35rem 0 0;text-align:center">' + didascalia_img(a) + '</p>'}</div></div></header>
 <div class="wrap ag"><aside class="toc"><p>In questa guida</p>{toc}{'<a href="#quiz">Test: quale fa per te</a>' if a.get("quiz") else ''}{'<a href="#faq">Domande frequenti</a>' if a.get("faq") else ''}{share}</aside>
-<div class="ac">{pk}<div class="prose">{h}</div>{quiz_html(a.get("quiz"))}{faq_html(a.get("faq"))}
+<div class="ac">{pk}{f'<p class="lead lead-m">{E(a["desc"])}</p>' if pk else ''}<div class="prose">{h}</div>{quiz_html(a.get("quiz"))}{faq_html(a.get("faq"))}
 <aside class="tgbox"><div><p class="tgt">Ti è stata utile questa guida?</p><p>Sul nostro canale Telegram trovi una guida nuova ogni giorno per scegliere meglio e risparmiare in casa. Niente spam, ti togli quando vuoi.</p></div><a class="btn tg" href="{TG}" rel="noopener">{ICON["tg"]} Segui il canale Telegram</a></aside>
 <p class="nota">Questa guida si basa sulle schede tecniche dei produttori e sulle esperienze pubblicate dagli utenti. Non riportiamo prezzi perché cambiano spesso: controlla sempre quello attuale.</p>{share}</div></div>
 <section class="wrap rel"><h2>Altre guide che potrebbero servirti</h2><div class="grid">{"".join(card(x) for x in rel)}</div></section></article>'''
