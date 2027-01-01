@@ -46,11 +46,15 @@
     window.addEventListener("scroll", scroll, { passive: true });
     // ha visto un bottone Amazon? (almeno metà visibile per 1 secondo)
     if (window.IntersectionObserver) {
-      var timer = null, osservati = false;
+      // crescita (1/1/2027): prima c'era UN solo timer per tutti i bottoni: nello stesso giro di controllo il bottone fuori schermo
+      // cancellava il timer di quello visibile, quindi "bottone visto" non veniva quasi mai contato. Ora un timer per ogni bottone.
+      var osservati = false, tempi = new Map();
       var io = new IntersectionObserver(function (voci) {
         voci.forEach(function (v) {
-          if (v.isIntersecting && v.intersectionRatio >= 0.5) { if (!timer) timer = setTimeout(function () { hit("vamz-" + D); hit("v-" + P); }, 1000); }
-          else if (timer) { clearTimeout(timer); timer = null; }
+          var el = v.target, tm = tempi.get(el);
+          if (v.isIntersecting && v.intersectionRatio >= 0.5) {
+            if (!tm && el.offsetParent !== null) tempi.set(el, setTimeout(function () { hit("vamz-" + D); hit("v-" + P); }, 1000));
+          } else if (tm) { clearTimeout(tm); tempi.delete(el); }
         });
       }, { threshold: [0, 0.5] });
       var osserva = function () {

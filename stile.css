@@ -166,3 +166,12 @@ footer{margin-top:50px;border-top:1px solid var(--line);padding:40px 0 20px;font
 .art .key li{margin:2px 0;font-size:15.5px;line-height:1.45}
 .art .key .key-sc{margin-top:10px}
 }
+/* crescita (1/1/2027, giro 14): su telefono i bottoni del riquadro "In 30 secondi" stavano a 670-750 px, appena sotto la prima schermata (664).
+   Li portiamo subito sotto il titolo del riquadro, prima dei punti: la scelta per tipo e il bottone si vedono senza scorrere. Su computer non cambia nulla. */
+@media(max-width:760px){
+ .art .ac>.key{display:flex;flex-direction:column}
+ .art .ac>.key>h2{order:0}
+ .art .ac>.key>.key-sc{order:1;margin:2px 0 0}
+ .art .ac>.key>.key-cta{order:2;margin:8px 0 12px}
+ .art .ac>.key>ul{order:3}
+}
