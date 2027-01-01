@@ -68,6 +68,28 @@ def scrivi_brevi(slugs):
         if sl not in slugs or os.path.exists(f"{sl}.html") is False: continue
         if f"{b}.html" in slugs: continue
         with open(f"{b}.html", "w", encoding="utf-8") as f: f.write(f'<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="{URL}/{sl}.html"><meta http-equiv="refresh" content="0; url={sl}.html?da=video"><title>Bussola Acquisti</title><script>location.replace("{sl}.html?da=video"+location.hash)</script></head><body><p><a href="{sl}.html">Vai alla guida</a></p></body></html>\n')
+# crescita-38 (1/1): prima non esisteva 404.html -> chi scriveva a mano l'indirizzo dello Short con una lettera maiuscola, una "/" finale,
+# un errore di battitura o una parola vicina (pizza, scaldaletto, zerbini) finiva sulla pagina d'errore di GitHub, senza contatore e senza guida.
+# Ora la 404 corregge l'indirizzo (minuscole, accenti, "/" finale, parole vicine, errori fino a 2 lettere) e porta alla guida con ?da=video.
+SINONIMI = {"pizza": "impastatrice", "impasto": "impastatrice", "impastatrici": "impastatrice", "spirale": "impastatrice", "scaldaletto": "scaldasonno",
+            "coperta": "scaldasonno", "copertaelettrica": "scaldasonno", "termocoperta": "scaldasonno", "zerbini": "zerbino", "tappetino": "zerbino",
+            "padelle": "graffiata", "teglie": "teglia", "friggitriceadaria": "friggitrice", "aspirapolvere": "robotoscopa", "deumidificatori": "deumidificatore"}
+def scrivi_404(slugs):
+    mappa = {b: sl for b, sl in BREVI.items() if sl in slugs}
+    mappa.update({k: mappa[v] for k, v in SINONIMI.items() if v in mappa and k not in mappa})
+    top = [("impastatrice", "Impastatrice per pizza e pane: come sceglierla"), ("scaldasonno", "Scaldasonno: come sceglierlo"),
+           ("zerbino", "Zerbino d'ingresso: quale materiale"), ("tegliapizza", "Teglia forata o liscia per pizza e pane"), ("saldi", "Saldi: come capire se lo sconto è vero")]
+    lista = "".join(f'<li><a href="/{mappa[b]}.html?da=video">{E(t)}</a></li>' for b, t in top if b in mappa)
+    dati = json.dumps({"m": mappa, "s": sorted(slugs)}, ensure_ascii=False, separators=(",", ":"))
+    js = open("_404.js", encoding="utf-8").read().replace("__DATI__", dati) if os.path.exists("_404.js") else ""
+    testa = (f'<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">'
+             f'<meta http-equiv="Content-Security-Policy" content="default-src \'self\'; script-src \'self\' \'unsafe-inline\'; style-src \'self\' \'unsafe-inline\'; connect-src https://abacus.jasoncameron.dev; img-src \'self\' data:">'
+             f'<title>Ti portiamo alla guida | {SITE}</title><link rel="stylesheet" href="/stile.css?v={OGGI:%Y%m%d}h"></head><body>\n')
+    corpo = (f'<main class="wrap" style="padding:2rem 1rem;max-width:640px"><h1>Questa pagina non c\'è, ma la guida sì</h1>'
+             f'<p>L\'indirizzo scritto non esiste. Ecco le guide più cercate da chi arriva dai nostri video:</p><ul style="line-height:2">{lista}</ul>'
+             f'<p><a class="btn" href="/">Tutte le guide di {SITE}</a></p>'
+             f'<p style="font-size:.9rem;opacity:.8">Le guide contengono link affiliati: se compri, riceviamo una piccola commissione senza costi per te. Testi preparati con l\'aiuto dell\'intelligenza artificiale e controllati.</p></main></body></html>\n')
+    with open("404.html", "w", encoding="utf-8") as f: f.write(testa + "<script>" + js + "</script>\n" + corpo)
 NOINDEX = {"note-legali.html", "privacy.html", "cookie.html"}   # pagine legali fuori dai risultati di Google
 
 def page(fn, title, desc, body, sez="", jsonld=None, og_img=None):
@@ -263,6 +285,7 @@ def main():
     for fn, (t, d, c) in fisse.items():
         page(fn, f"{t} | {SITE}", d, f'<section class="sh"><div class="wrap"><h1>{t}</h1></div></section><div class="wrap"><div class="prose solo">{c}</div></div>')
     scrivi_brevi({a["slug"] for a in arts})
+    scrivi_404({a["slug"] for a in arts})
     # indice ricerca, sitemap, robots
     json.dump([{"s": a["slug"], "t": a["titolo"], "d": a["desc"], "z": SEZ.get(a.get("sez"), ("",))[0], "k": " ".join(a.get("punti") or [])} for a in arts], open("cerca.json", "w", encoding="utf-8"), ensure_ascii=False)
     LM = {f'{a["slug"]}.html': DT[a["slug"]]["mod"] for a in arts}
