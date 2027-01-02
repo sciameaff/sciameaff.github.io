@@ -92,5 +92,14 @@
  },
  "tritaverdure-a-corda-o-a-pressione-quale-scegliere": {
   "scelte": ["Soffritti per la famiglia e verdure per il minestrone", "Aglio, prezzemolo e piccole dosi"]
+ },
+ "teglia-da-forno-microforata-o-liscia-quale-scegliere-per-pane-e-pizza": {
+  "scelte": ["Pizza tonda e sottile, croccante sotto", "Pizza alta in teglia e focaccia ben unta", "Baguette e filoncini di pane fatti in casa"]
+ },
+ "gasatore-d-acqua-bottiglia-di-vetro-o-di-plastica": {
+  "scelte": ["Vuoi l'acqua frizzante nella caraffa di vetro", "Hai già il gasatore: bottiglie nuove da lavastoviglie"]
+ },
+ "macchie-di-olio-e-sugo-sulla-tovaglia-come-toglierle": {
+  "scelte": ["Macchia vecchia o alone rimasto dopo il lavaggio", "Macchia d'olio o di unto da pretrattare", "Vuoi una tovaglia che si pulisce con un panno"]
  }
 }
