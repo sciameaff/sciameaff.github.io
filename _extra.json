@@ -70,5 +70,9 @@
    {"q": "Come proteggo la videocamera dagli accessi esterni?", "a": "Cambia la password predefinita, attiva l'autenticazione a due fattori e aggiorna il firmware."}]
  },
  "scaldasonno-come-sceglierlo": {"scelte": ["Vuoi stare tranquillo: si spegne da solo", "Letto singolo e lo vuoi lavabile"], "titolo_seo": "Scaldasonno: come sceglierlo e quanto consuma"},
- "zerbino-d-ingresso-come-scegliere-il-materiale": {"scelte": ["Va fuori dalla porta: raschia fango e terra", "Va dentro casa: asciuga le scarpe bagnate"], "titolo_seo": "Zerbino da esterno o interno: quale materiale scegliere"}
+ "zerbino-d-ingresso-come-scegliere-il-materiale": {"scelte": ["Va fuori dalla porta: raschia fango e terra", "Va dentro casa: asciuga le scarpe bagnate"], "titolo_seo": "Zerbino da esterno o interno: quale materiale scegliere"},
+ "saldi-di-gennaio-come-capire-se-lo-sconto-e-vero": {
+  "titolo_seo": "Saldi invernali 2027: date e come capire se lo sconto è vero",
+  "desc_seo": "Saldi dal 5 gennaio 2027 (in Valle d'Aosta dal 2): la regola dei 30 giorni per smascherare gli sconti gonfiati, 5 controlli prima di pagare, garanzia e reso."
+ }
 }
